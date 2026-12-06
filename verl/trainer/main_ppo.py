@@ -128,6 +128,20 @@ class TaskRunner:
         use_legacy_worker_impl = config.trainer.get("use_legacy_worker_impl", "auto")
         self_distillation_cfg = config.actor_rollout_ref.actor.get("self_distillation", None)
         loss_mode = config.actor_rollout_ref.actor.policy_loss.get("loss_mode", "vanilla")
+        if loss_mode == "rlcsd":
+            actor = config.actor_rollout_ref.actor
+            model = config.actor_rollout_ref.model
+            if use_legacy_worker_impl == "disable" or actor.strategy not in {"fsdp", "fsdp2"}:
+                raise ValueError("RLCSD requires the legacy FSDP worker implementation.")
+            if model.get("lora_rank", 0) or model.get("lora_adapter_path") or model.get("lora", {}).get("rank", 0):
+                raise ValueError("RLCSD requires full-parameter training with a fixed reference worker.")
+            if actor.use_kl_loss or config.algorithm.use_kl_in_reward or config.algorithm.adv_estimator != "grpo":
+                raise ValueError("RLCSD requires GRPO without KL loss or KL reward.")
+            if config.actor_rollout_ref.rollout.n < 3:
+                raise ValueError("RLCSD requires at least three rollouts to form non-self contrastive pairs.")
+            rlcsd = config.rlcsd
+            if rlcsd.max_negative_hints < 1 or rlcsd.tau <= 0 or min(rlcsd.scale, rlcsd.threshold, rlcsd.weight) < 0:
+                raise ValueError("Invalid RLCSD contrast settings.")
         self_distillation_needs_ref = self_distillation_cfg is not None and loss_mode == "sdpo"
         if self_distillation_needs_ref and need_reference_policy(config):
             raise ValueError("SDPO cannot share the reference policy with KL regularization.")
@@ -255,7 +269,7 @@ class TaskRunner:
                 self.mapping[Role.RewardModel] = "global_pool"
 
     def add_ref_policy_worker(self, config, ref_policy_cls):
-        """Add reference policy worker if KL loss or KL reward is used."""
+        """Add a reference worker for KL regularization or fixed-teacher scoring."""
         from verl.trainer.ppo.ray_trainer import Role
 
         # Ref policy has been fused into ActorRolloutRefWorker in new model engine,

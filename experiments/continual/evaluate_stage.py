@@ -22,9 +22,14 @@ def main():
     parser.add_argument("--scorer", default="verl/utils/reward_score/feedback/__init__.py")
     parser.add_argument("--dump-generations", action="store_true")
     parser.add_argument("--agent-loop-workers", type=int, default=int(os.environ.get("EVAL_AGENT_LOOP_WORKERS", "8")))
+    parser.add_argument("--response-length", type=int, default=8192)
+    parser.add_argument("--validation-reward-workers", type=int, default=0,
+                        help="Enable overlapping generation and rule scoring with this many Ray workers.")
     args = parser.parse_args()
     if args.agent_loop_workers < 1:
         parser.error("--agent-loop-workers must be positive")
+    if args.response_length < 1 or args.validation_reward_workers < 0:
+        parser.error("--response-length must be positive and --validation-reward-workers cannot be negative")
     manifest = {"stages": [{"name": args.name, "model": args.model, "val_files": args.val_files}]}
     root = Path(args.output_root)
     root.mkdir(parents=True, exist_ok=True)
@@ -60,7 +65,7 @@ def main():
         max_prompt = max(2048, ((longest + 127) // 128) * 128)
         plan = dict(stage, counts=dict(counts), questions=sum(counts.values()),
                     responses=sum(counts.values()) * 8, longest_prompt=longest,
-                    max_prompt_length=max_prompt, max_response_length=8192)
+                    max_prompt_length=max_prompt, max_response_length=args.response_length)
         plans.append(plan)
         print("FULL TEST PREFLIGHT " + json.dumps(plan), flush=True)
     (root / "plan.json").write_text(json.dumps(plans, indent=2) + "\n")
@@ -81,9 +86,9 @@ def main():
             "data.val_max_samples=-1", "data.training_val_fraction=1.0",
             "data.filter_overlong_prompts=False", "data.truncation=error",
             "data.max_prompt_length=" + str(plan["max_prompt_length"]),
-            "data.max_response_length=8192", "data.val_batch_size=8",
+            "data.max_response_length=" + str(plan["max_response_length"]), "data.val_batch_size=8",
             "data.dataloader_num_workers=2",
-            "max_model_len=" + str(plan["max_prompt_length"] + 8192),
+            "max_model_len=" + str(plan["max_prompt_length"] + plan["max_response_length"]),
             "actor_rollout_ref.model.path=" + plan["model"],
             "actor_rollout_ref.rollout.tensor_model_parallel_size=2",
             "actor_rollout_ref.rollout.agent.num_workers=" + str(args.agent_loop_workers),
@@ -100,12 +105,23 @@ def main():
             "trainer.default_local_dir=" + str(root / "runtime" / plan["name"]),
             "custom_reward_function.path=" + str(Path(args.scorer).resolve()),
             "reward_model.launch_reward_fn_async=False"]
+        if args.validation_reward_workers:
+            command.extend([
+                "++trainer.validation_pipeline=True",
+                "++trainer.validation_reward_num_workers=" + str(args.validation_reward_workers),
+                "reward_model.enable=False", "reward_model.use_reward_loop=False",
+            ])
         out.mkdir(parents=True, exist_ok=True)
+        (out / "plan.json").write_text(json.dumps(plan, indent=2) + "\n")
         (out / "invocation.json").write_text(json.dumps(command, indent=2) + "\n")
         print("START FULL TEST " + plan["name"], flush=True)
         subprocess.run(command, env=env, check=True)
         result = json.loads((out / "0.metrics.json").read_text())
         assert result["num_samples"] == plan["responses"], (plan, result["num_samples"])
+        if "samples_by_source" in result:
+            assert result["questions_by_source"] == plan["counts"], (plan, result["questions_by_source"])
+            expected_samples = {name: count * 8 for name, count in plan["counts"].items()}
+            assert result["samples_by_source"] == expected_samples, (expected_samples, result["samples_by_source"])
         result.update(evaluation_kind="test", sampling_fraction=1.0, num_questions=plan["questions"],
                       responses_per_question=8, questions_by_source=plan["counts"])
         (out / "0.metrics.json").write_text(json.dumps(result, indent=2) + "\n")

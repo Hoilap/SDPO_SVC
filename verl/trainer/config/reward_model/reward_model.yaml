@@ -71,6 +71,10 @@ reward_loop_class_name: null
 # custom reward function executed async on CPU, during log_prob
 launch_reward_fn_async: False
 
+# Concurrent CPU reward tasks per training batch. Reserve this many additional
+# Ray CPUs beyond the trainer's placement groups; bound scorer subprocesses too.
+async_reward_num_workers: 1
+
 # Cloud/local sandbox fusion configuration for custom reward logic
 sandbox_fusion:
 

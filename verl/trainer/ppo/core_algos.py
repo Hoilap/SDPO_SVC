@@ -30,6 +30,7 @@ from omegaconf import DictConfig
 
 import verl.utils.torch_functional as verl_F
 from verl.trainer.config import AlgoConfig
+from verl.trainer.ppo.rlcsd import compute_policy_loss_rlcsd
 from verl.utils import as_torch_index, group_mean_std
 from verl.utils.import_utils import deprecated
 from verl.workers.config import ActorConfig
@@ -65,6 +66,9 @@ def register_policy_loss(name: str) -> Callable[[PolicyLossFn], PolicyLossFn]:
         return func
 
     return decorator
+
+
+register_policy_loss("rlcsd")(compute_policy_loss_rlcsd)
 
 
 def get_policy_loss_fn(name):

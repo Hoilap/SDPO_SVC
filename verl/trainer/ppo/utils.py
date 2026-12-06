@@ -72,7 +72,12 @@ class Role(Enum):
 def need_reference_policy(
     config: DictConfig,
 ) -> bool:
-    return config.algorithm.use_kl_in_reward or config.actor_rollout_ref.actor.use_kl_loss
+    actor = config.actor_rollout_ref.actor
+    return (
+        config.algorithm.use_kl_in_reward
+        or actor.use_kl_loss
+        or actor.get("policy_loss", {}).get("loss_mode") == "rlcsd"
+    )
 
 
 def need_reward_model(

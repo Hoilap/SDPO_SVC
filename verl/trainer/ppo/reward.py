@@ -16,8 +16,8 @@ from __future__ import annotations
 import inspect
 import multiprocessing
 import time
-from collections import defaultdict
 import warnings
+from collections import defaultdict
 from functools import partial
 from typing import TYPE_CHECKING, Any, Optional, cast
 
@@ -216,6 +216,47 @@ def compute_reward_async(data: DataProto, config=None, tokenizer=None, reward_fn
         )
 
     return compute_reward(data, reward_fn)
+
+
+def launch_reward_tasks(data: DataProto, reward_fn: AbstractRewardManager, num_workers: int = 1):
+    """Score ordered, contiguous slices in separate CPU workers.
+
+    Each task reserves one Ray CPU for its controller. Scorers that launch
+    subprocesses must also bound their fan-out to the physical CPU allocation.
+    No coordinator task is used: it could consume the last free Ray CPU while
+    waiting for its own children to be scheduled.
+    """
+    if isinstance(num_workers, bool) or not isinstance(num_workers, int) or num_workers < 1:
+        raise ValueError("async_reward_num_workers must be a positive integer")
+    if not len(data):
+        raise ValueError("Cannot launch reward tasks for an empty batch")
+    split_size = (len(data) + num_workers - 1) // num_workers
+    # Test subprocesses inherit these limits. Otherwise BLAS/OpenMP can create
+    # another thread pool in every child and defeat the subprocess CPU budget.
+    task = compute_reward_async.options(
+        runtime_env={
+            "env_vars": {
+                name: "1"
+                for name in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "NUMEXPR_NUM_THREADS")
+            }
+        }
+    )
+    return [task.remote(data=chunk, reward_fn=reward_fn) for chunk in data.split(split_size)]
+
+
+def collect_reward_tasks(futures) -> tuple[torch.Tensor, dict[str, Any]]:
+    """Join scores in input order, regardless of task completion order."""
+    try:
+        results = ray.get(futures)
+    except BaseException:
+        for future in futures:
+            ray.cancel(future)
+        raise
+    reward_extra_info = defaultdict(list)
+    for _, extras in results:
+        for key, values in extras.items():
+            reward_extra_info[key].extend(values)
+    return torch.cat([scores for scores, _ in results], dim=0), dict(reward_extra_info)
 
 
 @ray.remote(num_cpus=3)

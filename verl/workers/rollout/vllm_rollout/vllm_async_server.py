@@ -508,8 +508,9 @@ class vLLMHttpServer:
             # Default to a calculation that considers configured lengths
             max_tokens = self.config.response_length + self.config.prompt_length - len(prompt_ids)
 
-        # Clamp max_tokens to the valid range [0, max_possible_tokens]
-        max_tokens = max(0, min(max_tokens, max_possible_tokens))
+        # Enforce the response budget even for short prompts or explicit sampling
+        # overrides, as well as the remaining model context budget.
+        max_tokens = max(0, min(max_tokens, self.config.response_length, max_possible_tokens))
 
         assert max_tokens <= max_possible_tokens, (
             f"max_tokens {max_tokens} exceeds available context space {max_possible_tokens}"

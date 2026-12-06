@@ -682,6 +682,7 @@ class DataParallelPPOActor(BasePPOActor):
         loss_mode = self.config.policy_loss.get("loss_mode", "vanilla")
 
         self_distillation_enabled = loss_mode == "sdpo"
+        rlcsd_enabled = loss_mode == "rlcsd"
         self_distillation_cfg = getattr(self.config, "self_distillation", None)
         if self_distillation_enabled:
             self_distillation_required_keys = {
@@ -707,6 +708,8 @@ class DataParallelPPOActor(BasePPOActor):
             select_keys.append("ref_log_prob")
         if self_distillation_enabled:
             select_keys.extend(list(self_distillation_required_keys))
+        if rlcsd_enabled:
+            select_keys.append("rlcsd_path_weights")
         # Include pre-computed IS weights if present in batch
         # Weights are computed centrally in trainer and added to batch when algorithm.rollout_is=True
         if "rollout_is_weights" in data.batch.keys():
@@ -784,12 +787,16 @@ class DataParallelPPOActor(BasePPOActor):
                     else:
                         loss_scale_factor = 1 / self.gradient_accumulation
 
-                    teacher_regularization = self_distillation_cfg.get("teacher_regularization", "ema")
+                    logit_distillation_cfg = None if rlcsd_enabled else self_distillation_cfg
+                    teacher_regularization = (
+                        logit_distillation_cfg.get("teacher_regularization", "ema") if logit_distillation_cfg else None
+                    )
                     if teacher_regularization == "trust-region" and self.use_fused_kernels:
                         raise ValueError("trust-region teacher requires disabling fused kernels to access logits.")
                     # all return: (bsz, response_length)
-                    return_all_logps = self_distillation_cfg.full_logit_distillation and not self_distillation_cfg.distillation_topk
-                    distill_topk = self_distillation_cfg.distillation_topk if self_distillation_cfg.full_logit_distillation else None
+                    full_logit_distillation = bool(logit_distillation_cfg and logit_distillation_cfg.full_logit_distillation)
+                    distill_topk = logit_distillation_cfg.distillation_topk if full_logit_distillation else None
+                    return_all_logps = full_logit_distillation and not distill_topk
                     outputs = self._forward_micro_batch(
                         model_inputs,
                         temperature=temperature,
@@ -804,7 +811,7 @@ class DataParallelPPOActor(BasePPOActor):
                     student_topk_indices = outputs.get("topk_indices") if distill_topk else None
 
                     # for fully_async_policy
-                    if hasattr(self.config, "use_rollout_log_probs") and self.config.use_rollout_log_probs:
+                    if rlcsd_enabled or getattr(self.config, "use_rollout_log_probs", False):
                         old_log_prob = model_inputs["old_log_probs"]
                     else:
                         if on_policy:
@@ -868,6 +875,7 @@ class DataParallelPPOActor(BasePPOActor):
                         # gpg -> verl.trainer.ppo.core_algos.compute_policy_loss_gpg
                         # clip_cov -> verl.trainer.ppo.core_algos.compute_policy_loss_clip_cov
                         policy_loss_fn = get_policy_loss_fn(loss_mode)
+                        loss_kwargs = {"rlcsd_path_weights": model_inputs["rlcsd_path_weights"]} if rlcsd_enabled else {}
 
                         # Compute policy loss (any function is expected to return 2 values)
                         pg_loss, pg_metrics = policy_loss_fn(
@@ -878,6 +886,7 @@ class DataParallelPPOActor(BasePPOActor):
                             loss_agg_mode=loss_agg_mode,
                             config=self.config,
                             rollout_is_weights=rollout_is_weights,
+                            **loss_kwargs,
                         )
                         micro_batch_metrics.update(pg_metrics)
 

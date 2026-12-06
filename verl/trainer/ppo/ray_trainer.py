@@ -44,7 +44,7 @@ from verl.protocol import pad_dataproto_to_divisor, unpad_dataproto
 from verl.single_controller.ray import RayClassWithInitArgs, RayResourcePool, RayWorkerGroup
 from verl.single_controller.ray.base import create_colocated_worker_cls
 from verl.trainer.config import AlgoConfig
-from verl.trainer.ppo import core_algos
+from verl.trainer.ppo import core_algos, rlcsd
 from verl.trainer.ppo.core_algos import AdvantageEstimator, agg_loss
 from verl.trainer.ppo.metric_utils import (
     compute_data_metrics,
@@ -53,7 +53,7 @@ from verl.trainer.ppo.metric_utils import (
     compute_variance_proxy_metrics,
     process_validation_metrics,
 )
-from verl.trainer.ppo.reward import compute_reward, compute_reward_async
+from verl.trainer.ppo.reward import collect_reward_tasks, compute_reward, launch_reward_tasks
 from verl.trainer.ppo.utils import Role, WorkerType, need_critic, need_reference_policy, need_reward_model
 from verl.trainer.ppo.validation_subset import should_validate
 from verl.trainer.ppo.validation_pipeline import ValidationPipeline
@@ -465,6 +465,14 @@ class RayPPOTrainer:
         total_training_steps = len(self.train_dataloader) * self.config.trainer.total_epochs
 
         if self.config.trainer.total_training_steps is not None:
+            if (
+                self.config.actor_rollout_ref.actor.policy_loss.get("loss_mode") == "rlcsd"
+                and self.config.trainer.total_training_steps > total_training_steps
+            ):
+                raise ValueError(
+                    f"RLCSD requested {self.config.trainer.total_training_steps} updates, but the filtered dataset "
+                    f"provides only {total_training_steps} full batches across the configured epochs."
+                )
             total_training_steps = self.config.trainer.total_training_steps
 
         self.total_training_steps = total_training_steps
@@ -725,6 +733,75 @@ class RayPPOTrainer:
             solution_str = self._remove_thinking_trace(solution_str)
         return solution_str
 
+
+    def _prepare_rlcsd_advantages(self, batch: DataProto, reward_tensor: torch.Tensor):
+        cfg = self.config.rlcsd
+        response_mask = batch.batch["response_mask"]
+        uids = batch.non_tensor_batch["uid"]
+        successes = reward_tensor.sum(dim=-1) >= 1.0
+        advantages = rlcsd.binary_group_advantage(successes, uids, response_mask)
+        pairs = rlcsd.select_hints(
+            uids, successes.tolist(), response_mask.any(dim=-1).tolist(), cfg.max_negative_hints,
+            np.random.default_rng([cfg.hint_seed, self.global_steps]),
+        )
+        contrast = torch.zeros_like(advantages)
+        if pairs:
+            responses = batch.batch["responses"]
+            raw_prompts = batch.non_tensor_batch["raw_prompt"]
+            targets, prompts, slices = [], [], []
+            hints = {}
+            for target, positive, negatives in pairs:
+                start = len(targets)
+                for sibling in (positive, *negatives):
+                    if sibling not in hints:
+                        hints[sibling] = self.tokenizer.decode(
+                            responses[sibling][response_mask[sibling].bool()].tolist(), skip_special_tokens=True,
+                        )
+                    prompts.append(rlcsd.teacher_messages(raw_prompts[target], hints[sibling]))
+                    targets.append(target)
+                slices.append(slice(start, len(targets)))
+
+            template_kwargs = dict(self.config.data.get("apply_chat_template_kwargs") or {})
+            template_kwargs.update(
+                tokenize=True, add_generation_prompt=True, return_dict=False, padding=False, truncation=False,
+            )
+            prompt_ids = self.tokenizer.apply_chat_template(prompts, **template_kwargs)
+            prompt_ids = [torch.as_tensor(ids, device=responses.device) for ids in prompt_ids]
+            prompt_mask = torch.nn.utils.rnn.pad_sequence(
+                [torch.ones_like(ids) for ids in prompt_ids], batch_first=True, padding_side="left",
+            )
+            prompt_ids = torch.nn.utils.rnn.pad_sequence(
+                prompt_ids, batch_first=True, padding_value=self.tokenizer.pad_token_id, padding_side="left",
+            )
+            targets = torch.as_tensor(targets, device=responses.device)
+            teacher_responses = responses.index_select(0, targets)
+            attention_mask = torch.cat((prompt_mask, response_mask.index_select(0, targets)), dim=-1)
+            teacher_batch = DataProto.from_dict(tensors={
+                "responses": teacher_responses,
+                "input_ids": torch.cat((prompt_ids, teacher_responses), dim=-1),
+                "attention_mask": attention_mask,
+                "position_ids": compute_position_id_with_mask(attention_mask),
+            })
+            dp_size = self._get_dp_size(self.ref_policy_wg, "actor")
+            teacher_batch, pad_size = pad_dataproto_to_divisor(teacher_batch, dp_size)
+            scores = unpad_dataproto(self._compute_ref_log_prob(teacher_batch), pad_size).batch["ref_log_prob"]
+            for (target, _, _), hint_slice in zip(pairs, slices, strict=True):
+                positive_lp, *negative_lp = scores[hint_slice]
+                contrast[target] = positive_lp.float() - rlcsd.log_mean_probability(torch.stack(negative_lp))
+
+        modulated, weights, selected = rlcsd.prepare_advantages(
+            advantages, contrast, response_mask, tau=cfg.tau, scale=cfg.scale,
+            threshold=cfg.threshold, weight=cfg.weight,
+        )
+        batch.batch["advantages"] = modulated
+        batch.batch["returns"] = advantages
+        batch.batch["rlcsd_path_weights"] = weights
+        return {
+            "rlcsd/paired_rollout_fraction": len(pairs) / len(batch),
+            "rlcsd/negative_hints_per_pair": sum(len(neg) for _, _, neg in pairs) / max(len(pairs), 1),
+            "rlcsd/selected_token_fraction": (selected.sum() / response_mask.sum().clamp_min(1)).item(),
+            "rlcsd/verifier_success_rate": successes.float().mean().item(),
+        }
 
     def _maybe_build_self_distillation_batch(
         self,
@@ -1038,7 +1115,22 @@ class RayPPOTrainer:
         metrics = self._val_metrics_update(data_sources, sample_uids, reward_extra_infos_dict, sample_turns)
         metrics.update({"val-timing/" + key: value for key, value in pipeline_timing.items()})
         if val_data_dir:
+            questions_by_source = {}
+            samples_by_source = {}
+            for source in set(data_sources):
+                questions_by_source[str(source)] = len({
+                    uid for src, uid in zip(data_sources, sample_uids, strict=True) if src == source
+                })
+                samples_by_source[str(source)] = int((data_sources == source).sum())
             self._dump_validation_metrics(metrics, len(sample_scores), val_data_dir, {
+                "evaluation_kind": "test" if self.config.trainer.get("val_only", False) else "valid",
+                "sampling_fraction": 1.0 if self.config.trainer.get("val_only", False)
+                    else self.config.data.get("training_val_fraction", 0.1),
+                "sampling_seed": self.config.data.get("training_val_seed", 42),
+                "responses_per_question": validation_rollouts,
+                "num_questions": sum(questions_by_source.values()),
+                "questions_by_source": questions_by_source,
+                "samples_by_source": samples_by_source,
                 "pipeline_timing": pipeline_timing,
             })
         return metrics
@@ -1280,6 +1372,34 @@ class RayPPOTrainer:
             worker_group=self.actor_rollout_wg,
             rm_resource_pool=rm_resource_pool,
         )
+
+    def _save_final_hf_model(self, target=None):
+        """Publish a weights-only HF checkpoint at the requested path or stage boundary."""
+        import shutil
+        import tempfile
+
+        is_final = target is None
+        target = os.path.abspath(self.config.trainer.final_hf_model_dir if is_final else target)
+        contents = list(self.config.actor_rollout_ref.actor.checkpoint.save_contents)
+        if contents != ["hf_model"] or self.config.trainer.save_freq > 0:
+            raise ValueError("HF weight export requires save_freq <= 0 and save_contents=['hf_model']")
+        if os.path.exists(target):
+            raise FileExistsError(f"Refusing to overwrite HF model: {target}")
+        os.makedirs(os.path.dirname(target), exist_ok=True)
+        staging = tempfile.mkdtemp(prefix=".hf-export-", dir=os.path.dirname(target))
+        # Retain staging on failure for diagnosis. Only publish a complete export.
+        self.actor_rollout_wg.save_checkpoint(staging, None, self.global_steps, max_ckpt_to_keep=None)
+        exported = os.path.join(staging, "huggingface")
+        if not os.path.isfile(os.path.join(exported, "config.json")) or not any(
+            name.endswith((".safetensors", ".bin")) for name in os.listdir(exported)
+        ):
+            raise RuntimeError(f"Incomplete HF export: {exported}")
+        os.rename(exported, target)
+        shutil.rmtree(staging)
+        if is_final:
+            print(f"Final HF model exported to: {target}")
+        else:
+            print(f"HF model exported at step {self.global_steps} to: {target}")
 
     def _save_checkpoint(self):
         from verl.utils.fs import local_mkdir_safe
@@ -1699,6 +1819,7 @@ class RayPPOTrainer:
 
         # we start from step 1
         self.global_steps += 1
+        hf_checkpoint_steps = set(self.config.trainer.get("hf_checkpoint_steps", []))
         last_val_metrics = None
         self.max_steps_duration = 0
 
@@ -1819,9 +1940,12 @@ class RayPPOTrainer:
                             batch = batch.union(reward_tensor)
 
                         # Compute or extract reward for training
-                        if self.config.reward_model.launch_reward_fn_async:
-                            future_reward = compute_reward_async.remote(
-                                data=batch, config=self.config, tokenizer=self.tokenizer
+                        reward_is_async = self.config.reward_model.launch_reward_fn_async and "rm_scores" not in batch.batch
+                        if reward_is_async:
+                            future_reward = launch_reward_tasks(
+                                batch,
+                                self.reward_fn,
+                                num_workers=self.config.reward_model.get("async_reward_num_workers", 1),
                             )
                         else:
                             reward_tensor, reward_extra_infos_dict = self._compute_or_extract_reward(
@@ -1869,7 +1993,8 @@ class RayPPOTrainer:
 
                     assert "old_log_probs" in batch.batch, f'"old_log_prob" not in {batch.batch.keys()=}'
 
-                    if self.use_reference_policy:
+                    use_rlcsd = self.config.actor_rollout_ref.actor.policy_loss.loss_mode == "rlcsd"
+                    if self.use_reference_policy and not use_rlcsd:
                         # compute reference log_prob
                         with marked_timer(str(Role.RefPolicy), timing_raw, color="olive"):
                             ref_log_prob = self._compute_ref_log_prob(batch)
@@ -1881,11 +2006,15 @@ class RayPPOTrainer:
                             values = self._compute_values(batch)
                             batch = batch.union(values)
 
+                    # Reward is needed for advantages and parameter updates, but
+                    # CPU scoring can overlap the GPU forward passes above.
+                    if reward_is_async:
+                        with marked_timer("reward_wait", timing_raw, color="yellow"):
+                            reward_tensor, reward_extra_infos_dict = collect_reward_tasks(future_reward)
+
                     with marked_timer("adv", timing_raw, color="brown"):
                         # we combine with rule-based rm
                         reward_extra_infos_dict: dict[str, list]
-                        if self.config.reward_model.launch_reward_fn_async:
-                            reward_tensor, reward_extra_infos_dict = ray.get(future_reward)
                         batch.batch["token_level_scores"] = reward_tensor
 
                         self_distillation_data = self._maybe_build_self_distillation_batch(batch, reward_tensor, reward_extra_infos_dict)
@@ -1926,15 +2055,19 @@ class RayPPOTrainer:
                             "norm_adv_by_std_in_grpo", True
                         )  # GRPO adv normalization factor
 
-                        batch = compute_advantage(
-                            batch,
-                            adv_estimator=self.config.algorithm.adv_estimator,
-                            gamma=self.config.algorithm.gamma,
-                            lam=self.config.algorithm.lam,
-                            num_repeat=self.config.actor_rollout_ref.rollout.n,
-                            norm_adv_by_std_in_grpo=norm_adv_by_std_in_grpo,
-                            config=self.config.algorithm,
-                        )
+                        if use_rlcsd:
+                            with marked_timer("rlcsd_teacher", timing_raw, color="olive"):
+                                metrics.update(self._prepare_rlcsd_advantages(batch, reward_tensor))
+                        else:
+                            batch = compute_advantage(
+                                batch,
+                                adv_estimator=self.config.algorithm.adv_estimator,
+                                gamma=self.config.algorithm.gamma,
+                                lam=self.config.algorithm.lam,
+                                num_repeat=self.config.actor_rollout_ref.rollout.n,
+                                norm_adv_by_std_in_grpo=norm_adv_by_std_in_grpo,
+                                config=self.config.algorithm,
+                            )
 
                     # update critic
                     if self.use_critic:
@@ -1955,6 +2088,15 @@ class RayPPOTrainer:
                     rollout_data_dir = self.config.trainer.get("rollout_data_dir", None)
                     if rollout_data_dir:
                         self._log_rollout_data(batch, reward_extra_infos_dict, timing_raw, rollout_data_dir)
+
+                if self.global_steps in hf_checkpoint_steps:
+                    target = os.path.join(self.config.trainer.default_local_dir, f"global_step_{self.global_steps}")
+                    with marked_timer("export_step_hf_model", timing_raw, color="green"):
+                        self._save_final_hf_model(target)
+
+                if is_last_step and self.config.trainer.get("final_hf_model_dir"):
+                    with marked_timer("export_final_hf_model", timing_raw, color="green"):
+                        self._save_final_hf_model()
 
                 # Check if the ESI (Elastic Server Instance)/training plan is close to expiration.
                 esi_close_to_expiration = should_save_ckpt_esi(

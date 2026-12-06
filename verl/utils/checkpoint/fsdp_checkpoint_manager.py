@@ -332,8 +332,9 @@ class FSDPCheckpointManager(BaseCheckpointManager):
                 else:
                     raise NotImplementedError(f"Unknown architecture {model_config['architectures']}")
 
+                dtype = next(tensor.dtype for tensor in state_dict.values() if tensor.is_floating_point())
                 with init_empty_weights():
-                    save_model = auto_model_cls.from_config(model_config, torch_dtype=torch.bfloat16)
+                    save_model = auto_model_cls.from_config(model_config, torch_dtype=dtype)
                 save_model.to_empty(device="cpu")
 
                 if save_model.can_generate():
