@@ -1,0 +1,9 @@
+{
+  "validation_job": 678816,
+  "analysis_job": 678818,
+  "status": "computing",
+  "models": 10,
+  "matrices": 2520,
+  "probes": 12600,
+  "D": "retained Top64"
+}

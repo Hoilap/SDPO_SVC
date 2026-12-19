@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-246957-lr1e-5-w0-ep1",
+  "method": "sdpo",
+  "config_key": "lr1e-5__w0__ep1",
+  "source_path": "outputs/four_stage/sdpo-246957-lr1e-5-w0-ep1",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

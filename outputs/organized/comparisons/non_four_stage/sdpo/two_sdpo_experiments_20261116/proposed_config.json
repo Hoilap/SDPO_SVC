@@ -1,0 +1,111 @@
+{
+  "status": "submitted",
+  "method": "standard_sdpo",
+  "full_parameter": true,
+  "lora_rank": 0,
+  "svc": false,
+  "experiments": {
+    "base_math50_science50": {
+      "initial_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+      "stages": {
+        "math": 50,
+        "science": 50
+      },
+      "science_initialization": "Math stage final HF model",
+      "optimizer_reset_at_boundary": true,
+      "teacher_reset_at_boundary": true
+    },
+    "base_math10_science10": {
+      "initial_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+      "stages": {
+        "math": 10,
+        "science": 10
+      },
+      "science_initialization": "Math stage final HF model",
+      "optimizer_reset_at_boundary": true,
+      "teacher_reset_at_boundary": true
+    }
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 1e-05,
+    "scheduler": "constant",
+    "warmup_steps": 0,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "clip_grad": 1.0,
+    "train_batch_size": 32,
+    "ppo_mini_batch_size": 32,
+    "ppo_micro_batch_size_per_gpu": 1,
+    "ppo_epochs": 1,
+    "rollout_n": 4,
+    "rollout_temperature": 1.0,
+    "rollout_top_p": 1.0,
+    "rollout_top_k": -1,
+    "max_prompt_length": 2048,
+    "max_response_length": 2048,
+    "max_model_len": 18944,
+    "train_max_samples": 3000,
+    "training_val_fraction": 0.1,
+    "training_val_seed": 42,
+    "seed": 42,
+    "rollout_seed": 0,
+    "math_shuffle": false,
+    "science_shuffle": true,
+    "gradient_checkpointing": true,
+    "save_freq": -1,
+    "resume_mode": "disable",
+    "val_before_train": false,
+    "test_freq": -1
+  },
+  "sdpo": {
+    "loss_mode": "sdpo",
+    "full_logit_distillation": true,
+    "distillation_topk": 100,
+    "distillation_add_tail": true,
+    "alpha": 0.5,
+    "teacher_regularization": "ema",
+    "teacher_update_rate": 0.05,
+    "teacher_init_alpha": 1.0,
+    "dont_reprompt_on_self_success": true,
+    "max_reprompt_len": 10240,
+    "is_clip": 2.0,
+    "rollout_is": "token",
+    "teacher_initialization": "Each stage starts teacher from that stage student initial weights"
+  },
+  "data": {
+    "math": "Same training selection as standard SDPO reference: first 3000 Math rows, then existing length/split filters",
+    "science": "Same training selection as standard SDPO reference: seed-42 random 3000 rows across four Science disciplines, then existing length/split filters"
+  },
+  "export": {
+    "during_training_checkpoints": false,
+    "after_each_stage": "Export final HF weights only, for stage transition and retaining trained result",
+    "save_contents": [
+      "hf_model"
+    ],
+    "save_optimizer": false,
+    "save_scheduler": false,
+    "save_rng": false
+  },
+  "resources_per_experiment": {
+    "partition": "gpu_chen",
+    "nodes": 1,
+    "gpus": 4,
+    "cpus": 16,
+    "memory_mb": 460000,
+    "strategy": "fsdp",
+    "rollout_tensor_parallel_size": 2
+  },
+  "launch_requirements": [
+    "Configuration/data/source preflight must pass",
+    "Check scheduler for duplicate submissions"
+  ],
+  "note": "Both independent base -> Math -> Science jobs submitted; final HF exports only. Existing manager repository modifications and earlier jobs preserved; no commit or push.",
+  "jobs": {
+    "m10-s10": "668978",
+    "m50-s50": "668980"
+  }
+}

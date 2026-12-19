@@ -1,0 +1,29 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "actor_shards": [
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/math/global_step_50/actor/model_world_size_4_rank_0.pt",
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/math/global_step_50/actor/model_world_size_4_rank_1.pt",
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/math/global_step_50/actor/model_world_size_4_rank_2.pt",
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/math/global_step_50/actor/model_world_size_4_rank_3.pt"
+  ],
+  "original_eval_checkpoint": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/01-math-raw",
+  "step": 50,
+  "original_lr": 1e-06,
+  "scale": 6.57,
+  "dtype": "FP32",
+  "formula": "base + 6.57 * (actor - base)",
+  "weight_count": 398,
+  "tied_weights_omitted": [
+    "lm_head.weight"
+  ],
+  "model_path": "/share/home/dengkn/SDPO_SVC/outputs/math50_checkpoint_similarity_20261205/669355-50-delta6p57x",
+  "sampled_formula_verified": [
+    "model.layers.0.self_attn.k_proj.weight",
+    "model.layers.35.self_attn.v_proj.weight"
+  ],
+  "expected_projection_update_norm": 3.0834842851685202,
+  "reference_projection_update_norm": 3.0817387112025254,
+  "export_job": 737390,
+  "evaluation_job": 737391,
+  "cancelled_evaluation_job": 737387
+}

@@ -1,0 +1,24 @@
+{
+  "archive_CRC_pass": true,
+  "recorded_sha256_pass": true,
+  "matrix_checkpoint_pairs": 756,
+  "exact_precision_pairs": 756,
+  "max_independent_BF16_energy_fraction_error": 1.3322676295501878e-15,
+  "max_recomputed_SST_R_free_error": 0.0,
+  "FP32_paired_comparisons": [
+    {
+      "checkpoint": "668499",
+      "reference": "669355-50",
+      "matrix_count": 252,
+      "R_free_greater_than_baseline": 187,
+      "R_free_mean_difference": 0.007753361946302516
+    },
+    {
+      "checkpoint": "674031",
+      "reference": "669355-50",
+      "matrix_count": 252,
+      "R_free_greater_than_baseline": 28,
+      "R_free_mean_difference": -0.019798107641238915
+    }
+  ]
+}

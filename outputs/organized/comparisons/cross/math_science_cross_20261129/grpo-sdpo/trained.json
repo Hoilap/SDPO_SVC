@@ -1,0 +1,5 @@
+{
+  "model": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/grpo-sdpo/hf_models/02-science-raw",
+  "actor": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/grpo-sdpo/checkpoints/science/global_step_50/actor",
+  "steps": 50
+}

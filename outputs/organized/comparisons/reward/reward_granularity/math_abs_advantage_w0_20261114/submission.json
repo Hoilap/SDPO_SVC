@@ -1,0 +1,20 @@
+{
+  "job_id": "667949",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output=/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/logs/%j.out",
+    "--error=/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/logs/%j.err",
+    "--export=ALL,MATH_GROUP_SOURCE=/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/source,MATH_GROUP_REFERENCE=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103,MATH_GROUP_ROOT=/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114",
+    "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/source/experiments/continual/sdpo_group_math.sbatch"
+  ],
+  "source": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/source",
+  "output": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_667949",
+  "log_out": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/logs/667949.out",
+  "log_err": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/logs/667949.err",
+  "group_reward_gate": false,
+  "group_reward_weighting": "abs_advantage",
+  "uniform_fallback": true,
+  "reference_job": "579948",
+  "manager_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae"
+}

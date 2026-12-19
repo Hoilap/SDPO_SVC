@@ -1,0 +1,32 @@
+{
+  "models": 10,
+  "science10_models": 3,
+  "science50_models": 7,
+  "matrix_records": 2520,
+  "normalized_probe_records": 12600,
+  "verified_math_content_hashes": 2520,
+  "max_D_angle_identity_error": 1.5265566588595902e-16,
+  "real_probe_max_absolute_error": 9.37035171677536e-13,
+  "sha256": {
+    "results.json": "45573af503fb836196d208d59de558303ae0d457fb7d391166f4ad716c4c772c",
+    "summary.csv": "f94e7501dc21ec22c1821a62482e5f48e04245c888decf11ebc2a136e815d752",
+    "actual.csv": "158d6f2b0359e6ad994a29231013282100f1f0db76ea838236a4c706c5b1c6fe",
+    "per_matrix.csv": "d2cf1d856e094aaab522138401c1aa2112beeb86ba6ae0ae316509337c45120e",
+    "by_layer.csv": "b1be510709111279ae6a3d5c5d6255d0322ac671daaeb5053a7db0c78eaec8fb",
+    "by_projection.csv": "d65cc17aa3a8d33029553920703a4bcfddc69482e2279f49b200bff0641e3558",
+    "boundary_diagnostics.csv": "16a3d9260351f92bc9778c175e0de84ecb7f1a999b87406e20a0786490ece2cf",
+    "equal_step_curves.png": "3d110c1deefb6de50b7e45e5a6d6686858e320b8ae0d94ba97068066ca8e420c",
+    "equal_step_curves.pdf": "e2698709d9111450c35d6de6dc3bd01dc5264682bb79f50b88a4aaf98e400f12",
+    "validation.json": "ad6c95bc40cc864fc7b8c631fc6201c565a08405c63f6f2d72a15b700ccbd418",
+    "reader_validation.json": "4c6d47aaab1ef3ab7ef40e8ca854dd1239fe7c69afe6db3e21e85c91d7ad8821",
+    "manifest.json": "1bb69738e35c7ee24e40547e963b558a9a7d29ee4f00d4859f7655a525734809",
+    "measure_equal_step_geometry.py": "5549a7e76f7ffd6f5e8cca093ef20e3a3906ebedd03290202c549f2f7f160927",
+    "plot_results.py": "86b60758aeee89e2591cc82682ba6376543f9c20d63f4df508c171d1e3612e75",
+    "verify_results.py": "82652d07be45f0d300b6c08face2a9ab12bfe5893501c4ac079cc3309d3d5e28",
+    "validate.py": "f1562929933a025dd2ab7edf413a02bd560b7e3591cd87d93f05f767f9e2a8cf",
+    "validate_reader.py": "82499f11092d9e12213df7149984b802732bf41d06ed54452e5e6fc64fa8d752",
+    "run.sbatch": "a8626b3edc8a4bc83b32e5a6f59f9b8f8073ddc11b38d64fe032ac4f06ca2378",
+    "validate.sbatch": "2f545d22a6253b1fca522f1d1a0ec8dec31d25adf1b11a9de01d0e397df5bb8b",
+    "validate_reader.sbatch": "80747cc40c45c8a8d1f13ddff98b12b919e56bfeb45734fc183573b8ac4137c8"
+  }
+}

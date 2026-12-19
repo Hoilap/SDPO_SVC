@@ -1,0 +1,93 @@
+{
+  "scope": "Manual inspection of displayed output excerpts; verifies answer extraction, not correctness of every reasoning step. Convenience sample, not a random audit.",
+  "reviewed": [
+    {
+      "job": "196419",
+      "stage": "science_step_93",
+      "source": "math",
+      "category": "recovered_box",
+      "archive_line_zero_based": 1,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196419",
+      "stage": "science_step_93",
+      "source": "math",
+      "category": "recovered_box",
+      "archive_line_zero_based": 52,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196419",
+      "stage": "science_step_93",
+      "source": "math",
+      "category": "recovered_fallback",
+      "archive_line_zero_based": 57,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196419",
+      "stage": "science_step_93",
+      "source": "math",
+      "category": "recovered_fallback",
+      "archive_line_zero_based": 184,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196419",
+      "stage": "science_step_93",
+      "source": "math500",
+      "category": "recovered_box",
+      "archive_line_zero_based": 492,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196419",
+      "stage": "science_step_93",
+      "source": "math500",
+      "category": "recovered_box",
+      "archive_line_zero_based": 536,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196419",
+      "stage": "science_step_93",
+      "source": "math500",
+      "category": "recovered_fallback",
+      "archive_line_zero_based": 494,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196419",
+      "stage": "science_step_93",
+      "source": "math500",
+      "category": "recovered_fallback",
+      "archive_line_zero_based": 507,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196420",
+      "stage": "science_step_93",
+      "source": "math",
+      "category": "recovered_box",
+      "archive_line_zero_based": 0,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196420",
+      "stage": "science_step_93",
+      "source": "math500",
+      "category": "recovered_box",
+      "archive_line_zero_based": 492,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    },
+    {
+      "job": "196420",
+      "stage": "science_step_93",
+      "source": "math500",
+      "category": "recovered_box",
+      "archive_line_zero_based": 497,
+      "finding": "Extracted value is explicitly given as a final answer in the displayed output."
+    }
+  ]
+}

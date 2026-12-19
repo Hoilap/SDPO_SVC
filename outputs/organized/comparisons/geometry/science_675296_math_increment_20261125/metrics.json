@@ -1,0 +1,46 @@
+{
+  "metrics": {
+    "bottom50_frobenius_norm": 1.2944346988846047,
+    "E_bottom50_pct": 11.512147545714972,
+    "top1_frobenius_norm": 1.8576459590392032,
+    "E_top1_pct": 23.70947563111052,
+    "pooled_nss": 3.510747738861412e-05,
+    "mean_matrix_nss": 4.300832780332082e-05,
+    "mean_max_principal_angle_deg": 1.1294174334194738,
+    "global_max_principal_angle_deg": 13.810871634572523
+  },
+  "matrix_count": 252,
+  "rank": 64,
+  "largest_angle_matrix": "model.layers.28.self_attn.v_proj.weight",
+  "base_cache": null,
+  "cache_hits": 0,
+  "training_job": 675296,
+  "reference_job": 668478,
+  "reference_stage": "math",
+  "reference_step": 50,
+  "target_stage": "science",
+  "target_step": 50,
+  "checkpoint_type": "raw",
+  "base": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_668478/hf_models/step_50",
+  "target": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/math_science_668478_20261122/hf_models/02-science-raw",
+  "delta": "W_science - W_math",
+  "total_delta_energy": 14.554723026462176,
+  "base_storage_types": [
+    "BF16"
+  ],
+  "target_storage_types": [
+    "BF16"
+  ],
+  "delta_svd": "FP32 full SVD",
+  "weight_geometry": "FP64 smaller Gram eigendecomposition",
+  "shard_sha256": {
+    "base": {
+      "model-00001-of-00002.safetensors": "48128f64f61bf8330edd5b504a63e7cb12471dfa50e79b00cfda51bce86173af",
+      "model-00002-of-00002.safetensors": "4189c219fd8b14628b6c94d0c3d6d9726953f224a4ab86f37e06c110e1f3b9ac"
+    },
+    "target": {
+      "model-00001-of-00002.safetensors": "2aefe3a04d35589f72bf931f926c59a9327efe9f48dd62d59d2e2ad1a45ba98b",
+      "model-00002-of-00002.safetensors": "957f824ccf6917f124777ec9163e82b61baaa61fcf2b9fc88188b7a5485a4e83"
+    }
+  }
+}

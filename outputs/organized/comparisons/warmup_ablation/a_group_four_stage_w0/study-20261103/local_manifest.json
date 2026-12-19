@@ -1,0 +1,194 @@
+{
+  "request": "A-group four-stage SDPO vs SDPO-SVC; all task warmup=0",
+  "remote_study": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103",
+  "source_archive_sha256": "4a84270c3898c96bacb3de0badb8e1c7f8bbe218ac88a95e40b713ea25e1f928",
+  "local_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+  "methods": [
+    "sdpo",
+    "sdpo_svc"
+  ],
+  "stages": [
+    "math",
+    "science",
+    "tool",
+    "code"
+  ],
+  "warmup": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "shared_math_checkpoint": true,
+  "submission_status": "submitted",
+  "training": {
+    "learning_rate": 1e-05,
+    "schedule": "constant",
+    "updates_per_task": 93,
+    "global_batch": 32,
+    "ppo_minibatch": 32,
+    "microbatch_per_gpu": 1,
+    "rollouts_per_prompt": 4,
+    "tensor_parallel": 2,
+    "max_prompt_tokens": 2048,
+    "max_response_tokens": 2048,
+    "seed": 42,
+    "rollout_seed": 0,
+    "ray_cpus": 16
+  },
+  "evaluation": {
+    "responses_per_question": 8,
+    "max_response_tokens": 8192,
+    "cumulative": true,
+    "dump_generations": true,
+    "scorer": "A-group frozen strict scorer"
+  },
+  "svc": {
+    "rank": 64,
+    "oversample": 8,
+    "niter": 2,
+    "alpha": 1,
+    "strength": 0.5,
+    "seed": 0
+  },
+  "transport": "SSH through existing Tailscale daemon; isolated source snapshot; remote worktree preserved",
+  "jobs": {
+    "preflight": {
+      "job_id": "588395",
+      "state": "COMPLETED",
+      "node": "5500-node07",
+      "cpus": 2,
+      "gpus": 0,
+      "exit_code": "0:0",
+      "elapsed": "00:09:02"
+    },
+    "shared_math": {
+      "job_id": "579948",
+      "state": "COMPLETED",
+      "reason": null,
+      "dependency": null,
+      "gpus": 4,
+      "cpus": 16,
+      "min_cpus_per_node": 16,
+      "node": "5500-node07",
+      "ray_cpus": 16,
+      "start_server_time": "2026-11-04T13:45:14",
+      "exit_code": "0:0",
+      "elapsed": "05:37:36",
+      "end_server_time": "2026-11-04T19:22:50",
+      "completion_markers": [
+        "shared_math/complete.json",
+        "shared_math/math_complete.json"
+      ]
+    },
+    "sdpo": {
+      "job_id": "579949",
+      "state": "RUNNING",
+      "reason": null,
+      "dependency": "afterok:579948",
+      "gpus": 4,
+      "cpus": 16,
+      "min_cpus_per_node": 16,
+      "node": "5500-node07"
+    },
+    "sdpo_svc": {
+      "job_id": "579950",
+      "state": "PENDING",
+      "reason": "Resources",
+      "dependency": "afterok:579948",
+      "gpus": 4,
+      "cpus": 16,
+      "min_cpus_per_node": 16
+    }
+  },
+  "last_confirmed_scheduler_state": "579948 COMPLETED0:0 elapsed5h37m36s with both completion markers; 579949 RUNNING; 579950 PENDING Resources",
+  "post_submission_check": "2026-11-04: Math Slurm RUNNING and Ray initialization invoked with16 CPUs; no first optimizer step claimed",
+  "log_paths": {
+    "preflight": [
+      "/share/home/dengkn/SDPO_SVC/logs/a4-w0-preflight-579947.out",
+      "/share/home/dengkn/SDPO_SVC/logs/a4-w0-preflight-579947.err"
+    ],
+    "shared_math": [
+      "/share/home/dengkn/SDPO_SVC/logs/a4-w0-579948.out",
+      "/share/home/dengkn/SDPO_SVC/logs/a4-w0-579948.err"
+    ],
+    "sdpo": [
+      "/share/home/dengkn/SDPO_SVC/logs/a4-w0-579949.out",
+      "/share/home/dengkn/SDPO_SVC/logs/a4-w0-579949.err"
+    ],
+    "sdpo_svc": [
+      "/share/home/dengkn/SDPO_SVC/logs/a4-w0-579950.out",
+      "/share/home/dengkn/SDPO_SVC/logs/a4-w0-579950.err"
+    ]
+  },
+  "resource_repair": {
+    "date": "2026-11-04",
+    "node_total_cpus": 56,
+    "other_job": "578163",
+    "other_job_cpus": 40,
+    "available_before_preflight": 16,
+    "failed_preflight": "579947",
+    "failure": "KeyError: seed in preflight assertion; vLLM seed default is0",
+    "replacement_preflight": "588395",
+    "preflight_cpus": 2,
+    "training_cpus": 16,
+    "ray_cpus_training_and_test": 16,
+    "other_job_modified": false,
+    "min_cpus_per_node": 16,
+    "residual_constraint_fixed": "MinCPUsNode remained24 after NumCPUs/CPUsPerTask update; set16 on all3 pending jobs and release579948"
+  },
+  "restart_20261105": {
+    "original_jobs": [
+      579948,
+      579949,
+      579950
+    ],
+    "sdpo_svc": {
+      "job_id": 588594,
+      "state": "COMPLETED",
+      "reason": "Resources",
+      "exit_code": "0:0",
+      "elapsed": "05:14:44"
+    },
+    "sdpo": {
+      "job_id": 588595,
+      "state": "RUNNING",
+      "reason": "Dependency",
+      "dependency": "afterany:588594",
+      "stage": "code",
+      "latest_step": 61,
+      "total_steps": 93
+    },
+    "freed_bytes": 141757810130,
+    "preflight": "PASSED: frozen source, input file stats, model shard headers, identical Science training commands, 64MiB write/fsync",
+    "settings": "A-group warmup=0; 93 updates/stage; 4GPU/16CPU; shared completed raw Science for strict paired SVC; final checkpoint only, removed after successful HF export",
+    "remote_root": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105",
+    "code_validation": [
+      "py_compile",
+      "bash -n",
+      "mock orchestration: both arms and SVC previous-model chain",
+      "git diff --check"
+    ],
+    "resource_blocker": {
+      "job_id": 588590,
+      "user": "root",
+      "name": "admin-vram-hold",
+      "gpus": 7,
+      "node": "5500-node07"
+    },
+    "cpu_constraints_verified": {
+      "NumCPUs": 16,
+      "CPUsPerTask": 16,
+      "MinCPUsNode": 16
+    },
+    "diagnostics_20261106": {
+      "svc_tool_code": "all test scores zero, incorrect_format=1.0 across sources; inspected outputs empty",
+      "svc_tool_training_step93": {
+        "entropy": 0,
+        "mean_response_tokens": 1,
+        "mean_reward": 0
+      },
+      "interpretation": "Collapse already present during Tool training before Tool boundary SVC; causal role of calibration unproven"
+    }
+  }
+}

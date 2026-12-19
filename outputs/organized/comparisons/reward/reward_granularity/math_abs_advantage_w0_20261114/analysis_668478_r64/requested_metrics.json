@@ -1,0 +1,48 @@
+{
+  "training_job": 668478,
+  "analysis_job": "668512",
+  "step": 50,
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "trained": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_668478/hf_models/step_50",
+  "matrix_count": 252,
+  "rank": 64,
+  "metrics": {
+    "pooled_nss": 2.8404679345386024e-05,
+    "mean_matrix_nss": 3.438781087528512e-05,
+    "mean_max_principal_angle_deg": 0.9088243053609069,
+    "global_max_principal_angle_deg": 12.941602959444175,
+    "bottom50_energy_fraction": 0.12727031366207464,
+    "top1_energy_fraction": 0.24020358306843548,
+    "bottom50_energy_pct": 12.727031366207465,
+    "top1_energy_pct": 24.020358306843548,
+    "full_update_norm": 3.054014651052751,
+    "bottom50_norm": 1.0895186616543915,
+    "top1_norm": 1.4967899444208925
+  },
+  "worst_angle_matrix": {
+    "model": "SDPO abs_advantage 668478 step50",
+    "matrix": "model.layers.28.self_attn.v_proj.weight",
+    "shape": [
+      1024,
+      2560
+    ],
+    "base_relative_gap_at_r": 0.00015258226359859245,
+    "trained_relative_gap_at_r": 0.00013280560585370528,
+    "spectral_change_sq": 1.9857289781739532e-06,
+    "base_energy": 1596.4481451367174,
+    "nss": 3.5268141819297315e-05,
+    "max_principal_angle_deg": 12.941602959444175
+  },
+  "definitions": {
+    "nss": "W spectra, fp64 smaller-Gram eigh; pooled energy ratio or per-matrix arithmetic mean.",
+    "angles": "Top-64 left singular subspaces of W; degrees; arithmetic mean of per-matrix maxima or global maximum.",
+    "energy": "Spectrum of delta W; pooled squared singular values; bottom floor(r/2), top ceil(r/100)."
+  },
+  "training_config": {
+    "trainer.total_training_steps": "50",
+    "actor_rollout_ref.actor.self_distillation.gradient_mode": "direct",
+    "actor_rollout_ref.actor.self_distillation.group_reward_gate": "False",
+    "actor_rollout_ref.actor.self_distillation.group_reward_weighting": "abs_advantage"
+  },
+  "evaluation_status": "Failed after training and HF export: legacy evaluator does not accept --max-response-length."
+}

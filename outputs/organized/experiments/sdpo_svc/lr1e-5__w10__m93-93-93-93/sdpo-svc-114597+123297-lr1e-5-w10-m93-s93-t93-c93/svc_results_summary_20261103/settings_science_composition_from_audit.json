@@ -1,0 +1,26 @@
+{
+  "source": "outputs/reference_length_audit/2026-10-19/statistics.json",
+  "caveat": "Counts from saved 2026-10-19 data audit; historical byte-identical dataset versions not separately archived.",
+  "composition": [
+    {
+      "subject": "biology",
+      "total_rows": 450,
+      "first3000_rows": 450
+    },
+    {
+      "subject": "chemistry",
+      "total_rows": 1890,
+      "first3000_rows": 1890
+    },
+    {
+      "subject": "material",
+      "total_rows": 841,
+      "first3000_rows": 660
+    },
+    {
+      "subject": "physics",
+      "total_rows": 720,
+      "first3000_rows": 0
+    }
+  ]
+}

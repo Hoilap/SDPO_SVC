@@ -1,0 +1,8 @@
+{
+  "experiment_id": "lora_tail_668542_20261116",
+  "method": "sdpo_lora",
+  "config_key": "unspecified",
+  "source_path": "outputs/lora_tail_668542_20261116",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

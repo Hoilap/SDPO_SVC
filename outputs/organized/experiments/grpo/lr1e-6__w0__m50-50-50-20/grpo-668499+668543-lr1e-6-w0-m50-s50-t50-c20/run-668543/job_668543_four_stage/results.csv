@@ -1,0 +1,5 @@
+stage,math,math500,gpqa,sciknoweval,tooluse,livecodebench,livecodebench_score_mean8,source
+Math,48.125,76.375,,,,,,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/evaluation/01-math/0.metrics.json
+Science,45.416666666666664,76.625,59.785353535353536,56.451612903225815,,,,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/02-science/0.metrics.json
+Tool,46.875,75.97500000000001,58.58585858585859,55.90437788018433,61.21323529411765,,,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/03-tool/0.metrics.json
+Code,47.5,76.225,58.207070707070706,56.7684331797235,62.5,75.18475361843596,56.6875,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/04-code/0.metrics.json

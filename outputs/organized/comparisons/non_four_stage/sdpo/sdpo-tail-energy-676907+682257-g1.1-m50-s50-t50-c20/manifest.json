@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-tail-energy-676907+682257-g1.1-m50-s50-t50-c20",
+  "method": "sdpo",
+  "config_key": "m50-50-50-20__gamma1.1",
+  "source_path": "outputs/four_stage/sdpo-tail-energy-676907+682257-g1.1-m50-s50-t50-c20",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

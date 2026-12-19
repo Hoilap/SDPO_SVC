@@ -1,0 +1,2 @@
+job_id,method,step,lr,base_dtype,target_dtype,matrix_count,effective_rank_energy,directions_90,directions_95,directions_99,prefix_cv_99,full_cv,fixed_tail_cv,prefix_and_full_source
+668543,GRPO,20,1e-06,torch.bfloat16,torch.float32,252,313.9624764711592,615.7579365079365,982.797619047619,1635.404761904762,1.0648158755657895,1.1858198779981128,0.4080029669250275,"actor checkpoint, FP64 Gram, per_matrix_668543.csv"

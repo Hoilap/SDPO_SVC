@@ -1,0 +1,2 @@
+job_id,method,step,lr,base_dtype,target_dtype,matrix_count,effective_rank_energy,directions_90,directions_95,directions_99,prefix_cv_99,full_cv,fixed_tail_cv,prefix_and_full_source
+681989,Sequence reward,20,1e-06,torch.bfloat16,torch.float32,252,338.4596701256545,595.452380952381,935.1388888888889,1587.904761904762,1.0387558413627545,1.1825768316759333,0.4118116855535729,"actor checkpoint, FP64 Gram, per_matrix_681989.csv"

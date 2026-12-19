@@ -1,0 +1,7 @@
+method,after_stage,Math_pct,Math500_pct,GPQA_pct,SciKnowEval_pct,Tool_pct,LiveCodeBench_pct
+shared,Math,40.8333333333,75.5,,,,
+sdpo,Science,0,20.075,29.6717171717,28.5714285714,,
+sdpo_svc,Science,0,20.225,29.797979798,28.5714285714,,
+sdpo,Tool,0,18.95,29.8611111111,23.7039170507,45.7720588235,
+sdpo_svc,Tool,0,0,0,0,0,
+sdpo_svc,Code,0,0,0,0,0,0

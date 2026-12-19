@@ -1,0 +1,2 @@
+bottom50_frobenius_norm,E_bottom50_pct,top1_frobenius_norm,E_top1_pct,pooled_nss,mean_matrix_nss,mean_max_principal_angle_deg,global_max_principal_angle_deg
+0.16795314172519482,22.54438258695917,0.09688699436634002,7.502276193351437,3.151573969451718e-06,3.8795798231974005e-06,0.0831733236140162,0.6177223727155092

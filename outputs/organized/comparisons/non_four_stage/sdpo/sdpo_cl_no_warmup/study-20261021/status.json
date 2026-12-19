@@ -1,0 +1,42 @@
+{
+  "job_id": "215834",
+  "reference_job": "124450",
+  "warmup_steps_all_stages": 0,
+  "study_root": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_no_warmup/study-20261021",
+  "run_root": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_no_warmup/study-20261021/runs/215834",
+  "stdout": "/share/home/dengkn/SDPO_SVC/logs/sdpo-cl-w0-215834.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/logs/sdpo-cl-w0-215834.err",
+  "state": "FAILED",
+  "node": "5500-node07",
+  "gpus": 4,
+  "ray_started": true,
+  "observed_actor_warmup_steps": 0,
+  "task_order": [
+    "math",
+    "science",
+    "tool",
+    "code"
+  ],
+  "profile": "sdpo_try",
+  "max_training_candidates_per_task": 3000,
+  "learning_rate": 1e-05,
+  "all_stage_configuration_audit": "passed; warmup 10 -> 0 is the only training override change",
+  "dataset_preflight": "all four stages passed",
+  "baseline_content_checks": "all five semantic comparisons identical",
+  "result_outputs": [
+    "analysis/retention_matrix.csv",
+    "analysis/dataset_comparison.csv"
+  ],
+  "result_status": "Failed during online logging initialization, before the first optimization step.",
+  "limitations": [
+    "Historical warmup=10 models are a pilot reference, not a newly matched training replication.",
+    "Code is last in the curriculum, so this run cannot measure forgetting after Code."
+  ],
+  "exit_code": "1:0",
+  "end_time": "2026-10-21 16:21:04 Asia/Shanghai",
+  "elapsed": "00:26:51",
+  "reason": "wandb.init raised CommError: 'NoneType' object has no attribute 'get'",
+  "completed_optimizer_steps": 0,
+  "exported_models": 0,
+  "planned_math_training_steps": 93
+}

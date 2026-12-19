@@ -1,0 +1,9 @@
+{
+  "job_id": 589465,
+  "action": "scancel",
+  "scores_verified": true,
+  "completed_batches": 185,
+  "num_samples": 11840,
+  "sha256": "eef0410dab7759fbbc0a5df1aff9d0ff6b9709ab8f9cbf4ba21de121dcd944f3",
+  "timestamp": "2026-11-09 20:28:07 +0800"
+}

@@ -1,0 +1,611 @@
+{
+  "job_id": "763736",
+  "names": [
+    "model.layers.0.mlp.down_proj.weight",
+    "model.layers.0.mlp.gate_proj.weight",
+    "model.layers.0.mlp.up_proj.weight",
+    "model.layers.0.self_attn.k_proj.weight",
+    "model.layers.0.self_attn.o_proj.weight",
+    "model.layers.0.self_attn.q_proj.weight",
+    "model.layers.0.self_attn.v_proj.weight",
+    "model.layers.1.mlp.down_proj.weight",
+    "model.layers.1.mlp.gate_proj.weight",
+    "model.layers.1.mlp.up_proj.weight",
+    "model.layers.1.self_attn.k_proj.weight",
+    "model.layers.1.self_attn.o_proj.weight",
+    "model.layers.1.self_attn.q_proj.weight",
+    "model.layers.1.self_attn.v_proj.weight",
+    "model.layers.10.mlp.down_proj.weight",
+    "model.layers.10.mlp.gate_proj.weight",
+    "model.layers.10.mlp.up_proj.weight",
+    "model.layers.10.self_attn.k_proj.weight",
+    "model.layers.10.self_attn.o_proj.weight",
+    "model.layers.10.self_attn.q_proj.weight",
+    "model.layers.10.self_attn.v_proj.weight",
+    "model.layers.11.mlp.down_proj.weight",
+    "model.layers.11.mlp.gate_proj.weight",
+    "model.layers.11.mlp.up_proj.weight",
+    "model.layers.11.self_attn.k_proj.weight",
+    "model.layers.11.self_attn.o_proj.weight",
+    "model.layers.11.self_attn.q_proj.weight",
+    "model.layers.11.self_attn.v_proj.weight",
+    "model.layers.12.mlp.down_proj.weight",
+    "model.layers.12.mlp.gate_proj.weight",
+    "model.layers.12.mlp.up_proj.weight",
+    "model.layers.12.self_attn.k_proj.weight",
+    "model.layers.12.self_attn.o_proj.weight",
+    "model.layers.12.self_attn.q_proj.weight",
+    "model.layers.12.self_attn.v_proj.weight",
+    "model.layers.13.mlp.down_proj.weight",
+    "model.layers.13.mlp.gate_proj.weight",
+    "model.layers.13.mlp.up_proj.weight",
+    "model.layers.13.self_attn.k_proj.weight",
+    "model.layers.13.self_attn.o_proj.weight",
+    "model.layers.13.self_attn.q_proj.weight",
+    "model.layers.13.self_attn.v_proj.weight",
+    "model.layers.14.mlp.down_proj.weight",
+    "model.layers.14.mlp.gate_proj.weight",
+    "model.layers.14.mlp.up_proj.weight",
+    "model.layers.14.self_attn.k_proj.weight",
+    "model.layers.14.self_attn.o_proj.weight",
+    "model.layers.14.self_attn.q_proj.weight",
+    "model.layers.14.self_attn.v_proj.weight",
+    "model.layers.15.mlp.down_proj.weight",
+    "model.layers.15.mlp.gate_proj.weight",
+    "model.layers.15.mlp.up_proj.weight",
+    "model.layers.15.self_attn.k_proj.weight",
+    "model.layers.15.self_attn.o_proj.weight",
+    "model.layers.15.self_attn.q_proj.weight",
+    "model.layers.15.self_attn.v_proj.weight",
+    "model.layers.16.mlp.down_proj.weight",
+    "model.layers.16.mlp.gate_proj.weight",
+    "model.layers.16.mlp.up_proj.weight",
+    "model.layers.16.self_attn.k_proj.weight",
+    "model.layers.16.self_attn.o_proj.weight",
+    "model.layers.16.self_attn.q_proj.weight",
+    "model.layers.16.self_attn.v_proj.weight",
+    "model.layers.17.mlp.down_proj.weight",
+    "model.layers.17.mlp.gate_proj.weight",
+    "model.layers.17.mlp.up_proj.weight",
+    "model.layers.17.self_attn.k_proj.weight",
+    "model.layers.17.self_attn.o_proj.weight",
+    "model.layers.17.self_attn.q_proj.weight",
+    "model.layers.17.self_attn.v_proj.weight",
+    "model.layers.18.mlp.down_proj.weight",
+    "model.layers.18.mlp.gate_proj.weight",
+    "model.layers.18.mlp.up_proj.weight",
+    "model.layers.18.self_attn.k_proj.weight",
+    "model.layers.18.self_attn.o_proj.weight",
+    "model.layers.18.self_attn.q_proj.weight",
+    "model.layers.18.self_attn.v_proj.weight",
+    "model.layers.19.mlp.down_proj.weight",
+    "model.layers.19.mlp.gate_proj.weight",
+    "model.layers.19.mlp.up_proj.weight",
+    "model.layers.19.self_attn.k_proj.weight",
+    "model.layers.19.self_attn.o_proj.weight",
+    "model.layers.19.self_attn.q_proj.weight",
+    "model.layers.19.self_attn.v_proj.weight",
+    "model.layers.2.mlp.down_proj.weight",
+    "model.layers.2.mlp.gate_proj.weight",
+    "model.layers.2.mlp.up_proj.weight",
+    "model.layers.2.self_attn.k_proj.weight",
+    "model.layers.2.self_attn.o_proj.weight",
+    "model.layers.2.self_attn.q_proj.weight",
+    "model.layers.2.self_attn.v_proj.weight",
+    "model.layers.20.mlp.down_proj.weight",
+    "model.layers.20.mlp.gate_proj.weight",
+    "model.layers.20.mlp.up_proj.weight",
+    "model.layers.20.self_attn.k_proj.weight",
+    "model.layers.20.self_attn.o_proj.weight",
+    "model.layers.20.self_attn.q_proj.weight",
+    "model.layers.20.self_attn.v_proj.weight",
+    "model.layers.21.mlp.down_proj.weight",
+    "model.layers.21.mlp.gate_proj.weight",
+    "model.layers.21.mlp.up_proj.weight",
+    "model.layers.21.self_attn.k_proj.weight",
+    "model.layers.21.self_attn.o_proj.weight",
+    "model.layers.21.self_attn.q_proj.weight",
+    "model.layers.21.self_attn.v_proj.weight",
+    "model.layers.22.mlp.down_proj.weight",
+    "model.layers.22.mlp.gate_proj.weight",
+    "model.layers.22.mlp.up_proj.weight",
+    "model.layers.22.self_attn.k_proj.weight",
+    "model.layers.22.self_attn.o_proj.weight",
+    "model.layers.22.self_attn.q_proj.weight",
+    "model.layers.22.self_attn.v_proj.weight",
+    "model.layers.23.mlp.down_proj.weight",
+    "model.layers.23.mlp.gate_proj.weight",
+    "model.layers.23.mlp.up_proj.weight",
+    "model.layers.23.self_attn.k_proj.weight",
+    "model.layers.23.self_attn.o_proj.weight",
+    "model.layers.23.self_attn.q_proj.weight",
+    "model.layers.23.self_attn.v_proj.weight",
+    "model.layers.24.mlp.down_proj.weight",
+    "model.layers.24.mlp.gate_proj.weight",
+    "model.layers.24.mlp.up_proj.weight",
+    "model.layers.24.self_attn.k_proj.weight",
+    "model.layers.24.self_attn.o_proj.weight",
+    "model.layers.24.self_attn.q_proj.weight",
+    "model.layers.24.self_attn.v_proj.weight",
+    "model.layers.25.mlp.down_proj.weight",
+    "model.layers.25.mlp.gate_proj.weight",
+    "model.layers.25.mlp.up_proj.weight",
+    "model.layers.25.self_attn.k_proj.weight",
+    "model.layers.25.self_attn.o_proj.weight",
+    "model.layers.25.self_attn.q_proj.weight",
+    "model.layers.25.self_attn.v_proj.weight",
+    "model.layers.26.mlp.down_proj.weight",
+    "model.layers.26.mlp.gate_proj.weight",
+    "model.layers.26.mlp.up_proj.weight",
+    "model.layers.26.self_attn.k_proj.weight",
+    "model.layers.26.self_attn.o_proj.weight",
+    "model.layers.26.self_attn.q_proj.weight",
+    "model.layers.26.self_attn.v_proj.weight",
+    "model.layers.27.mlp.down_proj.weight",
+    "model.layers.27.mlp.gate_proj.weight",
+    "model.layers.27.mlp.up_proj.weight",
+    "model.layers.27.self_attn.k_proj.weight",
+    "model.layers.27.self_attn.o_proj.weight",
+    "model.layers.27.self_attn.q_proj.weight",
+    "model.layers.27.self_attn.v_proj.weight",
+    "model.layers.28.mlp.down_proj.weight",
+    "model.layers.28.mlp.gate_proj.weight",
+    "model.layers.28.mlp.up_proj.weight",
+    "model.layers.28.self_attn.k_proj.weight",
+    "model.layers.28.self_attn.o_proj.weight",
+    "model.layers.28.self_attn.q_proj.weight",
+    "model.layers.28.self_attn.v_proj.weight",
+    "model.layers.29.mlp.down_proj.weight",
+    "model.layers.29.mlp.gate_proj.weight",
+    "model.layers.29.mlp.up_proj.weight",
+    "model.layers.29.self_attn.k_proj.weight",
+    "model.layers.29.self_attn.o_proj.weight",
+    "model.layers.29.self_attn.q_proj.weight",
+    "model.layers.29.self_attn.v_proj.weight",
+    "model.layers.3.mlp.down_proj.weight",
+    "model.layers.3.mlp.gate_proj.weight",
+    "model.layers.3.mlp.up_proj.weight",
+    "model.layers.3.self_attn.k_proj.weight",
+    "model.layers.3.self_attn.o_proj.weight",
+    "model.layers.3.self_attn.q_proj.weight",
+    "model.layers.3.self_attn.v_proj.weight",
+    "model.layers.30.mlp.down_proj.weight",
+    "model.layers.30.mlp.gate_proj.weight",
+    "model.layers.30.mlp.up_proj.weight",
+    "model.layers.30.self_attn.k_proj.weight",
+    "model.layers.30.self_attn.o_proj.weight",
+    "model.layers.30.self_attn.q_proj.weight",
+    "model.layers.30.self_attn.v_proj.weight",
+    "model.layers.31.mlp.down_proj.weight",
+    "model.layers.31.mlp.gate_proj.weight",
+    "model.layers.31.mlp.up_proj.weight",
+    "model.layers.31.self_attn.k_proj.weight",
+    "model.layers.31.self_attn.o_proj.weight",
+    "model.layers.31.self_attn.q_proj.weight",
+    "model.layers.31.self_attn.v_proj.weight",
+    "model.layers.32.mlp.down_proj.weight",
+    "model.layers.32.mlp.gate_proj.weight",
+    "model.layers.32.mlp.up_proj.weight",
+    "model.layers.32.self_attn.k_proj.weight",
+    "model.layers.32.self_attn.o_proj.weight",
+    "model.layers.32.self_attn.q_proj.weight",
+    "model.layers.32.self_attn.v_proj.weight",
+    "model.layers.33.mlp.down_proj.weight",
+    "model.layers.33.mlp.gate_proj.weight",
+    "model.layers.33.mlp.up_proj.weight",
+    "model.layers.33.self_attn.k_proj.weight",
+    "model.layers.33.self_attn.o_proj.weight",
+    "model.layers.33.self_attn.q_proj.weight",
+    "model.layers.33.self_attn.v_proj.weight",
+    "model.layers.34.mlp.down_proj.weight",
+    "model.layers.34.mlp.gate_proj.weight",
+    "model.layers.34.mlp.up_proj.weight",
+    "model.layers.34.self_attn.k_proj.weight",
+    "model.layers.34.self_attn.o_proj.weight",
+    "model.layers.34.self_attn.q_proj.weight",
+    "model.layers.34.self_attn.v_proj.weight",
+    "model.layers.35.mlp.down_proj.weight",
+    "model.layers.35.mlp.gate_proj.weight",
+    "model.layers.35.mlp.up_proj.weight",
+    "model.layers.35.self_attn.k_proj.weight",
+    "model.layers.35.self_attn.o_proj.weight",
+    "model.layers.35.self_attn.q_proj.weight",
+    "model.layers.35.self_attn.v_proj.weight",
+    "model.layers.4.mlp.down_proj.weight",
+    "model.layers.4.mlp.gate_proj.weight",
+    "model.layers.4.mlp.up_proj.weight",
+    "model.layers.4.self_attn.k_proj.weight",
+    "model.layers.4.self_attn.o_proj.weight",
+    "model.layers.4.self_attn.q_proj.weight",
+    "model.layers.4.self_attn.v_proj.weight",
+    "model.layers.5.mlp.down_proj.weight",
+    "model.layers.5.mlp.gate_proj.weight",
+    "model.layers.5.mlp.up_proj.weight",
+    "model.layers.5.self_attn.k_proj.weight",
+    "model.layers.5.self_attn.o_proj.weight",
+    "model.layers.5.self_attn.q_proj.weight",
+    "model.layers.5.self_attn.v_proj.weight",
+    "model.layers.6.mlp.down_proj.weight",
+    "model.layers.6.mlp.gate_proj.weight",
+    "model.layers.6.mlp.up_proj.weight",
+    "model.layers.6.self_attn.k_proj.weight",
+    "model.layers.6.self_attn.o_proj.weight",
+    "model.layers.6.self_attn.q_proj.weight",
+    "model.layers.6.self_attn.v_proj.weight",
+    "model.layers.7.mlp.down_proj.weight",
+    "model.layers.7.mlp.gate_proj.weight",
+    "model.layers.7.mlp.up_proj.weight",
+    "model.layers.7.self_attn.k_proj.weight",
+    "model.layers.7.self_attn.o_proj.weight",
+    "model.layers.7.self_attn.q_proj.weight",
+    "model.layers.7.self_attn.v_proj.weight",
+    "model.layers.8.mlp.down_proj.weight",
+    "model.layers.8.mlp.gate_proj.weight",
+    "model.layers.8.mlp.up_proj.weight",
+    "model.layers.8.self_attn.k_proj.weight",
+    "model.layers.8.self_attn.o_proj.weight",
+    "model.layers.8.self_attn.q_proj.weight",
+    "model.layers.8.self_attn.v_proj.weight",
+    "model.layers.9.mlp.down_proj.weight",
+    "model.layers.9.mlp.gate_proj.weight",
+    "model.layers.9.mlp.up_proj.weight",
+    "model.layers.9.self_attn.k_proj.weight",
+    "model.layers.9.self_attn.o_proj.weight",
+    "model.layers.9.self_attn.q_proj.weight",
+    "model.layers.9.self_attn.v_proj.weight"
+  ],
+  "inputs": {
+    "sequence_js": {
+      "science10": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-684019/checkpoints/science/global_step_10/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "78d0f8859cbb98c538150d8d870fa2e21219b53e29e417e858b2aa8d871d77e6"
+      },
+      "science50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-678254/sdpo/checkpoints/science/global_step_50/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "c7de1791d31d008d71f80b48df1d19487add8b10aceeb44321014b702e7d8d39"
+      },
+      "science10_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-678254/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "1a98be3f47ff94bc249742a43c7590532c0890060301c8b18f32294ec4a59372"
+      },
+      "science50_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-678254/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "1a98be3f47ff94bc249742a43c7590532c0890060301c8b18f32294ec4a59372"
+      },
+      "math50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-678254/sdpo/checkpoints/math/global_step_50/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "ed2e869076d70780851b1f332837b5786f31b2d6566e07dd8f40d066a9d04777"
+      },
+      "base": {
+        "path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "8e8597fc87add3ecc3ecc3de196ea8170c16abebc41bd60a35e2f29880aad395"
+      }
+    },
+    "negative_hint": {
+      "science10": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run_resume_757106/checkpoints/Negative-Hint-SDPO-CL-02-science/global_step_10",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "50460088226f48d001b833a3673b2e24dbf378c571ddcfb1e87344ca71f91c0b"
+      },
+      "science50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run_resume_757106/hf_models/02-science-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "3ad8df9a47ce52ccefecded25c34d9822ddda3ace189cbf5103aae65ef36413e"
+      },
+      "science10_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run/hf_models/01-math-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "51e1384573fdc23b0de14c3f14babf3dad24d0a0416e77dd3a29a67d84106bf7"
+      },
+      "science50_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run/hf_models/01-math-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "51e1384573fdc23b0de14c3f14babf3dad24d0a0416e77dd3a29a67d84106bf7"
+      },
+      "math50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run/hf_models/01-math-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "51e1384573fdc23b0de14c3f14babf3dad24d0a0416e77dd3a29a67d84106bf7"
+      },
+      "base": {
+        "path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "8e8597fc87add3ecc3ecc3de196ea8170c16abebc41bd60a35e2f29880aad395"
+      }
+    },
+    "abs_advantage": {
+      "science10": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/02-science-step10-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "5a13da591d7564df50de8a08a8f385ebc7d02d9fade559b8e3b2e456eb29ef6d"
+      },
+      "science50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/02-science-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "8355b23631130a91bbdf43ec580a591fe9cc76d870f5ff4d0bdd40e6e1106833"
+      },
+      "science10_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "bd64012fd352f4850e7d36b1ad777b9c784acaf0e6a87fe57344309d733cf89c"
+      },
+      "science50_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "bd64012fd352f4850e7d36b1ad777b9c784acaf0e6a87fe57344309d733cf89c"
+      },
+      "math50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "bd64012fd352f4850e7d36b1ad777b9c784acaf0e6a87fe57344309d733cf89c"
+      },
+      "base": {
+        "path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "8e8597fc87add3ecc3ecc3de196ea8170c16abebc41bd60a35e2f29880aad395"
+      }
+    },
+    "tail_adamw_g1p1": {
+      "science10": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/02-science",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "e90b3d4ef1c1abcbcad63d30951a9c8b021b71e956d6ddfd7decd95ecc363247"
+      },
+      "science50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/02-science",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "fe605b0d8c1cf6c1030aa574676f107a7608ede1e835c49b44716919214ae6be"
+      },
+      "math50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "e4ea0d556a22ce0369dbbccd4146e22fd7ac93bab015baab0c4abce6295c9865"
+      },
+      "science10_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "563dd3452395da2faca50e3eb1d48f5b9d40413f1c66cc4e3dda146b8dda9fb9"
+      },
+      "science50_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "e4ea0d556a22ce0369dbbccd4146e22fd7ac93bab015baab0c4abce6295c9865"
+      },
+      "base": {
+        "path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "8e8597fc87add3ecc3ecc3de196ea8170c16abebc41bd60a35e2f29880aad395"
+      }
+    },
+    "grpo_lr1e6": {
+      "science10": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/science10/grpo/grpo_lr1e6/checkpoints/science/global_step_10/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "5aa459391a0463d8647b1c5a342cb3b8d429a108a229d435bbc7a59a72b5febb"
+      },
+      "science50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/grpo/lr1e-6__w0__m50-50-50-20/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20/run-668543/grpo/checkpoints/science/global_step_50/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "496d71e26783777318de9bdef16bd45b922bd600c6a7da3e4f5345a4069f112f"
+      },
+      "science10_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/grpo/lr1e-6__w0__m50-50-50-20/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20/run-668499/grpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "b4d0757fc1fb869b01515e32f360406bb783002e44d18d5c24b24941f0db6e3c"
+      },
+      "science50_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/grpo/lr1e-6__w0__m50-50-50-20/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20/run-668499/grpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "b4d0757fc1fb869b01515e32f360406bb783002e44d18d5c24b24941f0db6e3c"
+      },
+      "math50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/grpo/lr1e-6__w0__m50-50-50-20/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20/run-668499/grpo/checkpoints/math/global_step_50/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "8092b60f911d37a4b09fd47512fa4248ddce6586598e1d786099ccf58cd157c9"
+      },
+      "base": {
+        "path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "8e8597fc87add3ecc3ecc3de196ea8170c16abebc41bd60a35e2f29880aad395"
+      }
+    },
+    "sdpo_lr1e6": {
+      "science10": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__science10/sdpo-science10-alignment-681998/run-681998/checkpoints/science/global_step_10/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "d1351607f91a3d801fdf1aca0dca54898f3ab7eec5a9490b3f9b2a9d4fbd69aa"
+      },
+      "science50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-full-669355-lr1e-6-m50-s50-t50-c20/run/sdpo/checkpoints/science/global_step_50/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "c5509da34d48ecdee2dcff11aec0920ae1fabd5ee3bc86c449af0e73b125c3f1"
+      },
+      "science10_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-full-669355-lr1e-6-m50-s50-t50-c20/run/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "5a8ea03e3a6b4a7794302f150db657e297758d9f19282a97a575d0b44db2b5de"
+      },
+      "science50_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-full-669355-lr1e-6-m50-s50-t50-c20/run/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "5a8ea03e3a6b4a7794302f150db657e297758d9f19282a97a575d0b44db2b5de"
+      },
+      "math50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-full-669355-lr1e-6-m50-s50-t50-c20/run/sdpo/checkpoints/math/global_step_50/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "3a08491011fdf14a2af3eaf67766579a88ee2266a25d68ea41fd6934a7e9a1f6"
+      },
+      "base": {
+        "path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "8e8597fc87add3ecc3ecc3de196ea8170c16abebc41bd60a35e2f29880aad395"
+      }
+    },
+    "sst_lr1e5": {
+      "science10": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/science10/sst/sst_lr1e5/checkpoints/science/global_step_10/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "8592628388fde5177f456cd1bb6337caabc08e15a1f36f00d21f244ac4ded026"
+      },
+      "science50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo_sst/m50-50-50-20/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20/run/study-20261119-m50-s50/sdpo/checkpoints/science/global_step_50/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "560401205e885be8816daf75c9a5dcc584506c03fdde87971294dfe2f0e407e5"
+      },
+      "science10_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo_sst/m50-50-50-20/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20/run/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "7f8074d6f18040be72e086204f37cae0a37b79aaead8aec6c7502b7b1dfb0ed5"
+      },
+      "science50_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo_sst/m50-50-50-20/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20/run/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "7f8074d6f18040be72e086204f37cae0a37b79aaead8aec6c7502b7b1dfb0ed5"
+      },
+      "math50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo_sst/m50-50-50-20/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20/run/study-20261119-m50-s50/sdpo/checkpoints/math/global_step_50/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "552c63d99e355eb90fc611b722aa827a1f746af063633e55cbd94e105cdec4d5"
+      },
+      "base": {
+        "path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "8e8597fc87add3ecc3ecc3de196ea8170c16abebc41bd60a35e2f29880aad395"
+      }
+    },
+    "sdpo_lr1e5": {
+      "science10": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/science10/sdpo/sdpo_lr1e5/checkpoints/science/global_step_10/actor",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "b5d23ab310fbcd5bcdc519ce71b47b1ceb74edcb493554ddc953ac5c1384088b"
+      },
+      "science50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/02-science",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "0356183250312333379cb30f680978cb035ffaf1bc990291ca4458ab974fdb14"
+      },
+      "science10_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "4b7b482b48fe39cd064a3e1fd3c85155c7b835cac747797ca0310fceeb3d561c"
+      },
+      "science50_base": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "4b7b482b48fe39cd064a3e1fd3c85155c7b835cac747797ca0310fceeb3d561c"
+      },
+      "math50": {
+        "path": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+        "dtype": [
+          "torch.float32"
+        ],
+        "projections_sha256": "4b7b482b48fe39cd064a3e1fd3c85155c7b835cac747797ca0310fceeb3d561c"
+      },
+      "base": {
+        "path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "dtype": [
+          "torch.bfloat16"
+        ],
+        "projections_sha256": "8e8597fc87add3ecc3ecc3de196ea8170c16abebc41bd60a35e2f29880aad395"
+      }
+    }
+  }
+}

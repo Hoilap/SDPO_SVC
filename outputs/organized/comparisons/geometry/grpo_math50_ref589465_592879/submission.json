@@ -1,0 +1,24 @@
+{
+  "job_id": 667911,
+  "state": "PENDING",
+  "pending_reason": "Priority",
+  "remote_study": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261113",
+  "remote_git_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+  "method": "GRPO",
+  "full_parameter": true,
+  "scope": "Math only",
+  "steps": 50,
+  "rollout_n": 4,
+  "train_response_length": 2048,
+  "lr": 1e-05,
+  "warmup": 0,
+  "batch_size": 32,
+  "seed": 42,
+  "in_training_validation": false,
+  "post_training_test": {
+    "questions": 560,
+    "responses_per_question": 8,
+    "max_response_length": 8192
+  },
+  "preflight": "PASSED"
+}

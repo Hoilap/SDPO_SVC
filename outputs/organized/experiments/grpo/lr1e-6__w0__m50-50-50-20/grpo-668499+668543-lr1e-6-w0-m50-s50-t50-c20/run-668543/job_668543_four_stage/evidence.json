@@ -1,0 +1,145 @@
+{
+  "training_chain": {
+    "math": 668499,
+    "science_tool_code": 668543
+  },
+  "metric": "val-core/*/acc/mean@8",
+  "results": [
+    {
+      "stage": "Math",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/evaluation/01-math/0.metrics.json",
+      "meta": {
+        "evaluation_kind": "test",
+        "num_questions": 560,
+        "num_samples": 4480,
+        "questions_by_source": {
+          "math": 60,
+          "math500": 500
+        },
+        "responses_per_question": 8,
+        "sampling_fraction": 1,
+        "sampling_seed": 42,
+        "step": 0
+      },
+      "scores": {
+        "val-aux/math/reward/mean@8": 0.48125,
+        "val-aux/math/score/mean@8": 0.48125,
+        "val-aux/math500/reward/mean@8": 0.76375,
+        "val-aux/math500/score/mean@8": 0.76375,
+        "val-core/math/acc/mean@8": 0.48125,
+        "val-core/math500/acc/mean@8": 0.76375
+      }
+    },
+    {
+      "stage": "Science",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/02-science/0.metrics.json",
+      "meta": {
+        "evaluation_kind": "test",
+        "num_questions": 1192,
+        "num_samples": 9536,
+        "questions_by_source": {
+          "math": 60,
+          "math500": 500,
+          "sciknoweval": 434,
+          "gpqa": 198
+        },
+        "responses_per_question": 8,
+        "sampling_fraction": 1,
+        "sampling_seed": 42,
+        "step": 0
+      },
+      "scores": {
+        "val-aux/gpqa/reward/mean@8": 0.5978535353535354,
+        "val-aux/gpqa/score/mean@8": 0.5978535353535354,
+        "val-aux/math/reward/mean@8": 0.45416666666666666,
+        "val-aux/math/score/mean@8": 0.45416666666666666,
+        "val-aux/math500/reward/mean@8": 0.76625,
+        "val-aux/math500/score/mean@8": 0.76625,
+        "val-aux/sciknoweval/reward/mean@8": 0.5645161290322581,
+        "val-aux/sciknoweval/score/mean@8": 0.5645161290322581,
+        "val-core/gpqa/acc/mean@8": 0.5978535353535354,
+        "val-core/math/acc/mean@8": 0.45416666666666666,
+        "val-core/math500/acc/mean@8": 0.76625,
+        "val-core/sciknoweval/acc/mean@8": 0.5645161290322581
+      }
+    },
+    {
+      "stage": "Tool",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/03-tool/0.metrics.json",
+      "meta": {
+        "evaluation_kind": "test",
+        "num_questions": 1260,
+        "num_samples": 10080,
+        "questions_by_source": {
+          "math": 60,
+          "math500": 500,
+          "sciknoweval": 434,
+          "gpqa": 198,
+          "tooluse": 68
+        },
+        "responses_per_question": 8,
+        "sampling_fraction": 1,
+        "sampling_seed": 42,
+        "step": 0
+      },
+      "scores": {
+        "val-aux/gpqa/reward/mean@8": 0.5858585858585859,
+        "val-aux/gpqa/score/mean@8": 0.5858585858585859,
+        "val-aux/math/reward/mean@8": 0.46875,
+        "val-aux/math/score/mean@8": 0.46875,
+        "val-aux/math500/reward/mean@8": 0.75975,
+        "val-aux/math500/score/mean@8": 0.75975,
+        "val-aux/sciknoweval/reward/mean@8": 0.5590437788018433,
+        "val-aux/sciknoweval/score/mean@8": 0.5590437788018433,
+        "val-aux/tooluse/reward/mean@8": 0.6121323529411765,
+        "val-aux/tooluse/score/mean@8": 0.6121323529411765,
+        "val-core/gpqa/acc/mean@8": 0.5858585858585859,
+        "val-core/math/acc/mean@8": 0.46875,
+        "val-core/math500/acc/mean@8": 0.75975,
+        "val-core/sciknoweval/acc/mean@8": 0.5590437788018433,
+        "val-core/tooluse/acc/mean@8": 0.6121323529411765
+      }
+    },
+    {
+      "stage": "Code",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/04-code/0.metrics.json",
+      "meta": {
+        "evaluation_kind": "test",
+        "num_questions": 1660,
+        "num_samples": 13280,
+        "questions_by_source": {
+          "math": 60,
+          "math500": 500,
+          "sciknoweval": 434,
+          "gpqa": 198,
+          "tooluse": 68,
+          "livecodebench": 400
+        },
+        "responses_per_question": 8,
+        "sampling_fraction": 1,
+        "sampling_seed": 42,
+        "step": 0
+      },
+      "scores": {
+        "val-aux/gpqa/reward/mean@8": 0.5820707070707071,
+        "val-aux/gpqa/score/mean@8": 0.5820707070707071,
+        "val-aux/livecodebench/reward/mean@8": 0.566875,
+        "val-aux/livecodebench/score/mean@8": 0.566875,
+        "val-aux/math/reward/mean@8": 0.475,
+        "val-aux/math/score/mean@8": 0.475,
+        "val-aux/math500/reward/mean@8": 0.76225,
+        "val-aux/math500/score/mean@8": 0.76225,
+        "val-aux/sciknoweval/reward/mean@8": 0.567684331797235,
+        "val-aux/sciknoweval/score/mean@8": 0.567684331797235,
+        "val-aux/tooluse/reward/mean@8": 0.625,
+        "val-aux/tooluse/score/mean@8": 0.625,
+        "val-core/gpqa/acc/mean@8": 0.5820707070707071,
+        "val-core/livecodebench/acc/mean@8": 0.7518475361843596,
+        "val-core/math/acc/mean@8": 0.475,
+        "val-core/math500/acc/mean@8": 0.76225,
+        "val-core/sciknoweval/acc/mean@8": 0.567684331797235,
+        "val-core/tooluse/acc/mean@8": 0.625
+      }
+    }
+  ]
+}

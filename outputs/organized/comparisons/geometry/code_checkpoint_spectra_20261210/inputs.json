@@ -1,0 +1,123 @@
+[
+  {
+    "job_id": 668543,
+    "method": "GRPO",
+    "step": 20,
+    "lr": 0.000001,
+    "kind": "actor",
+    "base_dtype": "torch.bfloat16",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/hf_models/03-tool-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/checkpoints/code/global_step_20/actor"
+  },
+  {
+    "job_id": 673964,
+    "method": "SDPO, Tool seed 42",
+    "step": 20,
+    "lr": 0.00001,
+    "kind": "hf",
+    "base_dtype": "torch.float32",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/hf_models/03-tool",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/hf_models/04-code"
+  },
+  {
+    "job_id": 669355,
+    "method": "SDPO",
+    "step": 20,
+    "lr": 0.000001,
+    "kind": "actor",
+    "base_dtype": "torch.bfloat16",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/03-tool-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/code/global_step_20/actor"
+  },
+  {
+    "job_id": 589465,
+    "method": "SDPO-SVC",
+    "step": 93,
+    "lr": 0.00001,
+    "kind": "hf",
+    "base_dtype": "torch.bfloat16",
+    "target_dtype": "torch.bfloat16",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/hf_models/03-tool-svc",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/hf_models/04-code-svc"
+  },
+  {
+    "job_id": 674309,
+    "method": "SDPO+SST",
+    "step": 20,
+    "lr": 0.00001,
+    "kind": "actor",
+    "base_dtype": "torch.bfloat16",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/hf_models/03-tool",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/checkpoints/code/global_step_20/actor"
+  },
+  {
+    "job_id": 675167,
+    "method": "Gradient rescaling",
+    "step": 10,
+    "lr": 0.00001,
+    "kind": "hf",
+    "base_dtype": "torch.float32",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/hf_models/03-tool",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/hf_models/04-code"
+  },
+  {
+    "job_id": 682257,
+    "method": "Gradient rescaling",
+    "step": 20,
+    "lr": 0.000001,
+    "kind": "actor",
+    "base_dtype": "torch.bfloat16",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_tail_energy50/676907-t50-c20-20261201/hf_models/03-tool",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_tail_energy50/676907-t50-c20-20261201/checkpoints/code/global_step_20/actor"
+  },
+  {
+    "job_id": 705318,
+    "method": "Abs advantage",
+    "step": 20,
+    "lr": 0.000001,
+    "kind": "hf",
+    "base_dtype": "torch.float32",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/03-tool-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/04-code-raw"
+  },
+  {
+    "job_id": 681989,
+    "method": "Sequence reward",
+    "step": 20,
+    "lr": 0.000001,
+    "kind": "actor",
+    "base_dtype": "torch.bfloat16",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/sdpo/hf_models/03-tool-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/sdpo/checkpoints/code/global_step_20/actor"
+  },
+  {
+    "job_id": 737688,
+    "method": "RLCSD",
+    "step": 20,
+    "lr": 0.000001,
+    "kind": "hf",
+    "base_dtype": "torch.float32",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/hf_models/03-tool-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/hf_models/04-code-raw"
+  },
+  {
+    "job_id": 674650,
+    "method": "SDPO, Tool seed 43",
+    "step": 20,
+    "lr": 0.00001,
+    "kind": "hf",
+    "base_dtype": "torch.float32",
+    "target_dtype": "torch.float32",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/tooluse-rescore-20261121/tool-seed43/hf_models/03-tool",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/code-674650-seed42-c20/hf_models/04-code"
+  }
+]

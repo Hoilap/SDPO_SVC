@@ -1,0 +1,3 @@
+stage,stage_step,cumulative_step,matrix_count,cache_hits,bottom50_frobenius_norm,E_bottom50,top1_frobenius_norm,E_top1,pooled_nss,mean_matrix_nss,mean_max_principal_angle_deg,global_max_principal_angle_deg,largest_angle_matrix,reference_ties,target_ties,full_delta_frobenius_norm
+math,10,10,252,252,0.36661554405656044,0.05779137810157067,1.008587292151466,0.43738943187093077,1.4610594913202394e-05,1.758791333948396e-05,0.4945126321058728,5.924728588675294,model.layers.7.self_attn.v_proj.weight,[],[],1.525033378295868
+science,10,20,252,252,0.6369513467432447,0.06357953912436784,1.5137486882823246,0.35909752735501244,2.4450566257181754e-05,2.9338376455625952e-05,0.7880684424772079,7.836936792531658,model.layers.7.self_attn.v_proj.weight,[],[],2.5260827459020634

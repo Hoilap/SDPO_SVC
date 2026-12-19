@@ -1,0 +1,15 @@
+{
+  "computed_checkpoints": 23,
+  "requested_checkpoints": 23,
+  "per_matrix_rows": 5796,
+  "zero_energy_matrices": 0,
+  "mean_recomputed": true,
+  "historical_energy_cross_checks": 10,
+  "previous_22_results_unchanged": true,
+  "pending_checkpoint": null,
+  "analysis_submission_confirmed": true,
+  "analysis_job": "679842",
+  "analysis_state": "COMPLETED",
+  "completed_parts": 16,
+  "all_exit_codes": "0:0"
+}

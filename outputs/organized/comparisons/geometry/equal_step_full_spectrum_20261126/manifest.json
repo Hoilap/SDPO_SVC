@@ -1,0 +1,119 @@
+{
+  "rank": 64,
+  "lengths": [
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01
+  ],
+  "parts": 16,
+  "reference_stage": "math",
+  "direction_stage": "science",
+  "models": [
+    {
+      "id": "668978",
+      "label": "Dense JS SDPO 1e-5",
+      "math_step": 10,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/01-math",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/02-science",
+      "science_step": 10
+    },
+    {
+      "id": "674056",
+      "label": "SDPO gradient rescale 1.1",
+      "math_step": 10,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/02-science",
+      "science_step": 10
+    },
+    {
+      "id": "575705",
+      "label": "SDPO weak",
+      "math_step": 93,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024/runs/575705/hf_models/01-math",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024/runs/575705/hf_models/science_step_10",
+      "science_step": 10
+    },
+    {
+      "id": "668499",
+      "label": "GRPO 1e-6",
+      "math_step": 50,
+      "science_step": 50,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/hf_models/01-math-raw",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/hf_models/02-science-raw"
+    },
+    {
+      "id": "668980",
+      "label": "Dense JS SDPO 1e-5",
+      "math_step": 50,
+      "science_step": 50,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/02-science"
+    },
+    {
+      "id": "669355",
+      "label": "Dense JS SDPO 1e-6",
+      "math_step": 50,
+      "science_step": 50,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/01-math-raw",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/02-science-raw"
+    },
+    {
+      "id": "675297",
+      "label": "Seq JS SDPO",
+      "math_step": 50,
+      "science_step": 50,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_20261122/sdpo/hf_models/01-math-raw",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_20261122/sdpo/hf_models/02-science-raw"
+    },
+    {
+      "id": "674031",
+      "label": "SDPO SST",
+      "math_step": 50,
+      "science_step": 50,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/02-science-raw"
+    },
+    {
+      "id": "673997",
+      "label": "SDPO gradient rescale 1.1",
+      "math_step": 50,
+      "science_step": 50,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/02-science"
+    },
+    {
+      "id": "668478",
+      "label": "SDPO weight normalization",
+      "math_step": 50,
+      "science_step": 50,
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_668478/hf_models/step_50",
+      "target": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/math_science_668478_20261122/hf_models/02-science-raw"
+    }
+  ],
+  "missing": [
+    {
+      "id": "196420",
+      "label": "SDPO warmup10 strong",
+      "reason": "Science10 checkpoint retains only extra state/config/tokenizer, no model_world_size shards. Evaluation used a missing /dev/shm/warmup-ab-196420-10-c0wnz5qe/hf_model."
+    },
+    {
+      "id": "667321",
+      "label": "OPSD",
+      "reason": "No Science checkpoint found; only Math93 weights exist."
+    },
+    {
+      "id": "623736",
+      "label": "Seq JS 93",
+      "reason": "No Science10/50 continuation checkpoint in this lineage; separate Seq JS Math50/Science50 lineage is included as 675297."
+    }
+  ],
+  "direction_steps": [
+    10,
+    50
+  ],
+  "metric": "equal-step full-spectrum NSS",
+  "existing_top64_results": "/home/dengkn/SDPO-CL/outputs/equal_step_geometry_20261126",
+  "full_spectrum_D": "not used: full left-space degeneracy; keep D64 pending user preference"
+}

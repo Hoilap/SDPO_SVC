@@ -1,0 +1,28 @@
+[
+  {
+    "name": "science50",
+    "model": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/grpo-sdpo/hf_models/02-science-raw",
+    "val_files": [
+      "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/evaluation_inputs/aime24.parquet",
+      "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/evaluation_inputs/aime25.parquet",
+      "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet"
+    ],
+    "counts": {
+      "aime24": 30,
+      "aime25": 30,
+      "math500": 500,
+      "sciknoweval": 434,
+      "gpqa": 198
+    },
+    "questions": 1192,
+    "responses": 9536,
+    "longest_prompt": 2809,
+    "max_prompt_length": 2816,
+    "max_response_length": 8192
+  }
+]

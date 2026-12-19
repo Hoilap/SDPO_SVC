@@ -1,0 +1,8 @@
+local_path	manage_copy
+analysis/geometry/rlcsd_737688_checkpoint_analysis/math_cv_summary.csv	analysis/geometry/rlcsd_737688_checkpoint_analysis/math_cv_summary.manage.csv
+analysis/geometry/rlcsd_737688_checkpoint_analysis/summary.json	analysis/geometry/rlcsd_737688_checkpoint_analysis/summary.manage.json
+analysis/rescaling/r_free_20261127/precision_pair_verification.json	analysis/rescaling/r_free_20261127/precision_pair_verification.manage.json
+analysis/warmup_ablation/a-group-589460+589461+589462-w10-cancelled/study-20261106/submission.json	analysis/warmup_ablation/a-group-589460+589461+589462-w10-cancelled/study-20261106/submission.manage.json
+analysis/warmup_ablation/a_group_four_stage_w0/study-20261103/restart-20261105/submission.json	analysis/warmup_ablation/a_group_four_stage_w0/study-20261103/restart-20261105/submission.manage.json
+analysis/warmup_ablation/a_group_four_stage_w0/study-20261103/submission.json	analysis/warmup_ablation/a_group_four_stage_w0/study-20261103/submission.manage.json
+analysis/warmup_ablation/a_group_science50/study-20261106/submission.json	analysis/warmup_ablation/a_group_science50/study-20261106/submission.manage.json

@@ -1,0 +1,15 @@
+{
+  "export_job": 679892,
+  "compute_job": 679893,
+  "postprocess_job": 679894,
+  "checkpoint": 674031,
+  "step": 50,
+  "scope": "cumulative Math50 update; fixed initial base free subspace",
+  "precisions": [
+    "FP32 original actor",
+    "BF16 HF export"
+  ],
+  "status": "completed and verified",
+  "postprocess_audit_job": 679911,
+  "precision_pair_job": 679914
+}

@@ -1,0 +1,32 @@
+{
+  "job_id": "668499",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=grpo-math50-lr1e6",
+    "--dependency=afterany:668470:668471",
+    "--output=/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/%j.out",
+    "--error=/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/%j.err",
+    "--export=ALL,GRPO_MATH50_STUDY=/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488",
+    "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo_math50_lr1e6.sbatch"
+  ],
+  "study": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488",
+  "method": "GRPO",
+  "full_parameter": true,
+  "scope": "Math only",
+  "steps": 50,
+  "learning_rate": 1e-06,
+  "rollout_n": 4,
+  "train_response_length": 2048,
+  "in_training_validation": false,
+  "post_training_full_test": true,
+  "remote_git_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+  "replaces_job_id": "668488",
+  "dependency": "afterany:668470:668471",
+  "dependency_details": {
+    "668470": "JobId=668470 JobName=eval_ours UserId=huzhihai(33034) GroupId=chenchuan(32934) MCS_label=N/A Priority=4294833602 Nice=0 Account=chenchuan QOS=8gpu JobState=RUNNING Reason=None Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:01:20 TimeLimit=3-00:00:00 TimeMin=N/A SubmitTime=2026-11-15T15:03:29 EligibleTime=2026-11-15T17:08:44 AccrueTime=Unknown StartTime=2026-11-15T17:08:44 EndTime=2026-11-18T17:08:44 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-15T17:08:44 Scheduler=Main Partition=gpu_chen AllocNode:Sid=manage:170916 ReqNodeList=(null) ExcNodeList=(null) NodeList=5500-node07 BatchHost=5500-node07 NumNodes=1 NumCPUs=16 NumTasks=1 CPUs/Task=16 ReqB:S:C:T=0:0:*:* TRES=cpu=16,node=1,billing=16,gres/gpu=4 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=16 MinMemoryNode=128G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/share/home/huzhihai/PCA StdErr=/share/home/huzhihai/PCA/ICLRRE/logs/eval_ours-668470.err StdIn=/dev/null StdOut=/share/home/huzhihai/PCA/ICLRRE/logs/eval_ours-668470.out Power= MemPerTres=gpu:62500 TresPerNode=gres:gpu:A800:4",
+    "668471": "JobId=668471 JobName=eval_singleton UserId=huzhihai(33034) GroupId=chenchuan(32934) MCS_label=N/A Priority=4294833601 Nice=0 Account=chenchuan QOS=8gpu JobState=RUNNING Reason=None Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:58 TimeLimit=3-00:00:00 TimeMin=N/A SubmitTime=2026-11-15T15:03:29 EligibleTime=2026-11-15T17:08:44 AccrueTime=2026-11-15T17:08:44 StartTime=2026-11-15T17:09:06 EndTime=2026-11-18T17:09:06 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-15T17:09:06 Scheduler=Main Partition=gpu_chen AllocNode:Sid=manage:170916 ReqNodeList=(null) ExcNodeList=(null) NodeList=5500-node07 BatchHost=5500-node07 NumNodes=1 NumCPUs=16 NumTasks=1 CPUs/Task=16 ReqB:S:C:T=0:0:*:* TRES=cpu=16,node=1,billing=16,gres/gpu=4 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=16 MinMemoryNode=128G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/share/home/huzhihai/PCA StdErr=/share/home/huzhihai/PCA/ICLRRE/logs/eval_singleton-668471.err StdIn=/dev/null StdOut=/share/home/huzhihai/PCA/ICLRRE/logs/eval_singleton-668471.out Power= MemPerTres=gpu:62500 TresPerNode=gres:gpu:A800:4"
+  },
+  "source_reused_from": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6/source",
+  "restart": "fresh Math training; old outputs preserved"
+}

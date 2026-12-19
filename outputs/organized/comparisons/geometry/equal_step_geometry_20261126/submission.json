@@ -1,0 +1,17 @@
+{
+  "validation_job": 678595,
+  "analysis_job": 678596,
+  "models": 10,
+  "parts_per_model": 16,
+  "total_matrices": 2520,
+  "total_normalized_probes": 12600,
+  "status": "complete",
+  "reader_validation_job": 678597,
+  "dependencies": [
+    678595,
+    678597
+  ],
+  "postprocess_job": 678759,
+  "figure_and_verification_job": 678760,
+  "postprocess_initial_failure": "678759: matplotlib missing in sdpo; used existing memorymixture environment for figures"
+}

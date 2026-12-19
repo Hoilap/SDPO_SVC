@@ -1,0 +1,12 @@
+{
+  "cause": "Preflight KeyError: rollout.seed is absent; vLLM effective default is 0",
+  "cpu_request": 16,
+  "ray_cpu_budget": 16,
+  "jobs_to_update": [
+    "579948",
+    "579949",
+    "579950"
+  ],
+  "other_job_578163": "No changes",
+  "patch_sha256": "d6acb4fae8cfb02a1c7b995fe15389c16ec6ca17ef34f44d7f49a7d2ee80bf11"
+}

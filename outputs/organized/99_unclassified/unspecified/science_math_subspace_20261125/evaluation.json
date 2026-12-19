@@ -1,0 +1,114 @@
+{
+    "673964": {
+        "math50": {
+            "metrics_path": "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/evaluation-20261118/m50-s50-01-math/673386/m50-s50-01-math/0.metrics.json",
+            "scores": {
+                "math": 0.4583333333333333,
+                "math500": 0.76375,
+                "sciknoweval": 0.5057603686635944,
+                "gpqa": 0.5795454545454546
+            },
+            "counts": {
+                "num_questions": 1192,
+                "responses_per_question": 8,
+                "questions_by_source": {
+                    "math": 60,
+                    "math500": 500,
+                    "sciknoweval": 434,
+                    "gpqa": 198
+                }
+            },
+            "settings": {
+                "data.val_files": "[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet\"]",
+                "data.max_prompt_length": "2816",
+                "data.max_response_length": "8192",
+                "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+                "actor_rollout_ref.rollout.val_kwargs.n": "8",
+                "actor_rollout_ref.rollout.val_kwargs.temperature": "0.6",
+                "actor_rollout_ref.rollout.val_kwargs.top_p": "0.95"
+            }
+        },
+        "science50": {
+            "metrics_path": "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/evaluation-20261118/m50-s50-02-science/673387/m50-s50-02-science/0.metrics.json",
+            "scores": {
+                "math": 0.28541666666666665,
+                "math500": 0.70475,
+                "sciknoweval": 0.6391129032258065,
+                "gpqa": 0.4690656565656566
+            },
+            "counts": {
+                "num_questions": 1192,
+                "responses_per_question": 8,
+                "questions_by_source": {
+                    "math": 60,
+                    "math500": 500,
+                    "sciknoweval": 434,
+                    "gpqa": 198
+                }
+            },
+            "settings": {
+                "data.val_files": "[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet\"]",
+                "data.max_prompt_length": "2816",
+                "data.max_response_length": "8192",
+                "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/02-science",
+                "actor_rollout_ref.rollout.val_kwargs.n": "8",
+                "actor_rollout_ref.rollout.val_kwargs.temperature": "0.6",
+                "actor_rollout_ref.rollout.val_kwargs.top_p": "0.95"
+            }
+        }
+    },
+    "674031": {
+        "math50": {
+            "metrics_path": "outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/evaluation/01-math/0.metrics.json",
+            "scores": {
+                "math": 0.44583333333333336,
+                "math500": 0.749
+            },
+            "counts": {
+                "num_questions": 560,
+                "responses_per_question": 8,
+                "questions_by_source": {
+                    "math": 60,
+                    "math500": 500
+                }
+            },
+            "settings": {
+                "data.val_files": "[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\"]",
+                "data.max_prompt_length": "2048",
+                "data.max_response_length": "8192",
+                "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+                "actor_rollout_ref.rollout.val_kwargs.n": "8",
+                "actor_rollout_ref.rollout.val_kwargs.temperature": "0.6",
+                "actor_rollout_ref.rollout.val_kwargs.top_p": "0.95"
+            }
+        },
+        "science50": {
+            "metrics_path": "outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/evaluation/02-science/0.metrics.json",
+            "scores": {
+                "math": 0.45,
+                "math500": 0.74225,
+                "sciknoweval": 0.5774769585253456,
+                "gpqa": 0.601010101010101
+            },
+            "counts": {
+                "num_questions": 1192,
+                "responses_per_question": 8,
+                "questions_by_source": {
+                    "math": 60,
+                    "math500": 500,
+                    "sciknoweval": 434,
+                    "gpqa": 198
+                }
+            },
+            "settings": {
+                "data.val_files": "[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet\"]",
+                "data.max_prompt_length": "2816",
+                "data.max_response_length": "8192",
+                "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/02-science-raw",
+                "actor_rollout_ref.rollout.val_kwargs.n": "8",
+                "actor_rollout_ref.rollout.val_kwargs.temperature": "0.6",
+                "actor_rollout_ref.rollout.val_kwargs.top_p": "0.95"
+            }
+        }
+    }
+}

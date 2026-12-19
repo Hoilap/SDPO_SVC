@@ -1,0 +1,8 @@
+{
+  "experiment_id": "grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20",
+  "method": "grpo",
+  "config_key": "lr1e-6__w0__m50-50-50-20",
+  "source_path": "outputs/four_stage/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

@@ -1,0 +1,12 @@
+{
+  "model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "eos_token_ids": [
+    151645,
+    151643
+  ],
+  "tokenizer_eos": 151645,
+  "max_tokens": 8192,
+  "top_p": 0.95,
+  "seed": 0,
+  "repetition_penalty": 1.0
+}

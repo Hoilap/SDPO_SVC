@@ -1,0 +1,8 @@
+{
+  "models": {
+    "GRPO 668499 step50": {
+      "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/hf_models/01-math-raw"
+    }
+  }
+}

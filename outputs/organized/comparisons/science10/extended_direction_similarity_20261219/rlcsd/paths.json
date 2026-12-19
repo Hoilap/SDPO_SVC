@@ -1,0 +1,12 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "methods": {
+    "rlcsd_lr1e6": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/rlcsd/lr1e-6__w0__ep1/rlcsd-737688-lr1e-6-w0-ep1-samples3000/run/launch-8837c5b.VR4OILh8/run/checkpoints/RLCSD-CL-02-science/global_step_10",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/rlcsd/lr1e-6__w0__ep1/rlcsd-737688-lr1e-6-w0-ep1-samples3000/run/launch-8837c5b.VR4OILh8/run/hf_models/02-science-raw",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/rlcsd/lr1e-6__w0__ep1/rlcsd-737688-lr1e-6-w0-ep1-samples3000/run/launch-8837c5b.VR4OILh8/run/hf_models/01-math-raw",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/rlcsd/lr1e-6__w0__ep1/rlcsd-737688-lr1e-6-w0-ep1-samples3000/run/launch-8837c5b.VR4OILh8/run/hf_models/01-math-raw",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/rlcsd/lr1e-6__w0__ep1/rlcsd-737688-lr1e-6-w0-ep1-samples3000/run/launch-8837c5b.VR4OILh8/run/hf_models/01-math-raw"
+    }
+  }
+}

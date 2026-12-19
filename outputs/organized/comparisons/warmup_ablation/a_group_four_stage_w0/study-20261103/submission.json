@@ -1,0 +1,52 @@
+{
+  "remote_study": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103",
+  "jobs": {
+    "preflight": {
+      "job_id": "588395",
+      "state": "COMPLETED",
+      "node": "5500-node07",
+      "cpus": 2,
+      "gpus": 0,
+      "exit_code": "0:0",
+      "elapsed": "00:09:02"
+    },
+    "shared_math": {
+      "job_id": "579948",
+      "state": "COMPLETED",
+      "reason": null,
+      "dependency": null,
+      "gpus": 4,
+      "cpus": 16,
+      "min_cpus_per_node": 16,
+      "node": "5500-node07",
+      "ray_cpus": 16,
+      "start_server_time": "2026-11-04T13:45:14",
+      "exit_code": "0:0",
+      "elapsed": "05:37:36",
+      "end_server_time": "2026-11-04T19:22:50",
+      "completion_markers": [
+        "shared_math/complete.json",
+        "shared_math/math_complete.json"
+      ]
+    },
+    "sdpo": {
+      "job_id": "579949",
+      "state": "RUNNING",
+      "reason": null,
+      "dependency": "afterok:579948",
+      "gpus": 4,
+      "cpus": 16,
+      "min_cpus_per_node": 16,
+      "node": "5500-node07"
+    },
+    "sdpo_svc": {
+      "job_id": "579950",
+      "state": "PENDING",
+      "reason": "Resources",
+      "dependency": "afterok:579948",
+      "gpus": 4,
+      "cpus": 16,
+      "min_cpus_per_node": 16
+    }
+  }
+}

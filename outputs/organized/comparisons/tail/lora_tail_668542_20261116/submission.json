@@ -1,0 +1,15 @@
+{
+  "parent_job_id": "668542",
+  "job_id": "668930",
+  "state_at_submission_check": "PENDING",
+  "pending_reason": "Priority",
+  "stage_steps": {"tool": 50, "code": 20},
+  "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/study-20261115/run/hf_models/02-science-raw",
+  "frozen_source": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/study-20261115/source",
+  "remote_root": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/tail-668542-tool50-code20-20261116",
+  "stdout": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/tail-668542-tool50-code20-20261116/logs/668930.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/tail-668542-tool50-code20-20261116/logs/668930.err",
+  "preflight_passed": true,
+  "settings": {"lora_rank": 64, "lora_alpha": 128, "learning_rate": 0.00001, "warmup": 0, "group_reward_gate": false, "group_reward_weighting": "abs_advantage", "gradient_mode": "direct", "fresh_adapter_each_stage": true},
+  "evaluation": {"after_each_stage": true, "full_cumulative_test": true, "responses_per_question": 8, "max_response_length": 8192}
+}

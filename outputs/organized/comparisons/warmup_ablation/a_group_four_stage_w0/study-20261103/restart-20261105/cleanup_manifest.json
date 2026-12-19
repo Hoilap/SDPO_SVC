@@ -1,0 +1,41 @@
+{
+  "reason": "Failed-run intermediate checkpoints; final Math/Science weights and checkpoints retained",
+  "paths": [
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/checkpoints/science/global_step_10",
+      "bytes": 17662569967
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/checkpoints/science/global_step_33",
+      "bytes": 17662569967
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/checkpoints/science/global_step_66",
+      "bytes": 17662569967
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/checkpoints/tool/global_step_10",
+      "bytes": 17662569967
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/checkpoints/tool/global_step_33",
+      "bytes": 17662569967
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/checkpoints/tool/global_step_66",
+      "bytes": 17649468489
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo_svc/checkpoints/science/global_step_10",
+      "bytes": 17662569967
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo_svc/checkpoints/science/global_step_33",
+      "bytes": 17662569967
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo_svc/checkpoints/science/global_step_66",
+      "bytes": 470351872
+    }
+  ]
+}

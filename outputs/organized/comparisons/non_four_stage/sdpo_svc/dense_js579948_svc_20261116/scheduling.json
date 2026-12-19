@@ -1,0 +1,6 @@
+{
+  "svc_job": 668908,
+  "analysis_job": 668909,
+  "requested_partition": "x86_64",
+  "reason": "gpu_chen CPUs fully allocated; x86_64 permits account and has idle CPUs."
+}

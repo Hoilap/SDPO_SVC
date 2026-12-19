@@ -1,0 +1,27 @@
+{
+  "shared_math": {
+    "job_name": "a4-w0-math",
+    "stages": [
+      "math"
+    ],
+    "dependency": null
+  },
+  "sdpo": {
+    "job_name": "a4-w0-sdpo",
+    "stages": [
+      "science",
+      "tool",
+      "code"
+    ],
+    "dependency": "afterok:shared_math"
+  },
+  "sdpo_svc": {
+    "job_name": "a4-w0-svc",
+    "stages": [
+      "science",
+      "tool",
+      "code"
+    ],
+    "dependency": "afterok:shared_math"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "models": [
+    {
+      "job_id": 676907,
+      "method": "SDPO tail-energy scaling, gamma=1.1",
+      "step": 50,
+      "lr": 1e-6,
+      "kind": "actor",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_tail_energy50/m50-s50-g1.1-20261124/checkpoints/math/global_step_50/actor",
+      "lineage": "/share/home/dengkn/SDPO_SVC/outputs/math_676907_fp32_drift_20261203/manifest.json"
+    },
+    {
+      "job_id": 705318,
+      "method": "SDPO abs_advantage weighting",
+      "step": 50,
+      "lr": 1e-6,
+      "kind": "hf",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/01-math-raw",
+      "lineage": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/audit/math_train_command.json"
+    }
+  ]
+}

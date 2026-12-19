@@ -1,0 +1,31 @@
+[
+  {
+    "name": "tail-seed1-GRPO-no-tail-Science",
+    "model": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/science_restart_20261009_ulimit16384/science_hf/GRPO-no-tail",
+    "val_files": [
+      "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+      "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+      "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+    ],
+    "counts": {
+      "math": 60,
+      "math500": 500,
+      "sciknoweval": 434,
+      "gpqa": 198,
+      "tooluse": 68,
+      "livecodebench": 400
+    },
+    "questions": 1660,
+    "responses": 13280,
+    "longest_prompt": 2809,
+    "max_prompt_length": 2816,
+    "max_response_length": 8192
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math",
+  "metrics": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/evaluation/01-math/0.metrics.json"
+}

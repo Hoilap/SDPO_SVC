@@ -1,0 +1,67 @@
+{
+  "base": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_update/gamma1.1-r32-seed42/588758/hf_models/01-math",
+  "models": {
+    "10": "/share/home/dengkn/SDPO_SVC/outputs/job_591222_checkpoint_geometry/step_10/summary.json",
+    "33": "/share/home/dengkn/SDPO_SVC/outputs/job_591222_checkpoint_geometry/step_33/summary.json",
+    "66": "/share/home/dengkn/SDPO_SVC/outputs/job_591222_checkpoint_geometry/step_66/summary.json",
+    "93": "/share/home/dengkn/SDPO_SVC/outputs/job_591222_checkpoint_geometry/step_93/summary.json"
+  },
+  "definitions": {
+    "scope": "252 attention/MLP q,k,v,o,gate,up,down projection matrices; embeddings, lm_head and norms excluded",
+    "delta": "W_checkpoint - W_Science_start; exact FP32 SVD",
+    "bottom50": "Smallest floor(min(m,n)/2) singular values of delta W, per matrix",
+    "top1": "Largest ceil(min(m,n)/100) singular values of delta W, per matrix",
+    "component_norm": "sqrt(sum of selected squared singular values over all matrices)",
+    "E": "sum of selected squared singular values / sum of all squared singular values of delta W",
+    "pooled_nss": "sqrt(sum ||sigma(W_checkpoint)-sigma(W_base)||_2^2 / sum ||sigma(W_base)||_2^2)",
+    "mean_matrix_nss": "Arithmetic mean of per-matrix ||sigma(W_checkpoint)-sigma(W_base)||_2 / ||sigma(W_base)||_2",
+    "angles": "Maximum principal angle between top-64 left singular subspaces of W itself, in degrees; arithmetic mean and maximum over matrices",
+    "geometry_method": "FP64 smaller-Gram eigendecomposition"
+  },
+  "rows": [
+    {
+      "step": 10,
+      "bottom50_frobenius_norm": 0.32282075097652035,
+      "E_bottom50": 0.1923609314546107,
+      "top1_frobenius_norm": 0.3096028248672397,
+      "E_top1": 0.17693095172264162,
+      "pooled_nss": 6.6069518571384515e-06,
+      "mean_matrix_nss": 8.092697670713452e-06,
+      "mean_max_principal_angle_deg": 0.19938711447178178,
+      "global_max_principal_angle_deg": 3.020009663806411
+    },
+    {
+      "step": 33,
+      "bottom50_frobenius_norm": 0.9866275806464682,
+      "E_bottom50": 0.12909292501230119,
+      "top1_frobenius_norm": 1.3795476648758263,
+      "E_top1": 0.2523883814569476,
+      "pooled_nss": 2.5095354793773123e-05,
+      "mean_matrix_nss": 3.071173688259985e-05,
+      "mean_max_principal_angle_deg": 0.8124664581267517,
+      "global_max_principal_angle_deg": 9.936746564114431
+    },
+    {
+      "step": 66,
+      "bottom50_frobenius_norm": 1.2355855043764146,
+      "E_bottom50": 0.11191194330632237,
+      "top1_frobenius_norm": 1.8529200330835478,
+      "E_top1": 0.25167737840587207,
+      "pooled_nss": 3.4076110623236656e-05,
+      "mean_matrix_nss": 4.1780461176781425e-05,
+      "mean_max_principal_angle_deg": 1.0808294241140577,
+      "global_max_principal_angle_deg": 16.70428951880254
+    },
+    {
+      "step": 93,
+      "bottom50_frobenius_norm": 1.3773746900527861,
+      "E_bottom50": 0.10202505808552781,
+      "top1_frobenius_norm": 2.1945155323617374,
+      "E_top1": 0.258988196935074,
+      "pooled_nss": 4.022410118311003e-05,
+      "mean_matrix_nss": 4.9328395703631164e-05,
+      "mean_max_principal_angle_deg": 1.3010448909411312,
+      "global_max_principal_angle_deg": 11.679637091163942
+    }
+  ]
+}

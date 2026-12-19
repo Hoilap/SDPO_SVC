@@ -1,0 +1,18 @@
+table,method,checkpoint,step,lr,matrix_count,update_frobenius,stable_rank_mean,entropy_rank_mean,rank90_mean,rank95_mean,rank99_mean,top1_energy_pct,top10_energy_pct,bottom50_energy_pct,pooled_nss,pooled_cosine,top1_pooled_cosine,top8_pooled_cosine,top32_pooled_cosine,top64_pooled_cosine,tail_energy_fraction_pct,free_block_energy_mean,free_block_energy_median,storage_dtype,notes
+spectrum,GRPO,668499,50,1e-6,252,0.459007,12.799103,334.149424,571.238095,883.214286,1525.952381,,,,,,,,,,,,,,full 252-matrix update spectrum
+spectrum,Dense JS SDPO,669355,50,1e-6,252,0.469328,9.641097,231.605943,499.595238,826.281746,1504.722222,,,,,,,,,,,,,,full 252-matrix update spectrum
+spectrum,SST,674031,50,1e-5,252,0.436563,4.354749,13.482608,14.436508,17.138889,20.301587,,,,,,,,,,,,,,full 252-matrix update spectrum
+step_comparison,Dense JS SDPO,668978,10,,,1.533297,8.139,,,,,45.141,73.336,6.021,1.43455e-5,,,,,,,,,FP32,paired 10-step endpoint
+step_comparison,Dense JS SDPO,668980,50,,,3.081739,13.930,,,,,32.801,68.358,5.813,2.927703e-5,,,,,,,,,FP32,paired 50-step endpoint
+similarity,GRPO,668499,50,,,0.459007,,,,,,,,,,0.011817,0.022254,0.018673,0.020875,0.019015,,,,,paired with Dense JS SDPO 669355
+similarity,Dense JS SDPO,669355,50,,,0.469328,,,,,,,,,,0.011817,0.022254,0.018673,0.020875,0.019015,,,,,paired with GRPO 668499
+similarity,GRPO,668499,50,,,0.459007,,,,,,,,,,0.024432,0.045128,0.053993,0.046329,0.041909,,,,,paired with Dense JS SDPO 668980
+similarity,Dense JS SDPO,668980,50,,,3.081739,,,,,,,,,,0.024432,0.045128,0.053993,0.046329,0.041909,,,,,paired with GRPO 668499
+similarity,Dense JS SDPO,668980,50,,,3.081739,,,,,,,,,,0.088717,0.012737,0.047456,0.057248,0.062422,,,,,paired with Dense JS SDPO 669355
+similarity,Dense JS SDPO,669355,50,,,0.469328,,,,,,,,,,0.088717,0.012737,0.047456,0.057248,0.062422,,,,,paired with Dense JS SDPO 668980
+tail_energy,GRPO,668499,50,,,0.057895,,,,,,,,,,,,,,,0.905,,,BF16,pooled tail_energy_fraction
+tail_energy,Dense JS SDPO,668980,50,,,9.497113,,,,,,,,,,,,,,,0.536,,,FP32,pooled tail_energy_fraction
+tail_energy,SST,674031,50,,,0.128078,,,,,,,,,,,,,,,59.095,,,BF16,pooled tail_energy_fraction
+free_block,GRPO,668499,50,,,0.459007,,,,,,,,,,,,,,,,5.235198e-06,3.060309e-06,,fixed-base free block per-matrix mean and median
+free_block,Dense JS SDPO,668980,50,,,0.469328,,,,,,,,,,,,,,,,5.045849e-06,2.675893e-06,,fixed-base free block per-matrix mean and median
+free_block,SST,674031,50,,,0.436563,,,,,,,,,,,,,,,,7.562964e-04,4.396258e-04,,fixed-base free block per-matrix mean and median

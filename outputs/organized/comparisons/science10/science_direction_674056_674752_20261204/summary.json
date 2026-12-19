@@ -1,0 +1,94 @@
+{
+  "analysis_job": 723662,
+  "checkpoints": {
+    "10": {
+      "lineage_job": 674056,
+      "science_job": 674056,
+      "math_step": 10,
+      "science_step": 10,
+      "science_lr": 1e-05,
+      "data_seed": 42,
+      "math": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math",
+      "science": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/02-science",
+      "storage_dtype": "FP32",
+      "index_sha256": {
+        "math": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927",
+        "science": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927"
+      }
+    },
+    "50": {
+      "lineage_job": 673997,
+      "science_job": 674752,
+      "math_step": 50,
+      "science_step": 50,
+      "science_lr": 1e-05,
+      "data_seed": 42,
+      "math": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math",
+      "science": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/02-science",
+      "storage_dtype": "FP32",
+      "index_sha256": {
+        "math": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927",
+        "science": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927"
+      }
+    }
+  },
+  "matrix_count": 252,
+  "science10_norm": 2.001738874344061,
+  "science50_norm": 3.810290140412811,
+  "full_cosine_mean": 0.1934424593036668,
+  "full_cosine_pooled": 0.19568051391310864,
+  "rank_metrics": [
+    {
+      "rank": 1,
+      "cosine_mean": 0.25131141676108876,
+      "cosine_median": 0.21077236167449726,
+      "cosine_pooled": 0.2502885498878613,
+      "left_subspace_overlap": 0.13898622390725068,
+      "right_subspace_overlap": 0.523107949218497,
+      "science10_energy_fraction": 0.08202950060578611,
+      "science50_energy_fraction": 0.056796145760910244,
+      "science10_energy_in_science50_subspaces": 0.01095339142426945,
+      "weight_left_rms_sin_1": 0.0032618051053006987,
+      "weight_right_rms_sin_1": 0.002236579377934393
+    },
+    {
+      "rank": 8,
+      "cosine_mean": 0.23019585187736966,
+      "cosine_median": 0.22272150783890654,
+      "cosine_pooled": 0.2384412069755151,
+      "left_subspace_overlap": 0.15971498706308707,
+      "right_subspace_overlap": 0.4757695189008558,
+      "science10_energy_fraction": 0.24728829831479882,
+      "science50_energy_fraction": 0.19005076668132806,
+      "science10_energy_in_science50_subspaces": 0.03404509099026618,
+      "weight_left_rms_sin_8": 0.004091741801583311,
+      "weight_right_rms_sin_8": 0.0037155727635884393
+    },
+    {
+      "rank": 32,
+      "cosine_mean": 0.2175992878381828,
+      "cosine_median": 0.21625270647000033,
+      "cosine_pooled": 0.22358744426052135,
+      "left_subspace_overlap": 0.189804999262448,
+      "right_subspace_overlap": 0.45918982216406473,
+      "science10_energy_fraction": 0.43002921909700687,
+      "science50_energy_fraction": 0.35956830962770053,
+      "science10_energy_in_science50_subspaces": 0.06448521807218047,
+      "weight_left_rms_sin_32": 0.004988091324860029,
+      "weight_right_rms_sin_32": 0.004812830790559612
+    },
+    {
+      "rank": 64,
+      "cosine_mean": 0.21477902003226873,
+      "cosine_median": 0.21032409146255676,
+      "cosine_pooled": 0.22037145317282034,
+      "left_subspace_overlap": 0.2099806639680519,
+      "right_subspace_overlap": 0.4634770653043736,
+      "science10_energy_fraction": 0.5392794159863206,
+      "science50_energy_fraction": 0.4719284017800538,
+      "science10_energy_in_science50_subspaces": 0.0897520270638432,
+      "weight_left_rms_sin_64": 0.005824738677462111,
+      "weight_right_rms_sin_64": 0.005705674383942507
+    }
+  ]
+}

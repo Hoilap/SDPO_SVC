@@ -1,0 +1,12 @@
+metric,value
+pooled_nss,2.8404679345386024e-05
+mean_matrix_nss,3.438781087528512e-05
+mean_max_principal_angle_deg,0.9088243053609069
+global_max_principal_angle_deg,12.941602959444175
+bottom50_energy_fraction,0.12727031366207464
+top1_energy_fraction,0.24020358306843548
+bottom50_energy_pct,12.727031366207465
+top1_energy_pct,24.020358306843548
+full_update_norm,3.054014651052751
+bottom50_norm,1.0895186616543915
+top1_norm,1.4967899444208925

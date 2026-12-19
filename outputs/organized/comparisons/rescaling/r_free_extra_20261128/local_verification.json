@@ -1,0 +1,14 @@
+{
+  "archive_CRC_pass": true,
+  "recorded_sha256_pass": true,
+  "independent_prior_energy_records": 504,
+  "max_independent_tail_fraction_error": 4.336808689942018e-17,
+  "max_independent_delta_energy_relative_error": 0.0,
+  "FP32_to_BF16_exact_pairs": 252,
+  "668980_FP32_precision_sample_audit": {
+    "matrix_count": 252,
+    "total_sampled_values": 1032192,
+    "non_BF16_representable_sample_values": 1032171,
+    "matrices_with_non_BF16_samples": 252
+  }
+}

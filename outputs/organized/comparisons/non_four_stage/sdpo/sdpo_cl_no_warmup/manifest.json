@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo_cl_no_warmup",
+  "method": "sdpo",
+  "config_key": "unspecified",
+  "source_path": "outputs/sdpo_cl_no_warmup",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

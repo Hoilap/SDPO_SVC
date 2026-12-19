@@ -1,0 +1,55 @@
+{
+  "jobs": [
+    668930,
+    668901,
+    669355
+  ],
+  "already_enabled_jobs": [
+    668978,
+    668980
+  ],
+  "files": [
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261116-m50-s50-t50-c20/evaluate.py",
+      "file": "00_evaluate.py",
+      "before_sha256": "c78207870b607d5e066f454cad8b497dbe3e248cceca6b957e4fd19090c2d1ec",
+      "after_sha256": "f522ef53830aa847b7d5580fa0cbddcb0e0f3d8984afe07e26b2d1583bc20364"
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261116-m50-s50-t50-c20/preflight_passed.json",
+      "file": "01_preflight_passed.json",
+      "before_sha256": "6dcbee74fa109d38ae74dbe19f00ce16fd79c24b7391d325f41f7826ea4634cc",
+      "after_sha256": "35d64359583744d5d117069c1967d20a56c0cacbe2f15792311ce613815df009"
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/evaluate.py",
+      "file": "02_evaluate.py",
+      "before_sha256": "c78207870b607d5e066f454cad8b497dbe3e248cceca6b957e4fd19090c2d1ec",
+      "after_sha256": "f522ef53830aa847b7d5580fa0cbddcb0e0f3d8984afe07e26b2d1583bc20364"
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/preflight_passed.json",
+      "file": "03_preflight_passed.json",
+      "before_sha256": "4d8687ab785a09155787d6bccc18c348883a2ed4f42e9d7a4883e3920da6347e",
+      "after_sha256": "9b8ba4bba74712720ac0bb0946af5ab79118a0211ec646939b7bd119fb55d0f8"
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/tail-668542-tool50-code20-20261116/async_evaluate.py",
+      "file": "04_async_evaluate.py",
+      "before_sha256": null,
+      "after_sha256": "13150ec93b21ab33122d04f0a4b4ecb288324b14d928bd46b0433fdb32279c33"
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/tail-668542-tool50-code20-20261116/lora_tail_668542.py",
+      "file": "05_lora_tail_668542.py",
+      "before_sha256": "2bd35b9a1859188fadb223ab58e5a1216e48ae5eedb8037645fc8357bf820c04",
+      "after_sha256": "fa185643fdf4bc1e8137bee4478748bd071d36213e769a902cfc70ddda61ddcf"
+    },
+    {
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/tail-668542-tool50-code20-20261116/preflight.json",
+      "file": "06_preflight.json",
+      "before_sha256": "6a1034428e93c4fbfc810f1e72281c9ff00f6084f7e5cafc1e099b6ddade1d69",
+      "after_sha256": "234cfaa5d087d37c75069517fa39ff28780896eca16b21b6369148cbc59beb07"
+    }
+  ]
+}

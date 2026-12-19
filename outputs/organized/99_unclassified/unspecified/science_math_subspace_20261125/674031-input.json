@@ -1,0 +1,45 @@
+{
+  "metrics": {
+    "bottom50_frobenius_norm": 0.09063894064969186,
+    "E_bottom50_pct": 1.4713369937835965,
+    "top1_frobenius_norm": 0.6599659086607582,
+    "E_top1_pct": 78.00555240899072,
+    "pooled_nss": 1.3390306055547173e-05,
+    "mean_matrix_nss": 1.4406144660399611e-05,
+    "mean_max_principal_angle_deg": 0.07739587207808114,
+    "global_max_principal_angle_deg": 0.6761377628887641
+  },
+  "matrix_count": 252,
+  "rank": 64,
+  "largest_angle_matrix": "model.layers.6.self_attn.v_proj.weight",
+  "base_cache": null,
+  "cache_hits": 0,
+  "training_job": 674031,
+  "reference_stage": "math",
+  "reference_step": 50,
+  "target_stage": "science",
+  "target_step": 50,
+  "checkpoint_type": "raw",
+  "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+  "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/02-science-raw",
+  "delta": "W_science - W_math",
+  "total_delta_energy": 0.5583640999178658,
+  "base_storage_types": [
+    "BF16"
+  ],
+  "target_storage_types": [
+    "BF16"
+  ],
+  "delta_svd": "FP32 full SVD",
+  "weight_geometry": "FP64 smaller Gram eigendecomposition",
+  "shard_sha256": {
+    "base": {
+      "model-00001-of-00002.safetensors": "05cb2dfbf7798116bb23863e26b275e659f4577c6f80d7eaceef5c42a1a0fea7",
+      "model-00002-of-00002.safetensors": "b8961ba8ea2b686b6dec7ecf5ad5ad836431f5b78517c575a9d463f7a1d54212"
+    },
+    "target": {
+      "model-00001-of-00002.safetensors": "b93d0b07385ebf4d9c0f7a58aafa44fdc85759a15c41a70956862b8911e7943f",
+      "model-00002-of-00002.safetensors": "37ef4c0ace95195ad593a162941ea7e3cef131ad7ff6db39d5d599b750b9e360"
+    }
+  }
+}

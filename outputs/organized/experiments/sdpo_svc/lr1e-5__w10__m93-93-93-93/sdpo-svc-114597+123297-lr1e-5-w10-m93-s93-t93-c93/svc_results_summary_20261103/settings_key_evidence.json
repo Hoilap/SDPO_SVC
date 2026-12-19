@@ -1,0 +1,805 @@
+{
+  "114597": [
+    {
+      "path": "logs/sdpo-svc-try-114597.out",
+      "evidence": [
+        {
+          "line": 19,
+          "text": "[01/4] Training datasets/cl/math/DAPO-Math-17k"
+        },
+        {
+          "line": 22,
+          "text": "  loader:      max_samples=3000 shuffle=false"
+        },
+        {
+          "line": 81,
+          "text": "(TaskRunner pid=47914)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 648,
+          "text": "(TaskRunner pid=47914) filter dataset len: 3000"
+        },
+        {
+          "line": 651,
+          "text": "(TaskRunner pid=47914) filter dataset len: 560"
+        },
+        {
+          "line": 652,
+          "text": "(TaskRunner pid=47914) Size of train dataloader: 93, Size of val dataloader: 70"
+        },
+        {
+          "line": 653,
+          "text": "(TaskRunner pid=47914) Total training steps: 93"
+        },
+        {
+          "line": 1874,
+          "text": "[02/4] Training datasets/sciknoweval"
+        },
+        {
+          "line": 1877,
+          "text": "  loader:      max_samples=3000 shuffle=true"
+        },
+        {
+          "line": 1944,
+          "text": "(TaskRunner pid=21972)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 2519,
+          "text": "(TaskRunner pid=21972) filter dataset len: 3000"
+        },
+        {
+          "line": 2522,
+          "text": "(TaskRunner pid=21972) filter dataset len: 1191"
+        },
+        {
+          "line": 2523,
+          "text": "(TaskRunner pid=21972) Size of train dataloader: 93, Size of val dataloader: 149"
+        },
+        {
+          "line": 2524,
+          "text": "(TaskRunner pid=21972) Total training steps: 93"
+        },
+        {
+          "line": 4372,
+          "text": "[03/4] Training datasets/tooluse"
+        },
+        {
+          "line": 4375,
+          "text": "  loader:      max_samples=3000 shuffle=true"
+        },
+        {
+          "line": 4440,
+          "text": "(TaskRunner pid=48187)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 5013,
+          "text": "(TaskRunner pid=48187) filter dataset len: 3000"
+        },
+        {
+          "line": 5016,
+          "text": "(TaskRunner pid=48187) filter dataset len: 1259"
+        },
+        {
+          "line": 5017,
+          "text": "(TaskRunner pid=48187) Size of train dataloader: 93, Size of val dataloader: 158"
+        },
+        {
+          "line": 5018,
+          "text": "(TaskRunner pid=48187) Total training steps: 93"
+        }
+      ]
+    }
+  ],
+  "123297": [
+    {
+      "path": "logs/code-from-114597-123297.out",
+      "evidence": [
+        {
+          "line": 37,
+          "text": "[04/4] Training datasets/cl/code/Dolci-Think-RL-7B"
+        },
+        {
+          "line": 40,
+          "text": "  loader:      max_samples=3000 shuffle=true"
+        },
+        {
+          "line": 106,
+          "text": "(TaskRunner pid=54451)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 684,
+          "text": "(TaskRunner pid=54451) filter dataset len: 2998"
+        },
+        {
+          "line": 687,
+          "text": "(TaskRunner pid=54451) filter dataset len: 1659"
+        },
+        {
+          "line": 689,
+          "text": "(TaskRunner pid=54451) Size of train dataloader: 93, Size of val dataloader: 21"
+        },
+        {
+          "line": 690,
+          "text": "(TaskRunner pid=54451) Total training steps: 93"
+        }
+      ]
+    }
+  ],
+  "124450": [
+    {
+      "path": "logs/sdpo-try-124450.out",
+      "evidence": [
+        {
+          "line": 22,
+          "text": "[01/4] Training datasets/cl/math/DAPO-Math-17k"
+        },
+        {
+          "line": 25,
+          "text": "  loader:      max_samples=3000 shuffle=false"
+        },
+        {
+          "line": 84,
+          "text": "(TaskRunner pid=49650)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 655,
+          "text": "(TaskRunner pid=49650) filter dataset len: 3000"
+        },
+        {
+          "line": 658,
+          "text": "(TaskRunner pid=49650) filter dataset len: 560"
+        },
+        {
+          "line": 660,
+          "text": "(TaskRunner pid=49650) Size of train dataloader: 93, Size of val dataloader: 7"
+        },
+        {
+          "line": 661,
+          "text": "(TaskRunner pid=49650) Total training steps: 93"
+        },
+        {
+          "line": 2023,
+          "text": "(TaskRunner pid=14401) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 2024,
+          "text": "(TaskRunner pid=14401) Total training steps: 30"
+        },
+        {
+          "line": 2687,
+          "text": "[02/4] Training datasets/sciknoweval"
+        },
+        {
+          "line": 2690,
+          "text": "  loader:      max_samples=3000 shuffle=false"
+        },
+        {
+          "line": 2757,
+          "text": "(TaskRunner pid=22696)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 3336,
+          "text": "(TaskRunner pid=22696) filter dataset len: 3000"
+        },
+        {
+          "line": 3339,
+          "text": "(TaskRunner pid=22696) filter dataset len: 1191"
+        },
+        {
+          "line": 3341,
+          "text": "(TaskRunner pid=22696) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 3342,
+          "text": "(TaskRunner pid=22696) Total training steps: 93"
+        },
+        {
+          "line": 5122,
+          "text": "(TaskRunner pid=39741) Size of train dataloader: 1, Size of val dataloader: 149"
+        },
+        {
+          "line": 5123,
+          "text": "(TaskRunner pid=39741) Total training steps: 30"
+        },
+        {
+          "line": 6321,
+          "text": "[03/4] Training datasets/tooluse"
+        },
+        {
+          "line": 6324,
+          "text": "  loader:      max_samples=3000 shuffle=false"
+        },
+        {
+          "line": 6389,
+          "text": "(TaskRunner pid=51538)                                            'lr_warmup_steps': 10,"
+        }
+      ]
+    }
+  ],
+  "122088": [
+    {
+      "path": "logs/grpo-try-122088.out",
+      "evidence": [
+        {
+          "line": 20,
+          "text": "[01/4] Training datasets/cl/math/DAPO-Math-17k"
+        },
+        {
+          "line": 23,
+          "text": "  loader:      max_samples=3000 shuffle=false"
+        },
+        {
+          "line": 82,
+          "text": "(TaskRunner pid=6264)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 652,
+          "text": "(TaskRunner pid=6264) filter dataset len: 3000"
+        },
+        {
+          "line": 655,
+          "text": "(TaskRunner pid=6264) filter dataset len: 560"
+        },
+        {
+          "line": 657,
+          "text": "(TaskRunner pid=6264) Size of train dataloader: 93, Size of val dataloader: 7"
+        },
+        {
+          "line": 658,
+          "text": "(TaskRunner pid=6264) Total training steps: 93"
+        },
+        {
+          "line": 1288,
+          "text": "[02/4] Training datasets/sciknoweval"
+        },
+        {
+          "line": 1291,
+          "text": "  loader:      max_samples=3000 shuffle=false"
+        },
+        {
+          "line": 1358,
+          "text": "(TaskRunner pid=36179)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 1936,
+          "text": "(TaskRunner pid=36179) filter dataset len: 3000"
+        },
+        {
+          "line": 1939,
+          "text": "(TaskRunner pid=36179) filter dataset len: 1191"
+        },
+        {
+          "line": 1941,
+          "text": "(TaskRunner pid=36179) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 1942,
+          "text": "(TaskRunner pid=36179) Total training steps: 93"
+        },
+        {
+          "line": 2995,
+          "text": "[03/4] Training datasets/tooluse"
+        },
+        {
+          "line": 2998,
+          "text": "  loader:      max_samples=3000 shuffle=false"
+        },
+        {
+          "line": 3063,
+          "text": "(TaskRunner pid=14117)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 3639,
+          "text": "(TaskRunner pid=14117) filter dataset len: 3000"
+        },
+        {
+          "line": 3642,
+          "text": "(TaskRunner pid=14117) filter dataset len: 1259"
+        },
+        {
+          "line": 3644,
+          "text": "(TaskRunner pid=14117) Size of train dataloader: 93, Size of val dataloader: 16"
+        },
+        {
+          "line": 3645,
+          "text": "(TaskRunner pid=14117) Total training steps: 93"
+        },
+        {
+          "line": 4803,
+          "text": "[04/4] Training datasets/cl/code/Dolci-Think-RL-7B"
+        },
+        {
+          "line": 4806,
+          "text": "  loader:      max_samples=3000 shuffle=false"
+        },
+        {
+          "line": 4872,
+          "text": "(TaskRunner pid=25725)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 5449,
+          "text": "(TaskRunner pid=25725) filter dataset len: 2998"
+        },
+        {
+          "line": 5452,
+          "text": "(TaskRunner pid=25725) filter dataset len: 1659"
+        },
+        {
+          "line": 5454,
+          "text": "(TaskRunner pid=25725) Size of train dataloader: 93, Size of val dataloader: 21"
+        },
+        {
+          "line": 5455,
+          "text": "(TaskRunner pid=25725) Total training steps: 93"
+        }
+      ]
+    }
+  ],
+  "118343": [
+    {
+      "path": "logs/tail-causal-118343.out",
+      "evidence": [
+        {
+          "line": 658,
+          "text": "(TaskRunner pid=6052) filter dataset len: 3000"
+        },
+        {
+          "line": 661,
+          "text": "(TaskRunner pid=6052) filter dataset len: 1659"
+        },
+        {
+          "line": 662,
+          "text": "(TaskRunner pid=6052) Size of train dataloader: 93, Size of val dataloader: 208"
+        },
+        {
+          "line": 663,
+          "text": "(TaskRunner pid=6052) Total training steps: 93"
+        },
+        {
+          "line": 3424,
+          "text": "(TaskRunner pid=4073) filter dataset len: 3000"
+        },
+        {
+          "line": 3427,
+          "text": "(TaskRunner pid=4073) filter dataset len: 1659"
+        },
+        {
+          "line": 3428,
+          "text": "(TaskRunner pid=4073) Size of train dataloader: 93, Size of val dataloader: 208"
+        },
+        {
+          "line": 3429,
+          "text": "(TaskRunner pid=4073) Total training steps: 93"
+        }
+      ]
+    }
+  ],
+  "126004": [
+    {
+      "path": "logs/science-shuffle-126004.out",
+      "evidence": [
+        {
+          "line": 17,
+          "text": "SCIENCE SELECTION {\"seed\": 42, \"shuffle\": true, \"counts\": {\"chemistry\": 1465, \"material\": 640, \"physics\": 545, \"biology\": 350}, \"indices_sha256\": \"098c71f723f6fcdb0df0b99acd6921352dc8a28eecc7cd17762bd2791556304b\"}"
+        },
+        {
+          "line": 69,
+          "text": "(TaskRunner pid=40245)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 648,
+          "text": "(TaskRunner pid=40245) filter dataset len: 3000"
+        },
+        {
+          "line": 651,
+          "text": "(TaskRunner pid=40245) filter dataset len: 1191"
+        },
+        {
+          "line": 653,
+          "text": "(TaskRunner pid=40245) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 654,
+          "text": "(TaskRunner pid=40245) Total training steps: 93"
+        },
+        {
+          "line": 2433,
+          "text": "(TaskRunner pid=56118) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 2434,
+          "text": "(TaskRunner pid=56118) Total training steps: 30"
+        }
+      ]
+    }
+  ],
+  "126005": [
+    {
+      "path": "logs/science-shuffle-126005.out",
+      "evidence": [
+        {
+          "line": 17,
+          "text": "SCIENCE SELECTION {\"seed\": 42, \"shuffle\": true, \"counts\": {\"chemistry\": 1465, \"material\": 640, \"physics\": 545, \"biology\": 350}, \"indices_sha256\": \"098c71f723f6fcdb0df0b99acd6921352dc8a28eecc7cd17762bd2791556304b\"}"
+        },
+        {
+          "line": 69,
+          "text": "(TaskRunner pid=8929)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 648,
+          "text": "(TaskRunner pid=8929) filter dataset len: 3000"
+        },
+        {
+          "line": 651,
+          "text": "(TaskRunner pid=8929) filter dataset len: 1191"
+        },
+        {
+          "line": 653,
+          "text": "(TaskRunner pid=8929) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 654,
+          "text": "(TaskRunner pid=8929) Total training steps: 93"
+        }
+      ]
+    }
+  ],
+  "152354": [
+    {
+      "path": "logs/science-shuffle-152354.out",
+      "evidence": [
+        {
+          "line": 17,
+          "text": "SCIENCE SELECTION {\"seed\": 42, \"shuffle\": true, \"counts\": {\"chemistry\": 1465, \"material\": 640, \"physics\": 545, \"biology\": 350}, \"indices_sha256\": \"098c71f723f6fcdb0df0b99acd6921352dc8a28eecc7cd17762bd2791556304b\"}"
+        },
+        {
+          "line": 70,
+          "text": "(TaskRunner pid=4230)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 649,
+          "text": "(TaskRunner pid=4230) filter dataset len: 3000"
+        },
+        {
+          "line": 652,
+          "text": "(TaskRunner pid=4230) filter dataset len: 1191"
+        },
+        {
+          "line": 654,
+          "text": "(TaskRunner pid=4230) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 655,
+          "text": "(TaskRunner pid=4230) Total training steps: 93"
+        },
+        {
+          "line": 2416,
+          "text": "(TaskRunner pid=18405) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 2417,
+          "text": "(TaskRunner pid=18405) Total training steps: 30"
+        }
+      ]
+    }
+  ],
+  "152355": [
+    {
+      "path": "logs/science-shuffle-152355.out",
+      "evidence": [
+        {
+          "line": 17,
+          "text": "SCIENCE SELECTION {\"seed\": 42, \"shuffle\": true, \"counts\": {\"chemistry\": 1465, \"material\": 640, \"physics\": 545, \"biology\": 350}, \"indices_sha256\": \"098c71f723f6fcdb0df0b99acd6921352dc8a28eecc7cd17762bd2791556304b\"}"
+        },
+        {
+          "line": 70,
+          "text": "(TaskRunner pid=26831)                                            'lr_warmup_steps': 0,"
+        },
+        {
+          "line": 649,
+          "text": "(TaskRunner pid=26831) filter dataset len: 3000"
+        },
+        {
+          "line": 652,
+          "text": "(TaskRunner pid=26831) filter dataset len: 1191"
+        },
+        {
+          "line": 654,
+          "text": "(TaskRunner pid=26831) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 655,
+          "text": "(TaskRunner pid=26831) Total training steps: 93"
+        },
+        {
+          "line": 2427,
+          "text": "(TaskRunner pid=42548) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 2428,
+          "text": "(TaskRunner pid=42548) Total training steps: 30"
+        }
+      ]
+    }
+  ],
+  "152356": [
+    {
+      "path": "logs/science-shuffle-152356.out",
+      "evidence": [
+        {
+          "line": 17,
+          "text": "SCIENCE SELECTION {\"seed\": 42, \"shuffle\": true, \"counts\": {\"chemistry\": 1465, \"material\": 640, \"physics\": 545, \"biology\": 350}, \"indices_sha256\": \"098c71f723f6fcdb0df0b99acd6921352dc8a28eecc7cd17762bd2791556304b\"}"
+        },
+        {
+          "line": 912,
+          "text": "(TaskRunner pid=52009) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 913,
+          "text": "(TaskRunner pid=52009) Total training steps: 30"
+        }
+      ]
+    }
+  ],
+  "196419": [
+    {
+      "path": "logs/math-warmup-ab-196419.out",
+      "evidence": [
+        {
+          "line": 73,
+          "text": "(ProbeTaskRunner pid=16815)                                            'lr_warmup_steps': 0,"
+        },
+        {
+          "line": 645,
+          "text": "(ProbeTaskRunner pid=16815) filter dataset len: 3000"
+        },
+        {
+          "line": 648,
+          "text": "(ProbeTaskRunner pid=16815) filter dataset len: 560"
+        },
+        {
+          "line": 650,
+          "text": "(ProbeTaskRunner pid=16815) Size of train dataloader: 93, Size of val dataloader: 7"
+        },
+        {
+          "line": 651,
+          "text": "(ProbeTaskRunner pid=16815) Total training steps: 93"
+        },
+        {
+          "line": 1022,
+          "text": "(ProbeTaskRunner pid=32111)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 1602,
+          "text": "(ProbeTaskRunner pid=32111) filter dataset len: 3000"
+        },
+        {
+          "line": 1605,
+          "text": "(ProbeTaskRunner pid=32111) filter dataset len: 1191"
+        },
+        {
+          "line": 1607,
+          "text": "(ProbeTaskRunner pid=32111) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 1608,
+          "text": "(ProbeTaskRunner pid=32111) Total training steps: 93"
+        },
+        {
+          "line": 2551,
+          "text": "(TaskRunner pid=45366) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 2552,
+          "text": "(TaskRunner pid=45366) Total training steps: 30"
+        },
+        {
+          "line": 3846,
+          "text": "(TaskRunner pid=53402) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 3847,
+          "text": "(TaskRunner pid=53402) Total training steps: 30"
+        },
+        {
+          "line": 5141,
+          "text": "(TaskRunner pid=4946) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 5142,
+          "text": "(TaskRunner pid=4946) Total training steps: 30"
+        },
+        {
+          "line": 6437,
+          "text": "(TaskRunner pid=12903) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 6438,
+          "text": "(TaskRunner pid=12903) Total training steps: 30"
+        },
+        {
+          "line": 7734,
+          "text": "(TaskRunner pid=21003) Size of train dataloader: 1, Size of val dataloader: 149"
+        },
+        {
+          "line": 7735,
+          "text": "(TaskRunner pid=21003) Total training steps: 30"
+        }
+      ]
+    }
+  ],
+  "196420": [
+    {
+      "path": "logs/math-warmup-ab-196420.out",
+      "evidence": [
+        {
+          "line": 73,
+          "text": "(ProbeTaskRunner pid=30928)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 645,
+          "text": "(ProbeTaskRunner pid=30928) filter dataset len: 3000"
+        },
+        {
+          "line": 648,
+          "text": "(ProbeTaskRunner pid=30928) filter dataset len: 560"
+        },
+        {
+          "line": 650,
+          "text": "(ProbeTaskRunner pid=30928) Size of train dataloader: 93, Size of val dataloader: 7"
+        },
+        {
+          "line": 651,
+          "text": "(ProbeTaskRunner pid=30928) Total training steps: 93"
+        },
+        {
+          "line": 1020,
+          "text": "(ProbeTaskRunner pid=44553)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 1600,
+          "text": "(ProbeTaskRunner pid=44553) filter dataset len: 3000"
+        },
+        {
+          "line": 1603,
+          "text": "(ProbeTaskRunner pid=44553) filter dataset len: 1191"
+        },
+        {
+          "line": 1605,
+          "text": "(ProbeTaskRunner pid=44553) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 1606,
+          "text": "(ProbeTaskRunner pid=44553) Total training steps: 93"
+        },
+        {
+          "line": 2548,
+          "text": "(TaskRunner pid=1588) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 2549,
+          "text": "(TaskRunner pid=1588) Total training steps: 30"
+        },
+        {
+          "line": 3840,
+          "text": "(TaskRunner pid=11140) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 3841,
+          "text": "(TaskRunner pid=11140) Total training steps: 30"
+        },
+        {
+          "line": 5128,
+          "text": "(TaskRunner pid=19780) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 5129,
+          "text": "(TaskRunner pid=19780) Total training steps: 30"
+        },
+        {
+          "line": 6420,
+          "text": "(TaskRunner pid=30223) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 6421,
+          "text": "(TaskRunner pid=30223) Total training steps: 30"
+        },
+        {
+          "line": 7715,
+          "text": "(TaskRunner pid=40194) Size of train dataloader: 1, Size of val dataloader: 149"
+        },
+        {
+          "line": 7716,
+          "text": "(TaskRunner pid=40194) Total training steps: 30"
+        }
+      ]
+    }
+  ],
+  "198314": [
+    {
+      "path": "logs/math-warmup-svc-198314.out",
+      "evidence": [
+        {
+          "line": 74,
+          "text": "(ProbeTaskRunner pid=27877)                                            'lr_warmup_steps': 0,"
+        },
+        {
+          "line": 646,
+          "text": "(ProbeTaskRunner pid=27877) filter dataset len: 3000"
+        },
+        {
+          "line": 649,
+          "text": "(ProbeTaskRunner pid=27877) filter dataset len: 560"
+        },
+        {
+          "line": 651,
+          "text": "(ProbeTaskRunner pid=27877) Size of train dataloader: 93, Size of val dataloader: 7"
+        },
+        {
+          "line": 652,
+          "text": "(ProbeTaskRunner pid=27877) Total training steps: 93"
+        },
+        {
+          "line": 1286,
+          "text": "(ProbeTaskRunner pid=49638)                                            'lr_warmup_steps': 10,"
+        },
+        {
+          "line": 1866,
+          "text": "(ProbeTaskRunner pid=49638) filter dataset len: 3000"
+        },
+        {
+          "line": 1869,
+          "text": "(ProbeTaskRunner pid=49638) filter dataset len: 1191"
+        },
+        {
+          "line": 1871,
+          "text": "(ProbeTaskRunner pid=49638) Size of train dataloader: 93, Size of val dataloader: 15"
+        },
+        {
+          "line": 1872,
+          "text": "(ProbeTaskRunner pid=49638) Total training steps: 93"
+        },
+        {
+          "line": 2818,
+          "text": "(TaskRunner pid=17379) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 2819,
+          "text": "(TaskRunner pid=17379) Total training steps: 30"
+        },
+        {
+          "line": 4384,
+          "text": "(TaskRunner pid=30085) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 4385,
+          "text": "(TaskRunner pid=30085) Total training steps: 30"
+        },
+        {
+          "line": 5939,
+          "text": "(TaskRunner pid=42107) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 5940,
+          "text": "(TaskRunner pid=42107) Total training steps: 30"
+        },
+        {
+          "line": 7493,
+          "text": "(TaskRunner pid=54366) Size of train dataloader: 1, Size of val dataloader: 70"
+        },
+        {
+          "line": 7494,
+          "text": "(TaskRunner pid=54366) Total training steps: 30"
+        },
+        {
+          "line": 9054,
+          "text": "(TaskRunner pid=10159) Size of train dataloader: 1, Size of val dataloader: 149"
+        },
+        {
+          "line": 9055,
+          "text": "(TaskRunner pid=10159) Total training steps: 30"
+        }
+      ]
+    }
+  ]
+}

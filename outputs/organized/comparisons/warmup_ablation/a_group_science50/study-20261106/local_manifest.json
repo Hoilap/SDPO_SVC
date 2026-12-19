@@ -1,0 +1,98 @@
+{
+  "warmup": {
+    "math": 0,
+    "science": 0,
+    "tool": 0,
+    "code": 0
+  },
+  "stage_steps": {
+    "science": 50,
+    "tool": 93,
+    "code": 93
+  },
+  "math_retrained": false,
+  "shared_science": true,
+  "source": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+  "original_math": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+  "remote_root": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106",
+  "seed": 42,
+  "lr": 1e-05,
+  "train_response_tokens": 2048,
+  "train_rollout_n": 4,
+  "eval_response_tokens": 8192,
+  "eval_n": 8,
+  "gpus": 4,
+  "cpus": 16,
+  "files_sha256": {
+    "a_group_science50.py": "9dbca5b375b9d3fc18a9d6908d213ad368bd516d99ad276d73b127f598020869",
+    "a_group_four_stage_restart.py": "0d9b8320c681729fba55d35922a97f10216064acc30345d7f15f669dbf1eb408"
+  },
+  "submission": {
+    "preflight": {
+      "job_id": 589463,
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "00:00:03"
+    },
+    "shared_science": {
+      "job_id": 589464,
+      "state": "COMPLETED",
+      "reason": "None",
+      "time_limit": "08:00:00",
+      "node": "5500-node07",
+      "start_time": "2026-11-06T13:26:23+08:00",
+      "stage": "complete",
+      "training_steps_completed": 50,
+      "model_exported": true,
+      "last_checked": "2026-11-06T20:23:51+08:00",
+      "elapsed": "06:27:41",
+      "step50_metrics": {
+        "entropy": 0.644119381904602,
+        "mean_response_tokens": 1518.1953125,
+        "mean_reward": 0.375
+      },
+      "causal_errors_found": false,
+      "exit_code": "0:0",
+      "completion_marker": true,
+      "scores": {
+        "math": 0.30625,
+        "math500": 0.70125,
+        "gpqa": 0.5296717171717171,
+        "sciknoweval": 0.5792050691244239
+      }
+    },
+    "sdpo_svc": {
+      "job_id": 589465,
+      "state": "PENDING",
+      "reason": "Priority",
+      "dependency": "afterok:589464"
+    },
+    "sdpo": {
+      "job_id": 589466,
+      "state": "PENDING",
+      "reason": "Dependency",
+      "dependency": "afterok:589464,afterany:589465"
+    },
+    "preflight_result": "Science50 / Tool93 / Code93, warmup=0; all composed configurations verified; no stderr",
+    "constraints": {
+      "NumCPUs": 16,
+      "CPUsPerTask": 16,
+      "MinCPUsNode": 16
+    },
+    "remote_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+    "deployment": "isolated driver scripts; unchanged original audited frozen source; no commit/push or remote worktree changes",
+    "logs": "/share/home/dengkn/SDPO_SVC/logs/a4-s50-<jobid>.{out,err}",
+    "preflight_logs": "/share/home/dengkn/SDPO_SVC/logs/a4-s50-preflight-589463.{out,err}",
+    "backfill_change": {
+      "job_id": 589464,
+      "old_time_limit": "UNLIMITED",
+      "new_time_limit": "08:00:00",
+      "higher_priority_job": 588900,
+      "higher_priority_start_server": "2026-11-06T23:17:52+08:00",
+      "observed_server_time": "2026-11-06T13:25:19+08:00",
+      "historical_first50_train_seconds": 6418.090534970164,
+      "scope": "Only own Science50 TimeLimit updated; priority and other jobs unchanged",
+      "result": "COMPLETED"
+    }
+  }
+}

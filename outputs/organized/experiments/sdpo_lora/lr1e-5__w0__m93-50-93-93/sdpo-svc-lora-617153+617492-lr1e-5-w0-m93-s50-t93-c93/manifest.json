@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-svc-lora-617153+617492-lr1e-5-w0-m93-s50-t93-c93",
+  "method": "sdpo_lora",
+  "config_key": "lr1e-5__w0__m93-50-93-93",
+  "source_path": "outputs/four_stage/sdpo-svc-lora-617153+617492-lr1e-5-w0-m93-s50-t93-c93",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

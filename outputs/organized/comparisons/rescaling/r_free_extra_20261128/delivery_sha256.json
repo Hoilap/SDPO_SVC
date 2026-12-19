@@ -1,0 +1,10 @@
+{
+  "r_free_extra.zip": "b6c4dd51f40eaf35b4c8a61b95c7807ae12d4f27993cb4e41ff7e75fdc52c641",
+  "REPORT.txt": "8da4006fdae8ba20f3529d992a3b117b99d11e3dfa9e581c2a641da0029b623b",
+  "local_verification.json": "53a15017a60f02cf1772221f38c6a958be988d7c8bced162a5388859c028a6d1",
+  "verify_delivery.py": "b03f2dcea00f8c6f8bdd0c17595a321bb4d304f96ebcea2e36f7db81f80b0fd4",
+  "combined_summary.csv": "b6a0225a9759a9953562b9eece46036a3e53ec25db835dbdb9ddfddbb5d4c7d2",
+  "combined_fp32_summary.csv": "e8bd94852f2bd552f99a796b4aca5cfd18bc61a09e0b1862868f188540a2f500",
+  "submission.json": "6e9c76ca3d71e8ce88d20208a43486bd9e49c11ebfe17eba6f06e5b1ad70acdd",
+  "hf_fp32_precision_audit.json": "99f4969025d43d6873b5da3c0776cf1d55de8190d354881293d016ab47727298"
+}

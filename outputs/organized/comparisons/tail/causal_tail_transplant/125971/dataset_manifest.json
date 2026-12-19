@@ -1,0 +1,26 @@
+{
+  "train_sample_cap": 3000,
+  "math_train": [
+    "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+  ],
+  "science_train": [
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+  ],
+  "evaluation": {
+    "aime24": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+    "aime25": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+    "math500": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+    "sciknoweval": [
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+      "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet"
+    ],
+    "gpqa": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+    "tooluse": "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+    "livecodebench": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+  }
+}

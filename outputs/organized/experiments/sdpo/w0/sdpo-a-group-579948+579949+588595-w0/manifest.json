@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-a-group-579948+579949+588595-w0",
+  "method": "sdpo",
+  "config_key": "w0",
+  "source_path": "outputs/four_stage/sdpo-a-group-579948+579949+588595-w0",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

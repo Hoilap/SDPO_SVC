@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-abs-advantage-705318-lr1e-6-m50-s50-t50-c20",
+  "method": "sdpo",
+  "config_key": "lr1e-6__m50-50-50-20",
+  "source_path": "outputs/four_stage/sdpo-abs-advantage-705318-lr1e-6-m50-s50-t50-c20",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

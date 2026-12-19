@@ -1,0 +1,13 @@
+{
+  "job_id": 681989,
+  "parent_job_id": 678254,
+  "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/hf_models/02-science-raw",
+  "remote_root": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130",
+  "learning_rate": 1e-06,
+  "stage_steps": {"tool": 50, "code": 20},
+  "evaluation": {
+    "tool": {"tasks": ["math", "science", "tool"], "questions": 1260},
+    "code": {"tasks": ["math", "science", "tool", "code"], "questions": 1660},
+    "responses_per_question": 8
+  }
+}

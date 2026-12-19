@@ -1,0 +1,5 @@
+{
+  "job_id": "673964",
+  "steps": 50,
+  "final_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/hf_models/03-tool"
+}

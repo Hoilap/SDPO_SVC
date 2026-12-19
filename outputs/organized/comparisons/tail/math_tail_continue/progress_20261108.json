@@ -1,0 +1,58 @@
+{
+  "checked_date_asia_shanghai": "2026-11-08",
+  "array_job_id": "589458",
+  "A": {
+    "task": "589458_0",
+    "state": "COMPLETED",
+    "ended_asia_shanghai": "2026-11-07 23:34:57",
+    "elapsed": "25:09:03",
+    "science_steps": 93,
+    "evaluation_points_complete": [
+      "after_math",
+      "science_step_10",
+      "science_step_33",
+      "science_step_66",
+      "science_step_93"
+    ],
+    "output_root": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_continue/gamma1.1/591222"
+  },
+  "B": {
+    "task": "589458_1",
+    "state": "RUNNING",
+    "elapsed_at_check": "16:43:48",
+    "node": "5500-node07",
+    "science_steps": 93,
+    "evaluation_points_complete": [
+      "after_math",
+      "science_step_10",
+      "science_step_33"
+    ],
+    "next_evaluation": "science_step_66",
+    "output_root": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_continue/gamma1.25/589458"
+  },
+  "svd": {
+    "measurement": "rank-0 synchronized SVD durations; excludes communication, CPU transfers and projection; all ranks run SVD in parallel",
+    "matrices_per_round": 253,
+    "rounds_per_group": 9,
+    "A": {
+      "decompositions": 2277,
+      "total_seconds": 1074.1675148587674,
+      "mean_per_matrix_seconds": 0.471746822511536,
+      "mean_per_round_seconds": 119.3519460954186
+    },
+    "B": {
+      "decompositions": 2277,
+      "total_seconds": 1071.707186806947,
+      "mean_per_matrix_seconds": 0.4706663095331344,
+      "mean_per_round_seconds": 119.078576311883
+    }
+  },
+  "continuation_performs_svd": false,
+  "evaluation_budget_per_group": {
+    "states": 5,
+    "questions_per_state": 1192,
+    "responses_per_question": 8,
+    "total_responses": 47680,
+    "max_response_tokens": 8192
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "aime24.parquet": {
+    "reference": {
+      "rows": 30,
+      "sha256": "caea661fb06a672e59c3eb380128f2f93549afe22aaebd9f74fd2189819c2692"
+    },
+    "new": {
+      "rows": 30,
+      "sha256": "caea661fb06a672e59c3eb380128f2f93549afe22aaebd9f74fd2189819c2692"
+    },
+    "identical": true
+  },
+  "aime25.parquet": {
+    "reference": {
+      "rows": 30,
+      "sha256": "24fe5d077272ef9c3abe5cc9a27f48ae21b149366d3628f4bcd199c89c9b0627"
+    },
+    "new": {
+      "rows": 30,
+      "sha256": "24fe5d077272ef9c3abe5cc9a27f48ae21b149366d3628f4bcd199c89c9b0627"
+    },
+    "identical": true
+  },
+  "math500.parquet": {
+    "reference": {
+      "rows": 500,
+      "sha256": "8cb5dd1cb03c88eb2b298f3e902c539ca1c954458aea4c684a4c972890fbce30"
+    },
+    "new": {
+      "rows": 500,
+      "sha256": "8cb5dd1cb03c88eb2b298f3e902c539ca1c954458aea4c684a4c972890fbce30"
+    },
+    "identical": true
+  },
+  "livecodebench-v6.parquet": {
+    "reference": {
+      "rows": 400,
+      "sha256": "ae79e2b48134d103a41af7f723c194f872248d499f90a0ee3875d3f0fd8f8fa4"
+    },
+    "new": {
+      "rows": 400,
+      "sha256": "ae79e2b48134d103a41af7f723c194f872248d499f90a0ee3875d3f0fd8f8fa4"
+    },
+    "identical": true
+  },
+  "code_train_first_3000": {
+    "reference": {
+      "rows": 3000,
+      "sha256": "c58745fa3bebdf6c80c1ef03afd4888c5d45c435d40a26b78791c68f7928f46b"
+    },
+    "new": {
+      "rows": 3000,
+      "sha256": "c58745fa3bebdf6c80c1ef03afd4888c5d45c435d40a26b78791c68f7928f46b"
+    },
+    "identical": true
+  }
+}

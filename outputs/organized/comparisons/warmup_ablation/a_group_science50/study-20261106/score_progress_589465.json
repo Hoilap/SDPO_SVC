@@ -1,0 +1,97 @@
+[
+  [
+    {
+      "function": "<module>",
+      "file": "<string>",
+      "line": 5
+    },
+    {
+      "function": "select",
+      "file": "/share/home/dengkn/miniconda3/envs/sdpo/lib/python3.12/selectors.py",
+      "line": 415
+    },
+    {
+      "function": "wait",
+      "file": "/share/home/dengkn/miniconda3/envs/sdpo/lib/python3.12/multiprocessing/connection.py",
+      "line": 1136
+    },
+    {
+      "function": "_poll",
+      "file": "/share/home/dengkn/miniconda3/envs/sdpo/lib/python3.12/multiprocessing/connection.py",
+      "line": 440
+    },
+    {
+      "function": "poll",
+      "file": "/share/home/dengkn/miniconda3/envs/sdpo/lib/python3.12/multiprocessing/connection.py",
+      "line": 257
+    },
+    {
+      "function": "run_tests",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/utils/reward_score/feedback/code.py",
+      "line": 932,
+      "test_idx": 14,
+      "wave_start": 14
+    },
+    {
+      "function": "compute_score",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/utils/reward_score/feedback/code.py",
+      "line": 992
+    },
+    {
+      "function": "compute_score",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/utils/reward_score/feedback/__init__.py",
+      "line": 15
+    },
+    {
+      "function": "_call_with_kwargs",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/trainer/ppo/reward.py",
+      "line": 49
+    },
+    {
+      "function": "__call__",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/workers/reward_manager/naive.py",
+      "line": 86,
+      "i": 63
+    },
+    {
+      "function": "_compute_or_extract_reward",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/trainer/ppo/ray_trainer.py",
+      "line": 645
+    },
+    {
+      "function": "_validate",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/trainer/ppo/ray_trainer.py",
+      "line": 951
+    },
+    {
+      "function": "fit",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/trainer/ppo/ray_trainer.py",
+      "line": 1661
+    },
+    {
+      "function": "run",
+      "file": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/trainer/main_ppo.py",
+      "line": 384
+    },
+    {
+      "function": "_resume_span",
+      "file": "/share/home/dengkn/miniconda3/envs/sdpo/lib/python3.12/site-packages/ray/util/tracing/tracing_helper.py",
+      "line": 461
+    },
+    {
+      "function": "actor_method_executor",
+      "file": "/share/home/dengkn/miniconda3/envs/sdpo/lib/python3.12/site-packages/ray/_private/function_manager.py",
+      "line": 693
+    },
+    {
+      "function": "main_loop",
+      "file": "/share/home/dengkn/miniconda3/envs/sdpo/lib/python3.12/site-packages/ray/_private/worker.py",
+      "line": 1031
+    },
+    {
+      "function": "<module>",
+      "file": "/share/home/dengkn/miniconda3/envs/sdpo/lib/python3.12/site-packages/ray/_private/workers/default_worker.py",
+      "line": 322
+    }
+  ]
+]

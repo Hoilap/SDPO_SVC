@@ -1,0 +1,17 @@
+{
+  "parent_job": 678254,
+  "source": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/source",
+  "source_snapshot_sha256": "6b37e62bf226220d84eefdf3a3d2c78df917763511e079a24829ada63e46d26e",
+  "parent_command_sha256": "12e9d415083e54ddc712d40367180a7d332b84b5bfeb54e933ee7026256c1f96",
+  "math50": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/hf_models/01-math-raw",
+  "science50_actor": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/checkpoints/science/global_step_50/actor",
+  "science_steps": 10,
+  "learning_rate": 1e-06,
+  "evaluation": false,
+  "train_files": [
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+  ]
+}

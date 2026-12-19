@@ -1,0 +1,6 @@
+{
+  "synthetic_shapes": 3,
+  "scaling_invariance": true,
+  "real_matrix": "model.layers.0.self_attn.k_proj.weight",
+  "max_direct_svd_absolute_error": 3.804058847436953e-16
+}

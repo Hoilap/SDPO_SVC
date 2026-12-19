@@ -1,0 +1,67 @@
+{
+  "definition": "Stage-local delta: end-of-stage weights minus actual stage initialization weights. Bottom 50% of singular slots per matrix; sum squared singular values pooled across all 252 projection matrices.",
+  "methods": {
+    "grpo": {
+      "math_job": "122088",
+      "warmup": 10,
+      "max_response_length": 8192
+    },
+    "sdpo": {
+      "math_job": "579948",
+      "science_job": "579949",
+      "tool_code_job": "588595",
+      "warmup": 0,
+      "max_response_length": 2048
+    }
+  },
+  "tasks": [
+    {
+      "key": "grpo_science",
+      "method": "grpo",
+      "stage": "science",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/01-math-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/02-science-raw",
+      "training_job_id": "122088"
+    },
+    {
+      "key": "sdpo_science",
+      "method": "sdpo",
+      "stage": "science",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/hf_models/02-science-raw",
+      "training_job_id": "579949"
+    },
+    {
+      "key": "grpo_tool",
+      "method": "grpo",
+      "stage": "tool",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/02-science-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/03-tool-raw",
+      "training_job_id": "122088"
+    },
+    {
+      "key": "sdpo_tool",
+      "method": "sdpo",
+      "stage": "tool",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/hf_models/02-science-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105/sdpo/hf_models/03-tool-raw",
+      "training_job_id": "588595"
+    },
+    {
+      "key": "grpo_code",
+      "method": "grpo",
+      "stage": "code",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/03-tool-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/04-code-raw",
+      "training_job_id": "122088"
+    },
+    {
+      "key": "sdpo_code",
+      "method": "sdpo",
+      "stage": "code",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105/sdpo/hf_models/03-tool-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105/sdpo/hf_models/04-code-raw",
+      "training_job_id": "588595"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "10": {
+    "math": {
+      "before_mean8": 0.43333333333333335,
+      "after_mean8": 0.3625,
+      "forgetting": 0.07083333333333336,
+      "previously_solved": 41,
+      "retained_solved": 37
+    },
+    "math500": {
+      "before_mean8": 0.76975,
+      "after_mean8": 0.73925,
+      "forgetting": 0.030500000000000083,
+      "previously_solved": 437,
+      "retained_solved": 429
+    }
+  },
+  "33": {
+    "math": {
+      "before_mean8": 0.43333333333333335,
+      "after_mean8": 0.33958333333333335,
+      "forgetting": 0.09375,
+      "previously_solved": 41,
+      "retained_solved": 33
+    },
+    "math500": {
+      "before_mean8": 0.76975,
+      "after_mean8": 0.7,
+      "forgetting": 0.06975000000000009,
+      "previously_solved": 437,
+      "retained_solved": 423
+    }
+  },
+  "66": {
+    "math": {
+      "before_mean8": 0.43333333333333335,
+      "after_mean8": 0.25416666666666665,
+      "forgetting": 0.1791666666666667,
+      "previously_solved": 41,
+      "retained_solved": 33
+    },
+    "math500": {
+      "before_mean8": 0.76975,
+      "after_mean8": 0.622,
+      "forgetting": 0.14775000000000005,
+      "previously_solved": 437,
+      "retained_solved": 419
+    }
+  },
+  "93": {
+    "math": {
+      "before_mean8": 0.43333333333333335,
+      "after_mean8": 0.21041666666666667,
+      "forgetting": 0.22291666666666668,
+      "previously_solved": 41,
+      "retained_solved": 25
+    },
+    "math500": {
+      "before_mean8": 0.76975,
+      "after_mean8": 0.61125,
+      "forgetting": 0.15850000000000009,
+      "previously_solved": 437,
+      "retained_solved": 419
+    }
+  }
+}

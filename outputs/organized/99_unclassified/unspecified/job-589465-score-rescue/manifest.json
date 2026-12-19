@@ -1,0 +1,60 @@
+{
+  "job_id": 589465,
+  "partial": true,
+  "completed_batches": 185,
+  "batch_size_questions": 8,
+  "responses_per_question": 8,
+  "num_questions": 1480,
+  "num_samples": 11840,
+  "total_questions": 1660,
+  "total_batches": 208,
+  "completed_questions_in_evaluation_order": 1480,
+  "validation_shuffle": false,
+  "resume_matching": "Match data_source and prompt_sha256 against decoded dataset prompts; evaluation order may be shuffled",
+  "source_frame": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/trainer/ppo/ray_trainer.py",
+  "numeric_reward_fields": [
+    "acc",
+    "error_in_test_cases",
+    "incorrect_format",
+    "reward",
+    "score",
+    "timed_out",
+    "truncated",
+    "truncated_and_missing_answer"
+  ],
+  "excluded_fields": [
+    "prompt",
+    "response",
+    "rollout",
+    "ground_truth",
+    "text_feedback"
+  ],
+  "scores_file": "scores-185-batches.jsonl",
+  "sha256": "eef0410dab7759fbbc0a5df1aff9d0ff6b9709ab8f9cbf4ba21de121dcd944f3",
+  "summary_by_source": {
+    "math": {
+      "num_samples": 480,
+      "mean_score": 0.18125
+    },
+    "math500": {
+      "num_samples": 4000,
+      "mean_score": 0.30775
+    },
+    "sciknoweval": {
+      "num_samples": 3472,
+      "mean_score": 0.618663594470046
+    },
+    "gpqa": {
+      "num_samples": 1584,
+      "mean_score": 0.4583333333333333
+    },
+    "tooluse": {
+      "num_samples": 544,
+      "mean_score": 0.125
+    },
+    "livecodebench": {
+      "num_samples": 1760,
+      "mean_score": 0.475
+    }
+  }
+}

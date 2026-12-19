@@ -1,0 +1,6 @@
+checkpoint,method,step,precision,matrix_count,R_free_mean,R_free_energy_mean,tail_energy_fraction_pooled,source
+668499,GRPO 1e-6,50,FP32,252,0.9114100062401167,0.7248507372728223,0.006261731607344596,/home/dengkn/SDPO-CL/outputs/r_free_compare_20261128/summary.csv
+669355-50,Dense JS SDPO 1e-6,50,FP32,252,0.9036566442938141,0.6971155798491581,0.005772740789561428,/home/dengkn/SDPO-CL/outputs/r_free_compare_20261128/summary.csv
+674031,SST 1e-6,50,FP32,252,0.8838585366525753,0.6329899418457291,0.9999989818461039,/home/dengkn/SDPO-CL/outputs/r_free_compare_20261128/summary.csv
+668980-50,Dense JS SDPO 1e-5,50,FP32,252,0.9257610819690906,0.7666753625808581,0.005356085985504607,/home/dengkn/SDPO-CL/outputs/r_free_extra_20261128/summary.csv
+669355-10,Dense JS SDPO 1e-6,10,FP32,252,0.89233030075749,0.6515365911806078,0.0058204167629915485,/home/dengkn/SDPO-CL/outputs/r_free_extra_20261128/summary.csv

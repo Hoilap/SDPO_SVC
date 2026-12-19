@@ -1,0 +1,20 @@
+{
+  "dependency": "afterok:592530",
+  "jobs": [
+    {
+      "job_id": 592878,
+      "relaunch_of": 589466,
+      "method": "sdpo",
+      "log_prefix": "/share/home/dengkn/SDPO_SVC/logs/a4-s50-592878"
+    },
+    {
+      "job_id": 592879,
+      "continuation_of": 589465,
+      "method": "sdpo_svc",
+      "remaining_questions": 180,
+      "preserved_questions": 1480,
+      "score_only": true,
+      "log_prefix": "/share/home/dengkn/SDPO_SVC/logs/a4-s50-svc-resume-592879"
+    }
+  ]
+}

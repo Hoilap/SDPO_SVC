@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo_abs_advantage_lr1e6_20261203",
+  "method": "sdpo_abs_advantage",
+  "config_key": "lr1e6",
+  "source_path": "outputs/sdpo_abs_advantage_lr1e6_20261203",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

@@ -1,0 +1,8 @@
+{
+  "experiment_id": "lora_group_weights",
+  "method": "sdpo_lora",
+  "config_key": "unspecified",
+  "source_path": "outputs/lora_group_weights",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

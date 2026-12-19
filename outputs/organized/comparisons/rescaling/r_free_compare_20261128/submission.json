@@ -1,0 +1,12 @@
+{
+  "export_job": 680071,
+  "compute_job": 680072,
+  "postprocess_job": 680073,
+  "status": "completed and verified",
+  "reference": "fixed initial base; k=floor(.99*min(m,n)); Math50",
+  "checkpoints": [
+    "668499",
+    "669355-50",
+    "674031"
+  ]
+}

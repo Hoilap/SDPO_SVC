@@ -1,0 +1,188 @@
+[
+  {
+    "phase": "after_math",
+    "dataset": "gpqa",
+    "grpo_tail_effect": 0.016180203045685293,
+    "sdpo_tail_effect": -0.022208121827411165,
+    "natural_method_gap": -0.21795685279187815,
+    "no_tail_method_gap": -0.2563451776649746,
+    "grpo_direction_specificity": 0.008248730964466988,
+    "grpo_to_sdpo_transplant": 0.013324873096446699,
+    "method_by_tail_interaction": 0.03838832487309646
+  },
+  {
+    "phase": "after_math",
+    "dataset": "livecodebench",
+    "grpo_tail_effect": -0.020000000000000018,
+    "sdpo_tail_effect": -0.0067187499999999956,
+    "natural_method_gap": -0.16609375000000004,
+    "no_tail_method_gap": -0.15281250000000002,
+    "grpo_direction_specificity": -0.016874999999999973,
+    "grpo_to_sdpo_transplant": 0.004687499999999956,
+    "method_by_tail_interaction": -0.013281250000000022
+  },
+  {
+    "phase": "after_math",
+    "dataset": "math",
+    "grpo_tail_effect": -0.026041666666666664,
+    "sdpo_tail_effect": -0.05833333333333329,
+    "natural_method_gap": -0.2354166666666667,
+    "no_tail_method_gap": -0.2677083333333333,
+    "grpo_direction_specificity": -0.014583333333333337,
+    "grpo_to_sdpo_transplant": 0.04270833333333329,
+    "method_by_tail_interaction": 0.03229166666666663
+  },
+  {
+    "phase": "after_math",
+    "dataset": "math500",
+    "grpo_tail_effect": -0.027874999999999983,
+    "sdpo_tail_effect": -0.01550000000000007,
+    "natural_method_gap": -0.37975,
+    "no_tail_method_gap": -0.36737500000000006,
+    "grpo_direction_specificity": -0.030000000000000027,
+    "grpo_to_sdpo_transplant": 0.006000000000000005,
+    "method_by_tail_interaction": -0.012374999999999914
+  },
+  {
+    "phase": "after_math",
+    "dataset": "sciknoweval",
+    "grpo_tail_effect": -0.026785714285714274,
+    "sdpo_tail_effect": 0.0036002304147464415,
+    "natural_method_gap": -0.3865207373271889,
+    "no_tail_method_gap": -0.3561347926267282,
+    "grpo_direction_specificity": -0.02203341013824886,
+    "grpo_to_sdpo_transplant": -0.006048387096774133,
+    "method_by_tail_interaction": -0.030385944700460715
+  },
+  {
+    "phase": "after_math",
+    "dataset": "tooluse",
+    "grpo_tail_effect": 0.0018382352941176405,
+    "sdpo_tail_effect": -0.011029411764705843,
+    "natural_method_gap": 0.01378676470588236,
+    "no_tail_method_gap": 0.0009191176470588758,
+    "grpo_direction_specificity": -0.0009191176470587648,
+    "grpo_to_sdpo_transplant": 0.005514705882352922,
+    "method_by_tail_interaction": 0.012867647058823484
+  },
+  {
+    "phase": "after_science",
+    "dataset": "gpqa",
+    "grpo_tail_effect": 0.040404040404040414,
+    "sdpo_tail_effect": -0.0037878787878787845,
+    "natural_method_gap": -0.10732323232323232,
+    "no_tail_method_gap": -0.15151515151515152,
+    "method_by_tail_interaction": 0.0441919191919192
+  },
+  {
+    "phase": "after_science",
+    "dataset": "livecodebench",
+    "grpo_tail_effect": 0.4053125,
+    "sdpo_tail_effect": -0.027812500000000018,
+    "natural_method_gap": 0.03500000000000003,
+    "no_tail_method_gap": -0.398125,
+    "method_by_tail_interaction": 0.43312500000000004
+  },
+  {
+    "phase": "after_science",
+    "dataset": "math",
+    "grpo_tail_effect": 0.05,
+    "sdpo_tail_effect": -0.02291666666666667,
+    "natural_method_gap": 0.014583333333333337,
+    "no_tail_method_gap": -0.058333333333333334,
+    "method_by_tail_interaction": 0.07291666666666667
+  },
+  {
+    "phase": "after_science",
+    "dataset": "math500",
+    "grpo_tail_effect": 0.35825,
+    "sdpo_tail_effect": -0.043249999999999955,
+    "natural_method_gap": -0.1275,
+    "no_tail_method_gap": -0.529,
+    "method_by_tail_interaction": 0.40149999999999997
+  },
+  {
+    "phase": "after_science",
+    "dataset": "sciknoweval",
+    "grpo_tail_effect": 0.07373271889400923,
+    "sdpo_tail_effect": -0.006336405529953959,
+    "natural_method_gap": -0.3125,
+    "no_tail_method_gap": -0.3925691244239632,
+    "method_by_tail_interaction": 0.08006912442396319
+  },
+  {
+    "phase": "after_science",
+    "dataset": "tooluse",
+    "grpo_tail_effect": 0.5386029411764706,
+    "sdpo_tail_effect": 0.0827205882352941,
+    "natural_method_gap": 0.08088235294117646,
+    "no_tail_method_gap": -0.375,
+    "method_by_tail_interaction": 0.45588235294117646
+  },
+  {
+    "phase": "forgetting",
+    "dataset": "gpqa",
+    "forgetting_GRPO-full": 0.08191367994667487,
+    "forgetting_GRPO-no-tail": 0.10613751730502999,
+    "forgetting_SDPO-full": 0.1925473004153207,
+    "forgetting_SDPO-no-tail": 0.21096754345485308,
+    "grpo_tail_retention_effect": 0.02422383735835512,
+    "sdpo_tail_retention_effect": 0.01842024303953238,
+    "retention_method_by_tail_interaction": 0.005803594318822741
+  },
+  {
+    "phase": "forgetting",
+    "dataset": "livecodebench",
+    "forgetting_GRPO-full": -0.04843750000000002,
+    "forgetting_GRPO-no-tail": 0.376875,
+    "forgetting_SDPO-full": 0.15265625000000005,
+    "forgetting_SDPO-no-tail": 0.13156250000000003,
+    "grpo_tail_retention_effect": 0.42531250000000004,
+    "sdpo_tail_retention_effect": -0.021093750000000022,
+    "retention_method_by_tail_interaction": 0.44640625000000006
+  },
+  {
+    "phase": "forgetting",
+    "dataset": "math",
+    "forgetting_GRPO-full": -0.008333333333333338,
+    "forgetting_GRPO-no-tail": 0.06770833333333333,
+    "forgetting_SDPO-full": 0.2416666666666667,
+    "forgetting_SDPO-no-tail": 0.2770833333333333,
+    "grpo_tail_retention_effect": 0.07604166666666667,
+    "sdpo_tail_retention_effect": 0.035416666666666596,
+    "retention_method_by_tail_interaction": 0.04062500000000008
+  },
+  {
+    "phase": "forgetting",
+    "dataset": "math500",
+    "forgetting_GRPO-full": -0.049750000000000016,
+    "forgetting_GRPO-no-tail": 0.336375,
+    "forgetting_SDPO-full": 0.20249999999999996,
+    "forgetting_SDPO-no-tail": 0.17475000000000007,
+    "grpo_tail_retention_effect": 0.386125,
+    "sdpo_tail_retention_effect": -0.027749999999999886,
+    "retention_method_by_tail_interaction": 0.4138749999999999
+  },
+  {
+    "phase": "forgetting",
+    "dataset": "sciknoweval",
+    "forgetting_GRPO-full": -0.18951612903225806,
+    "forgetting_GRPO-no-tail": -0.08899769585253456,
+    "forgetting_SDPO-full": -0.11549539170506917,
+    "forgetting_SDPO-no-tail": -0.12543202764976957,
+    "grpo_tail_retention_effect": 0.1005184331797235,
+    "sdpo_tail_retention_effect": -0.0099366359447004,
+    "retention_method_by_tail_interaction": 0.1104550691244239
+  },
+  {
+    "phase": "forgetting",
+    "dataset": "tooluse",
+    "forgetting_GRPO-full": 0.012867647058823595,
+    "forgetting_GRPO-no-tail": 0.5496323529411765,
+    "forgetting_SDPO-full": 0.0799632352941177,
+    "forgetting_SDPO-no-tail": 0.17371323529411764,
+    "grpo_tail_retention_effect": 0.5367647058823529,
+    "sdpo_tail_retention_effect": 0.09374999999999994,
+    "retention_method_by_tail_interaction": 0.443014705882353
+  }
+]

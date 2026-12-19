@@ -1,0 +1,18 @@
+{
+  "device": "CPU only; no model generation or retraining",
+  "checks": {
+    "original_scores_reproduced": 44800,
+    "original_score_disagreements": 0,
+    "math_verification_timeouts_or_errors": 0,
+    "manual_extraction_examples_checked": 11,
+    "real_buffered_reads_matching_safetensors": 18,
+    "known_distance_and_tied_weight_test": "passed",
+    "movement_tensor_count": 398,
+    "unique_model_parameters": 4022468096,
+    "endpoint_triangle_and_group_aggregation_checks": "passed"
+  },
+  "scripts": {
+    "experiments/continual/analyze_warmup_movement.py": "90415c3a5a9e721be550a4d25e460f965ebe7661a89195d85cc3ad154bacdf34",
+    "experiments/continual/rescore_warmup_formats.py": "1740b349bf0cbdf2c5478ef273a0f903bfb72f97fb01b92344099f6bc159f52d"
+  }
+}

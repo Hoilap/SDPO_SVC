@@ -1,0 +1,4 @@
+{
+  "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/01-math-raw",
+  "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/02-science-raw"
+}

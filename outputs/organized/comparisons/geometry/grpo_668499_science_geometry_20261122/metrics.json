@@ -1,0 +1,20 @@
+{
+  "metrics": {
+    "bottom50_frobenius_norm": 0.16795314172519482,
+    "E_bottom50_pct": 22.54438258695917,
+    "top1_frobenius_norm": 0.09688699436634002,
+    "E_top1_pct": 7.502276193351437,
+    "pooled_nss": 3.151573969451718e-06,
+    "mean_matrix_nss": 3.8795798231974005e-06,
+    "mean_max_principal_angle_deg": 0.0831733236140162,
+    "global_max_principal_angle_deg": 0.6177223727155092
+  },
+  "matrix_count": 252,
+  "rank": 64,
+  "largest_angle_matrix": "model.layers.7.self_attn.v_proj.weight",
+  "base_cache": "/share/home/dengkn/SDPO_SVC/outputs/weight_geometry_cache/Qwen3-4B-Instruct-2507-r64-fp64",
+  "cache_hits": 252,
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "target": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/hf_models/02-science-raw",
+  "total_delta_energy": 0.12512322174518314
+}

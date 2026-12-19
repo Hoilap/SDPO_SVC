@@ -1,0 +1,14 @@
+{
+  "job_id": "668923",
+  "steps": [
+    10,
+    33,
+    66,
+    93
+  ],
+  "partition": "gpu_chen",
+  "base": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_update/gamma1.1-r32-seed42/588758/hf_models/01-math",
+  "run": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_continue/gamma1.1/591222",
+  "analysis": "/share/home/dengkn/SDPO_SVC/outputs/job_591222_checkpoint_geometry",
+  "preflight": "Analytic scaling/NSS and spectral component checks passed with torch 2.6.0+cu124"
+}

@@ -1,0 +1,23 @@
+[
+  "/share/home/dengkn/miniconda3/envs/sdpo/bin/python3",
+  "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/sdpo_lr1e6/evaluate.py",
+  "--model",
+  "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/sdpo_lr1e6/hf_models/02-science-raw",
+  "--name",
+  "02-science",
+  "--output-root",
+  "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/sdpo_lr1e6/evaluation",
+  "--agent-loop-workers",
+  "2",
+  "--scorer",
+  "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/sdpo_lr1e6/source/verl/utils/reward_score/feedback/__init__.py",
+  "--val-files",
+  "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet",
+  "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet",
+  "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet",
+  "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+  "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+  "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+  "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+  "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet"
+]

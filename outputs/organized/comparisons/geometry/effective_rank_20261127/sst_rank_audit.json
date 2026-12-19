@@ -1,0 +1,21 @@
+{
+  "checkpoint": "674031 Math50",
+  "analyzed_object": "BF16-exported W_math minus BF16 W_base",
+  "observed_mean_numerical_rank": 2089.440476190476,
+  "ordinary_rank_tolerance": "sigma_max * max(m,n) * eps_FP32 on delta SVD",
+  "protected_fraction": 0.99,
+  "refresh_interval": 10,
+  "steps": 50,
+  "ideal_per_update_rank_bound": {
+    "min_dimension_2560": 26,
+    "min_dimension_1024": 11
+  },
+  "ideal_five_fixed_basis_block_sum_rank_bound": {
+    "min_dimension_2560": 130,
+    "min_dimension_1024": 55
+  },
+  "interpretation": "Saved-checkpoint delta rank is not the intrinsic rank of the projected optimizer update. FP32 addition and BF16 export can increase rank; contribution not yet isolated by pre-export/projected-increment audit.",
+  "projected_increment_rank_verified": false,
+  "raw_fp32_actor_shards_available": true,
+  "raw_fp32_actor_directory": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/checkpoints/math/global_step_50/actor"
+}

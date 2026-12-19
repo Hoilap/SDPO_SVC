@@ -1,0 +1,32 @@
+{
+  "10": {
+    "lineage_job": 674056,
+    "science_job": 674056,
+    "math_step": 10,
+    "science_step": 10,
+    "science_lr": 1e-05,
+    "data_seed": 42,
+    "math": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math",
+    "science": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/02-science",
+    "storage_dtype": "FP32",
+    "index_sha256": {
+      "math": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927",
+      "science": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927"
+    }
+  },
+  "50": {
+    "lineage_job": 673997,
+    "science_job": 674752,
+    "math_step": 50,
+    "science_step": 50,
+    "science_lr": 1e-05,
+    "data_seed": 42,
+    "math": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math",
+    "science": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/02-science",
+    "storage_dtype": "FP32",
+    "index_sha256": {
+      "math": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927",
+      "science": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927"
+    }
+  }
+}

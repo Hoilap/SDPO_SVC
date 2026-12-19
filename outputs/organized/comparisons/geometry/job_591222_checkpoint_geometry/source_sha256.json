@@ -1,0 +1,8 @@
+{
+  "measure_delta_spectrum.py": "e6c630c57e1971eee8839ff1b9e3acce888c6803dbaff53352d6194173bed104",
+  "compute.py": "11b9d6b26069f8831672db929e6b58de83433bf7e8ff9c36ecab901bc1e69e98",
+  "measure_weight_geometry.py": "d36ddbeb47690444ae40100cc1e70448b6d1feb35141d13ce3e97f5dd4977e30",
+  "summarize_checkpoint_svd.py": "53b2d8e733673055f5d5fea3217bb9df08a57f1ce226d3e27e926f3cfcc1215b",
+  "collect.py": "62dfd5466632c077f82b4dded60e8e9425ce09307717e58bac7dc3cad5e7e64b",
+  "run.sbatch": "78871cc0217f2b9f204ece940bc6efe1196d48a7f5ba54eb913f551cd48bf419"
+}

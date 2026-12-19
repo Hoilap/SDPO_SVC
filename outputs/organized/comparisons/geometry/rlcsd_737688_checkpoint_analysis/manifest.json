@@ -1,0 +1,8 @@
+{
+  "experiment_id": "rlcsd_737688_checkpoint_analysis",
+  "method": "rlcsd",
+  "config_key": "unspecified",
+  "source_path": "outputs/rlcsd_737688_checkpoint_analysis",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

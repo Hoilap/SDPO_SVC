@@ -1,0 +1,41 @@
+{
+  "preflight": {
+    "job_id": 589459,
+    "state": "COMPLETED",
+    "reason": null,
+    "exit_code": "0:0"
+  },
+  "shared_math": {
+    "job_id": 589460,
+    "state": "CANCELLED",
+    "reason": "User requested cancellation"
+  },
+  "sdpo_svc": {
+    "job_id": 589461,
+    "state": "CANCELLED",
+    "reason": "User requested cancellation"
+  },
+  "sdpo": {
+    "job_id": 589462,
+    "state": "CANCELLED",
+    "reason": "User requested cancellation"
+  },
+  "warmup": {
+    "math": 10,
+    "science": 10,
+    "tool": 10,
+    "code": 10
+  },
+  "prepared_checks": "source hash, input file stats, base safetensors structure and 64MiB write passed",
+  "configuration_preflight": "passed",
+  "training_cpu_constraints": {
+    "NumCPUs": 16,
+    "CPUsPerTask": 16,
+    "MinCPUsNode": 16
+  },
+  "remote_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+  "deployment": "isolated scripts; reused audited frozen source, no commit/push or changes to manager worktree",
+  "remote_logs": "/share/home/dengkn/SDPO_SVC/logs/a4-w10-<jobid>.{out,err}",
+  "preflight_logs": "/share/home/dengkn/SDPO_SVC/logs/a4-w10-preflight-589459.{out,err}",
+  "cancellation_verified": "All four jobs absent from squeue; training jobs CANCELLED, preflight previously COMPLETED"
+}

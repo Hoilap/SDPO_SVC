@@ -1,0 +1,13 @@
+{
+  "seed": 43,
+  "selection_sha256": "591b11eae443f02b6804a8aff2f4f32483b09220713ac86f19146ac90f299292",
+  "available_train": 3901,
+  "selected_train": 3000,
+  "questions": {
+    "aime24": 30,
+    "aime25": 30,
+    "math500": 500,
+    "sciknoweval": 434,
+    "gpqa": 198
+  }
+}

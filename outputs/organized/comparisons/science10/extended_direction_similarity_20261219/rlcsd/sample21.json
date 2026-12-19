@@ -1,0 +1,18 @@
+{
+  "rlcsd_lr1e6": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.06505875486140572,
+      "reference_norm": 0.13865304352781135,
+      "cosine_mean": 0.6630888460500127,
+      "cosine_pooled": 0.6582800283295753
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.06505875486140572,
+      "reference_norm": 0.12724583407964002,
+      "cosine_mean": -0.008112143996960378,
+      "cosine_pooled": -0.008001575410358078
+    }
+  }
+}

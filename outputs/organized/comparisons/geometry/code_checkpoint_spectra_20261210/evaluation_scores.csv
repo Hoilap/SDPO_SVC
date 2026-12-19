@@ -1,0 +1,11 @@
+job_id,score_mean8,acc_mean8,user_table,num_code_questions,response_tokens,source
+668543,56.6875,75.18475361843596,75.18,400,8192,outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/04-code/0.metrics.json
+673964,42.8125,62.816920167521474,62.82,400,8192,outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/evaluation/04-code/673964/04-code/0.metrics.json
+674650,41.3125,61.42034297921274,41.31,,8192,outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/code-674650-seed42-c20/evaluation/04-code/0.metrics.json
+669355,53.09374999999999,71.78467750385025,53.09,400,8192,outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/evaluation/04-code/0.metrics.json
+589465,42.6875,63.90535235737248,42.69,400,8192,outputs/a_group_science50/study-20261106/resume-589465-20261109/full.metrics.json
+674309,54.50000000000001,72.28482665733009,54.5,400,8192,outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/evaluation/04-code/0.metrics.json
+675167,50.4375,67.93580339082477,50.44,400,8192,outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/evaluation/04-code/0.metrics.json
+682257,54.50000000000001,72.3334827665137,54.5,400,8192,outputs/sdpo_tail_energy50/676907-t50-c20-20261201/full_test/04-code/other/full_test/0.metrics.json
+681989,59.18750000000001,75.3637660026123,59.19,400,8192,outputs/seq_js_sdpo_678254_tail_20261130/sdpo/evaluation/04-code/other/full_test/0.metrics.json
+737688,55.3125,74.26797672579754,55.31,400,8192,outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/evaluation/test/RLCSD-CL-04-code/0.metrics.json

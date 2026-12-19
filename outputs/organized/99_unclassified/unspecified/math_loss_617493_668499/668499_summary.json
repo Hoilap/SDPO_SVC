@@ -1,0 +1,47 @@
+[
+  {
+    "steps": "1-10",
+    "actor/pg_loss": 9.624171070754528e-07,
+    "actor/grad_norm": 0.015647561848163606,
+    "critic/rewards/mean": 0.00390625,
+    "response_length/clip_ratio": 0.834375,
+    "actor/entropy": 0.2666475549340248,
+    "rollout_corr/training_log_ppl": 0.26096492318320086
+  },
+  {
+    "steps": "11-20",
+    "actor/pg_loss": 1.5993136912584304e-07,
+    "actor/grad_norm": 0.01921583116054535,
+    "critic/rewards/mean": 0.00859375,
+    "response_length/clip_ratio": 0.7328125,
+    "actor/entropy": 0.24117267429828643,
+    "rollout_corr/training_log_ppl": 0.23180576144804946
+  },
+  {
+    "steps": "21-30",
+    "actor/pg_loss": -5.178153514862061e-08,
+    "actor/grad_norm": 0.03732140362262726,
+    "critic/rewards/mean": 0.01171875,
+    "response_length/clip_ratio": 0.68359375,
+    "actor/entropy": 0.25269289016723634,
+    "rollout_corr/training_log_ppl": 0.2411643478757469
+  },
+  {
+    "steps": "31-40",
+    "actor/pg_loss": -2.1617859601974486e-06,
+    "actor/grad_norm": 0.05912482365965843,
+    "critic/rewards/mean": 0.0328125,
+    "response_length/clip_ratio": 0.7453125,
+    "actor/entropy": 0.255122110247612,
+    "rollout_corr/training_log_ppl": 0.24552584194170776
+  },
+  {
+    "steps": "41-50",
+    "actor/pg_loss": -8.82778549566865e-06,
+    "actor/grad_norm": 0.0835135743021965,
+    "critic/rewards/mean": 0.0796875,
+    "response_length/clip_ratio": 0.73359375,
+    "actor/entropy": 0.25852097272872926,
+    "rollout_corr/training_log_ppl": 0.2496909138353658
+  }
+]

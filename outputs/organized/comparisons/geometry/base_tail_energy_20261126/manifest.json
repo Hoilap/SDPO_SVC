@@ -1,0 +1,92 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "stage": "math",
+  "protection": 0.99,
+  "models": [
+    {
+      "checkpoint": "668499",
+      "step": 50,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/hf_models/01-math-raw"
+    },
+    {
+      "checkpoint": "668980-50",
+      "step": 50,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math"
+    },
+    {
+      "checkpoint": "668978-10",
+      "step": 10,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/01-math"
+    },
+    {
+      "checkpoint": "669355-10",
+      "step": 10,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/math_669355_geometry_20261125/exports/step-10-raw"
+    },
+    {
+      "checkpoint": "669355-20",
+      "step": 20,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/math_669355_geometry_20261125/exports/step-20-raw"
+    },
+    {
+      "checkpoint": "669355-30",
+      "step": 30,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/math_669355_geometry_20261125/exports/step-30-raw"
+    },
+    {
+      "checkpoint": "669355-40",
+      "step": 40,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/math_669355_geometry_20261125/exports/step-40-raw"
+    },
+    {
+      "checkpoint": "669355-50",
+      "step": 50,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/01-math-raw"
+    },
+    {
+      "checkpoint": "623736",
+      "step": 93,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/full_math_579948_20261111/sequence_js/hf_models/step_93"
+    },
+    {
+      "checkpoint": "675297-50",
+      "step": 50,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_20261122/sdpo/hf_models/01-math-raw"
+    },
+    {
+      "checkpoint": "667321",
+      "step": 93,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/opsd_math/study-20261113/run/hf_models/step_93"
+    },
+    {
+      "checkpoint": "668478",
+      "step": 50,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_668478/hf_models/step_50"
+    },
+    {
+      "checkpoint": "674031",
+      "step": 50,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/01-math-raw"
+    },
+    {
+      "checkpoint": "673997-50",
+      "step": 50,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math"
+    },
+    {
+      "checkpoint": "674056-10",
+      "step": 10,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math"
+    },
+    {
+      "checkpoint": "196420",
+      "step": 93,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/hf_models/01-math"
+    },
+    {
+      "checkpoint": "575705",
+      "step": 93,
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024/runs/575705/hf_models/01-math"
+    }
+  ]
+}

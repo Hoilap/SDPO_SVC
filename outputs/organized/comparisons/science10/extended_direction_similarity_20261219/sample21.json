@@ -1,0 +1,130 @@
+{
+  "sequence_js": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.05761225128289497,
+      "reference_norm": 0.12046907246144364,
+      "cosine_mean": -0.004504107389733376,
+      "cosine_pooled": -0.005688109366562021
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.05761225128289497,
+      "reference_norm": 0.06455867657445707,
+      "cosine_mean": 0.0018480473971339373,
+      "cosine_pooled": -0.0014569932483739566
+    }
+  },
+  "negative_hint": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.06544075185187624,
+      "reference_norm": 0.14386135004309553,
+      "cosine_mean": 0.6730511213661244,
+      "cosine_pooled": 0.6691400918978432
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.06544075185187624,
+      "reference_norm": 0.13532056388427,
+      "cosine_mean": 0.0008064916107194297,
+      "cosine_pooled": -0.001662803949592812
+    }
+  },
+  "abs_advantage": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.08329169083246003,
+      "reference_norm": 0.21812072198549348,
+      "cosine_mean": 0.7525038583961587,
+      "cosine_pooled": 0.7583621141096958
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.08329169083246003,
+      "reference_norm": 0.1331447673066745,
+      "cosine_mean": 0.023680152896020195,
+      "cosine_pooled": 0.02691549419680382
+    }
+  },
+  "tail_adamw_g1p1": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.5708868636318885,
+      "reference_norm": 1.068312323829103,
+      "cosine_mean": 0.19381310140885794,
+      "cosine_pooled": 0.18781418961367763
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.5708868636318885,
+      "reference_norm": 0.9177579182675384,
+      "cosine_mean": 0.012295691616615124,
+      "cosine_pooled": 0.006583893694577119
+    }
+  },
+  "grpo_lr1e6": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.06375503364611948,
+      "reference_norm": 0.1407991534255112,
+      "cosine_mean": -0.012245252455011199,
+      "cosine_pooled": -0.009960932034946714
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.06375503364611948,
+      "reference_norm": 0.13076840352489233,
+      "cosine_mean": -0.004936553159326495,
+      "cosine_pooled": -0.005850079566385963
+    }
+  },
+  "sdpo_lr1e6": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.08993526887864461,
+      "reference_norm": 0.23039305751440955,
+      "cosine_mean": 0.6356244286968863,
+      "cosine_pooled": 0.6421030596609582
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.08993526887864461,
+      "reference_norm": 0.13479934876023725,
+      "cosine_mean": 0.03659185722989325,
+      "cosine_pooled": 0.038260837528896315
+    }
+  },
+  "sst_lr1e5": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.06849243000488293,
+      "reference_norm": 0.22060528223892584,
+      "cosine_mean": 0.6725894766973917,
+      "cosine_pooled": 0.6864383025906616
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.06849243000488293,
+      "reference_norm": 0.11642501470487882,
+      "cosine_mean": 0.03373324079099595,
+      "cosine_pooled": 0.04150892497883595
+    }
+  },
+  "sdpo_lr1e5": {
+    "science50": {
+      "matrix_count": 21,
+      "science10_norm": 0.5656553392175812,
+      "reference_norm": 1.0638164165077888,
+      "cosine_mean": 0.2406580646574143,
+      "cosine_pooled": 0.22945652438582875
+    },
+    "math50": {
+      "matrix_count": 21,
+      "science10_norm": 0.5656553392175812,
+      "reference_norm": 0.8422608053106524,
+      "cosine_mean": 0.013701657103889405,
+      "cosine_pooled": 0.01119676624306273
+    }
+  }
+}

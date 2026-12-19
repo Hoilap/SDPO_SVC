@@ -1,0 +1,108 @@
+{
+  "math_668499": [
+    "outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/evaluation/01-math/0.metrics.json"
+  ],
+  "science_668499": [
+    "outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/02-science/0.metrics.json"
+  ],
+  "tool_668499": [
+    "outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/evaluation/03-tool/0.metrics.json"
+  ],
+  "math_668980": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/evaluation-20261118/m50-s50-01-math/673386/m50-s50-01-math/0.metrics.json"
+  ],
+  "science_668980": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/evaluation-20261118/m50-s50-02-science/673387/m50-s50-02-science/0.metrics.json"
+  ],
+  "tool_668980": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/evaluation/03-tool/673964/03-tool/0.metrics.json"
+  ],
+  "tool_668980_seed43": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/tooluse-rescore-20261121/tool-seed43/evaluation/03-tool/0.metrics.json"
+  ],
+  "math_669355": [
+    "outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/evaluation/01-math/0.metrics.json"
+  ],
+  "science_669355": [
+    "outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/evaluation/02-science/0.metrics.json"
+  ],
+  "tool_669355": [
+    "outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/evaluation/03-tool/0.metrics.json"
+  ],
+  "math_674031": [
+    "outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/evaluation/01-math/0.metrics.json"
+  ],
+  "science_674031": [
+    "outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/evaluation/02-science/0.metrics.json"
+  ],
+  "tool_674031": [
+    "outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/evaluation/03-tool/0.metrics.json"
+  ],
+  "math_673997": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/evaluation/01-math/01-math/0.metrics.json"
+  ],
+  "science_673997": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/evaluation/02-science/02-science/0.metrics.json"
+  ],
+  "math_674056": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/evaluation/01-math/0.metrics.json"
+  ],
+  "science_674056": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/evaluation/02-science/0.metrics.json"
+  ],
+  "tool_674056": [
+    "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/evaluation/03-tool/0.metrics.json"
+  ],
+  "math_676907": [
+    "outputs/sdpo_tail_energy50/m50-s50-g1.1-20261124/full_test/681992/01-math/aime24/full_test/0.metrics.json",
+    "outputs/sdpo_tail_energy50/m50-s50-g1.1-20261124/full_test/681992/01-math/aime25/full_test/0.metrics.json",
+    "outputs/sdpo_tail_energy50/m50-s50-g1.1-20261124/full_test/681992/01-math/other/full_test/0.metrics.json"
+  ],
+  "science_676907": [
+    "outputs/sdpo_tail_energy50/m50-s50-g1.1-20261124/full_test/681992/02-science/other/full_test/0.metrics.json"
+  ],
+  "tool_676907": [
+    "outputs/sdpo_tail_energy50/676907-t50-c20-20261201/full_test/03-tool/other/full_test/0.metrics.json"
+  ],
+  "math_668478": [
+    "outputs/reward_granularity/math_abs_advantage_w0_20261114/math_science_668478_20261122/evaluation/after_math/after_math/0.metrics.json"
+  ],
+  "science_668478": [
+    "outputs/reward_granularity/math_abs_advantage_w0_20261114/math_science_668478_20261122/evaluation/after_science/after_science/0.metrics.json"
+  ],
+  "math_705318": [
+    "outputs/sdpo_abs_advantage_lr1e6_20261203/eval_8192/evaluation/math/aime/full_test/0.metrics.json",
+    "outputs/sdpo_abs_advantage_lr1e6_20261203/eval_8192/evaluation/math/other/full_test/0.metrics.json"
+  ],
+  "science_705318": [
+    "outputs/sdpo_abs_advantage_lr1e6_20261203/eval_8192/evaluation/science/other/full_test/0.metrics.json"
+  ],
+  "math_675297": [
+    "outputs/seq_js_sdpo_m50_s50_20261122/sdpo/evaluation/01-math/aime24/full_test/0.metrics.json",
+    "outputs/seq_js_sdpo_m50_s50_20261122/sdpo/evaluation/01-math/aime25/full_test/0.metrics.json",
+    "outputs/seq_js_sdpo_m50_s50_20261122/sdpo/evaluation/01-math/other/full_test/0.metrics.json"
+  ],
+  "science_675297": [
+    "outputs/seq_js_sdpo_m50_s50_20261122/sdpo/evaluation/02-science/other/full_test/0.metrics.json"
+  ],
+  "math_678254": [
+    "outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/evaluation/01-math/aime24/full_test/0.metrics.json",
+    "outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/evaluation/01-math/aime25/full_test/0.metrics.json",
+    "outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/evaluation/01-math/other/full_test/0.metrics.json"
+  ],
+  "science_678254": [
+    "outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/evaluation/02-science/other/full_test/0.metrics.json"
+  ],
+  "tool_678254": [
+    "outputs/seq_js_sdpo_678254_tail_20261130/sdpo/evaluation/03-tool/other/full_test/0.metrics.json"
+  ],
+  "math_737688": [
+    "outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/evaluation/test/RLCSD-CL-01-math/0.metrics.json"
+  ],
+  "science_737688": [
+    "outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/evaluation/test/RLCSD-CL-02-science/0.metrics.json"
+  ],
+  "tool_737688": [
+    "outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/evaluation/test/RLCSD-CL-03-tool/0.metrics.json"
+  ]
+}

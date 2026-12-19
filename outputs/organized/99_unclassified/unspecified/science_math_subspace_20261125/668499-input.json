@@ -1,0 +1,20 @@
+{
+  "metrics": {
+    "bottom50_frobenius_norm": 0.12173529699290646,
+    "E_bottom50_pct": 21.94444867485405,
+    "top1_frobenius_norm": 0.07700899325357724,
+    "E_top1_pct": 8.78161770335761,
+    "pooled_nss": 2.3334367352942024e-06,
+    "mean_matrix_nss": 2.8455081738704572e-06,
+    "mean_max_principal_angle_deg": 0.062428508554020386,
+    "global_max_principal_angle_deg": 0.7401473456263021
+  },
+  "matrix_count": 252,
+  "rank": 64,
+  "largest_angle_matrix": "model.layers.6.self_attn.v_proj.weight",
+  "base_cache": null,
+  "cache_hits": 0,
+  "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/hf_models/01-math-raw",
+  "target": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/hf_models/02-science-raw",
+  "total_delta_energy": 0.06753180612339856
+}

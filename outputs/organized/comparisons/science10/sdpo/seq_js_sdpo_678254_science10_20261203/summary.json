@@ -1,0 +1,84 @@
+{
+  "job_id": 684019,
+  "actor": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/checkpoints/science/global_step_10/actor",
+  "shard_sizes": {
+    "model_world_size_4_rank_0.pt": 4411655506,
+    "model_world_size_4_rank_1.pt": 4411655506,
+    "model_world_size_4_rank_2.pt": 4411655506,
+    "model_world_size_4_rank_3.pt": 4411655506
+  },
+  "parent_job": 678254,
+  "source": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/source",
+  "source_snapshot_sha256": "6b37e62bf226220d84eefdf3a3d2c78df917763511e079a24829ada63e46d26e",
+  "parent_command_sha256": "12e9d415083e54ddc712d40367180a7d332b84b5bfeb54e933ee7026256c1f96",
+  "math50": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/hf_models/01-math-raw",
+  "science50_actor": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/checkpoints/science/global_step_50/actor",
+  "science_steps": 10,
+  "learning_rate": 1e-06,
+  "evaluation": false,
+  "train_files": [
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+  ],
+  "matrix_count": 252,
+  "science10_norm": 0.20229975740628287,
+  "science50_norm": 0.4197510538813873,
+  "full_cosine_mean": 0.01626675612189739,
+  "full_cosine_pooled": 0.01828325117972172,
+  "rank_metrics": [
+    {
+      "rank": 1,
+      "cosine_mean": 0.04632227545222174,
+      "cosine_median": 0.03855597449454862,
+      "cosine_pooled": 0.047255850734719995,
+      "left_subspace_overlap": 0.014794702876244159,
+      "right_subspace_overlap": 0.651554399113766,
+      "science10_energy_fraction": 0.08526359735525683,
+      "science50_energy_fraction": 0.08759878814131411,
+      "science10_energy_in_science50_subspaces": 0.0004840060543307545,
+      "weight_left_rms_sin_1": 0.00034662580337343373,
+      "weight_right_rms_sin_1": 0.00022651032180074764
+    },
+    {
+      "rank": 8,
+      "cosine_mean": 0.031991184902778406,
+      "cosine_median": 0.03404556790147284,
+      "cosine_pooled": 0.032608903208967574,
+      "left_subspace_overlap": 0.07224113599270872,
+      "right_subspace_overlap": 0.539509770619641,
+      "science10_energy_fraction": 0.2524914829295858,
+      "science50_energy_fraction": 0.24669288732906297,
+      "science10_energy_in_science50_subspaces": 0.0066627933543653515,
+      "weight_left_rms_sin_8": 0.0003931574443413152,
+      "weight_right_rms_sin_8": 0.0003449747541604908
+    },
+    {
+      "rank": 32,
+      "cosine_mean": 0.024124125686561016,
+      "cosine_median": 0.032715849722955145,
+      "cosine_pooled": 0.025395593825135274,
+      "left_subspace_overlap": 0.12418012428878135,
+      "right_subspace_overlap": 0.5252794844062476,
+      "science10_energy_fraction": 0.43260402398254544,
+      "science50_energy_fraction": 0.42333951246217255,
+      "science10_energy_in_science50_subspaces": 0.024896252350516058,
+      "weight_left_rms_sin_32": 0.00047196939783561713,
+      "weight_right_rms_sin_32": 0.0004499960437391818
+    },
+    {
+      "rank": 64,
+      "cosine_mean": 0.020708442868044716,
+      "cosine_median": 0.030257663336224518,
+      "cosine_pooled": 0.02216267268670496,
+      "left_subspace_overlap": 0.1540266725189899,
+      "right_subspace_overlap": 0.5194225618988588,
+      "science10_energy_fraction": 0.5369325839069274,
+      "science50_energy_fraction": 0.5292992430886204,
+      "science10_energy_in_science50_subspaces": 0.04542226282338708,
+      "weight_left_rms_sin_64": 0.0005659147619363051,
+      "weight_right_rms_sin_64": 0.0005527554595946182
+    }
+  ]
+}

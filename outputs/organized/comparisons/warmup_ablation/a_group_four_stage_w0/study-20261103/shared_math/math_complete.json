@@ -1,0 +1,5 @@
+{
+  "model": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+  "step": 93,
+  "metrics": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/evaluation/01-math/0.metrics.json"
+}

@@ -1,0 +1,58 @@
+{
+  "group": "A",
+  "gamma": 1.1,
+  "metric": "val-core/<source>/acc/mean@8, mean correctness across eight sampled responses per question",
+  "unit": "fraction",
+  "question_counts": {
+    "AIME24": 30,
+    "AIME25": 30,
+    "MATH500": 500,
+    "SciKnowEval": 434,
+    "GPQA Diamond": 198
+  },
+  "source": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_continue/gamma1.1/591222/metrics_by_step.json",
+  "scores": {
+    "after_math": {
+      "AIME24": 0.42916666666666664,
+      "AIME25": 0.39166666666666666,
+      "MATH500": 0.787,
+      "SciKnowEval": 0.5273617511520737,
+      "GPQA Diamond": 0.5858585858585859
+    },
+    "science_step_10": {
+      "AIME24": 0.42083333333333334,
+      "AIME25": 0.3625,
+      "MATH500": 0.766,
+      "SciKnowEval": 0.5273617511520737,
+      "GPQA Diamond": 0.5782828282828283
+    },
+    "science_step_33": {
+      "AIME24": 0.45,
+      "AIME25": 0.375,
+      "MATH500": 0.774,
+      "SciKnowEval": 0.5552995391705069,
+      "GPQA Diamond": 0.5321969696969697
+    },
+    "science_step_66": {
+      "AIME24": 0.3875,
+      "AIME25": 0.2791666666666667,
+      "MATH500": 0.75,
+      "SciKnowEval": 0.5745967741935484,
+      "GPQA Diamond": 0.5265151515151515
+    },
+    "science_step_93": {
+      "AIME24": 0.32083333333333336,
+      "AIME25": 0.2375,
+      "MATH500": 0.74075,
+      "SciKnowEval": 0.5558755760368663,
+      "GPQA Diamond": 0.4741161616161616
+    }
+  },
+  "final_minus_after_math_percentage_points": {
+    "AIME24": -10.833333333333329,
+    "AIME25": -15.416666666666668,
+    "MATH500": -4.625000000000002,
+    "SciKnowEval": 2.8513824884792593,
+    "GPQA Diamond": -11.174242424242426
+  }
+}

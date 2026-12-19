@@ -1,0 +1,25 @@
+{
+  "models": 10,
+  "matrices": 2520,
+  "probe_records": 12600,
+  "max_A64_crosscheck_absolute_error": 1.8378584193927275e-15,
+  "max_direct_svd_absolute_error": 3.804058847436953e-16,
+  "raw_spectra_directory": "/share/home/dengkn/SDPO_SVC/outputs/equal_step_full_spectrum_20261126/spectra",
+  "sha256": {
+    "results.json": "79aa5fcda16bf8d3856f5bfc270adee66c24d219d2cc45be79b34dbf21bb9e7d",
+    "summary.csv": "d13417ea0b1ce35b46480904baaab2b9fd00f131a8348f983b688e8d1e2b43e5",
+    "per_matrix.csv": "c3547f34edc4e47b1eb7750d6d3042227fc815020e07ea42005e481373ae6eee",
+    "spectra_index.csv": "a460f44c9b14828d0f9e094af7f5631664f6b95979177b83391a3780de1e8ad8",
+    "full_spectrum_curves.png": "5cc1ffd446087697b1650c397c0607628c3041d778108d964c06d5bce3691407",
+    "full_spectrum_curves.pdf": "b51f2989f0070a866c4792aea759f9dfadbc3b73be3b00f340531efb75b70265",
+    "validation.json": "1d0a79781531aff2e57d67e124bb30131e511309146932513d8f200755527ae8",
+    "manifest.json": "98335b55255fb9e7c6b444b3ed38def1ba8ad7fa907428fdfa3a7d364bac447c",
+    "measure_equal_step_full_spectrum.py": "e7be34db3643af6cd3fcda2a0913ff6a819b2b1e1d32595b85ca8a38143752c0",
+    "measure_equal_step_geometry.py": "5549a7e76f7ffd6f5e8cca093ef20e3a3906ebedd03290202c549f2f7f160927",
+    "plot_results.py": "1ba660427e14e148ee87e5b31f0c0ccb428231f9eec6dfb6bfede66936e98d1d",
+    "verify_results.py": "255edc3bbf0c46cd96b05ef5c95361433918ad67dcc6940e5ecba38198560a36",
+    "validate.py": "a83603be9d04005cd39718f56e9397a0a3d2ce47f177dce38393844ab25471e1",
+    "run.sbatch": "effb2e4971a0a325a423142b4c6b8bb33047428c6996c4e03f948c233fbd560f",
+    "postprocess.sbatch": "bd8db2fea946c9561c327402db884fb15e6037340afe27b3ca086572436c8622"
+  }
+}

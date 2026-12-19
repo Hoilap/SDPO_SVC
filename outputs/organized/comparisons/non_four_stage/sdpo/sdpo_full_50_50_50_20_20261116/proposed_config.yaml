@@ -1,0 +1,87 @@
+# Proposed plan, not a submitted job or a standalone Hydra configuration.
+status: proposed_not_submitted
+method: standard_sdpo
+base_model: /share/home/dengkn/model/Qwen3-4B-Instruct-2507
+full_parameter: true
+lora_rank: 0
+svc: false
+stages:
+  math: 50
+  science: 50
+  tool: 50
+  code: 20
+initialization:
+  math: base_model
+  subsequent_stages: previous_stage_final_model
+  optimizer_reset_at_stage_boundary: true
+  teacher_reset_at_stage_boundary: true
+training:
+  strategy: fsdp
+  optimizer: AdamW
+  learning_rate: 1.0e-5
+  scheduler: constant
+  warmup_steps: 0
+  weight_decay: 0.01
+  betas: [0.9, 0.999]
+  clip_grad: 1.0
+  train_batch_size: 32
+  ppo_mini_batch_size: 32
+  ppo_micro_batch_size_per_gpu: 1
+  ppo_epochs: 1
+  rollout_n: 4
+  rollout_temperature: 1.0
+  rollout_top_p: 1.0
+  rollout_top_k: -1
+  max_prompt_length: 2048
+  max_response_length: 2048
+  max_model_len: 18944
+  gradient_checkpointing: true
+  train_max_samples: 3000
+  seed: 42
+  math_shuffle: false
+  subsequent_stages_shuffle: true
+  in_training_validation: false
+  save_steps:
+    math: [10, 20, 30, 40, 50]
+    science: [50]
+    tool: [50]
+    code: [20]
+  max_actor_ckpt_to_keep:
+    math: 5
+    science: 1
+    tool: 1
+    code: 1
+sdpo:
+  loss_mode: sdpo
+  full_logit_distillation: true
+  distillation_topk: 100
+  distillation_add_tail: true
+  alpha: 0.5
+  teacher_regularization: ema
+  teacher_update_rate: 0.05
+  teacher_init_alpha: 1.0
+  dont_reprompt_on_self_success: true
+  max_reprompt_len: 10240
+  is_clip: 2.0
+  rollout_is: token
+evaluation:
+  when: after_each_stage
+  scope: all_seen_tasks_full_test
+  responses_per_question: 8
+  max_response_length: 8192
+  temperature: 0.6
+  top_p: 0.95
+resources:
+  nodes: 1
+  gpus: 4
+  rollout_tensor_parallel_size: 2
+  cpus: 16
+  memory_mb: 460000
+checkpoint_audit:
+  exact_standard_sdpo_math50_found: false
+  standard_sdpo_job_579948: Math final checkpoint is step 93; no step 50 found in checked directories.
+  job_668478: Math step 50 exists but uses abs_advantage weighting; excluded from standard SDPO plan.
+  job_668503: LoRA Code checkpoint; excluded from full-parameter plan.
+  job_668499: GRPO Math checkpoint; excluded from SDPO plan.
+  recommended: start_math_from_base
+reference_command: manager:/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/math_train_command.json

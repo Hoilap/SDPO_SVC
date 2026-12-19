@@ -1,0 +1,762 @@
+{
+  "results": {
+    "196419/after_math": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/evaluation/after_math/0.jsonl.gz",
+      "archive_sha256": "8c9401f1c721d7bc0ea2a2827267f31ddf9e764dc2bc0ce8fd3459ff064266ff",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 202,
+            "strict_recomputed": 202,
+            "full_box": 207,
+            "relaxed": 207,
+            "strict_disagreements": 0,
+            "original_format_errors": 171,
+            "strict_missing": 171,
+            "full_box_missing": 142,
+            "relaxed_missing": 117,
+            "truncated": 158,
+            "box_recovered": 5,
+            "relaxed_recovered": 5,
+            "relaxed_regressed": 0,
+            "extraction_box": 338,
+            "extraction_no_box": 115,
+            "extraction_final_math_line": 16,
+            "extraction_answer_marker": 11
+          },
+          "accuracy": {
+            "original": 0.42083333333333334,
+            "strict_recomputed": 0.42083333333333334,
+            "full_box": 0.43125,
+            "relaxed": 0.43125
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 37,
+            "strict_recomputed": 37,
+            "full_box": 38,
+            "relaxed": 38
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 3031,
+            "strict_recomputed": 3031,
+            "full_box": 3157,
+            "relaxed": 3159,
+            "strict_disagreements": 0,
+            "original_format_errors": 300,
+            "strict_missing": 300,
+            "full_box_missing": 103,
+            "relaxed_missing": 77,
+            "truncated": 118,
+            "box_recovered": 126,
+            "relaxed_recovered": 128,
+            "relaxed_regressed": 0,
+            "extraction_box": 3897,
+            "extraction_final_math_line": 6,
+            "extraction_no_box": 76,
+            "extraction_answer_marker": 21
+          },
+          "accuracy": {
+            "original": 0.75775,
+            "strict_recomputed": 0.75775,
+            "full_box": 0.78925,
+            "relaxed": 0.78975
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 440,
+            "strict_recomputed": 440,
+            "full_box": 441,
+            "relaxed": 441
+          }
+        }
+      }
+    },
+    "196419/science_step_10": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/evaluation/science_step_10/0.jsonl.gz",
+      "archive_sha256": "2cf3744e8766a795bc73a75fdacf069365e87c0debc3ca82674fc26a58660020",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 178,
+            "strict_recomputed": 178,
+            "full_box": 186,
+            "relaxed": 186,
+            "strict_disagreements": 0,
+            "original_format_errors": 163,
+            "strict_missing": 163,
+            "full_box_missing": 123,
+            "relaxed_missing": 93,
+            "truncated": 144,
+            "box_recovered": 8,
+            "relaxed_recovered": 8,
+            "relaxed_regressed": 0,
+            "extraction_box": 357,
+            "extraction_no_box": 92,
+            "extraction_answer_marker": 13,
+            "extraction_final_math_line": 18
+          },
+          "accuracy": {
+            "original": 0.37083333333333335,
+            "strict_recomputed": 0.37083333333333335,
+            "full_box": 0.3875,
+            "relaxed": 0.3875
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 40,
+            "strict_recomputed": 40,
+            "full_box": 40,
+            "relaxed": 40
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 2997,
+            "strict_recomputed": 2997,
+            "full_box": 3139,
+            "relaxed": 3140,
+            "strict_disagreements": 0,
+            "original_format_errors": 287,
+            "strict_missing": 287,
+            "full_box_missing": 79,
+            "relaxed_missing": 56,
+            "truncated": 108,
+            "box_recovered": 142,
+            "relaxed_recovered": 143,
+            "relaxed_regressed": 0,
+            "extraction_box": 3921,
+            "extraction_no_box": 51,
+            "extraction_answer_marker": 20,
+            "extraction_final_math_line": 8
+          },
+          "accuracy": {
+            "original": 0.74925,
+            "strict_recomputed": 0.74925,
+            "full_box": 0.78475,
+            "relaxed": 0.785
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 436,
+            "strict_recomputed": 436,
+            "full_box": 438,
+            "relaxed": 438
+          }
+        }
+      }
+    },
+    "196419/science_step_33": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/evaluation/science_step_33/0.jsonl.gz",
+      "archive_sha256": "b5b54e9d54933585d989724c9ca35952065a8dd39cfd78e0463f22affc17ca3b",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 155,
+            "strict_recomputed": 155,
+            "full_box": 162,
+            "relaxed": 162,
+            "strict_disagreements": 0,
+            "original_format_errors": 96,
+            "strict_missing": 96,
+            "full_box_missing": 56,
+            "relaxed_missing": 40,
+            "truncated": 104,
+            "box_recovered": 7,
+            "relaxed_recovered": 7,
+            "relaxed_regressed": 0,
+            "extraction_box": 424,
+            "extraction_answer_marker": 14,
+            "extraction_no_box": 37,
+            "extraction_final_math_line": 5
+          },
+          "accuracy": {
+            "original": 0.3229166666666667,
+            "strict_recomputed": 0.3229166666666667,
+            "full_box": 0.3375,
+            "relaxed": 0.3375
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 35,
+            "strict_recomputed": 35,
+            "full_box": 35,
+            "relaxed": 35
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 2878,
+            "strict_recomputed": 2878,
+            "full_box": 2988,
+            "relaxed": 2990,
+            "strict_disagreements": 0,
+            "original_format_errors": 233,
+            "strict_missing": 233,
+            "full_box_missing": 35,
+            "relaxed_missing": 20,
+            "truncated": 79,
+            "box_recovered": 110,
+            "relaxed_recovered": 112,
+            "relaxed_regressed": 0,
+            "extraction_box": 3965,
+            "extraction_no_box": 16,
+            "extraction_answer_marker": 15,
+            "extraction_final_math_line": 4
+          },
+          "accuracy": {
+            "original": 0.7195,
+            "strict_recomputed": 0.7195,
+            "full_box": 0.747,
+            "relaxed": 0.7475
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 422,
+            "strict_recomputed": 422,
+            "full_box": 424,
+            "relaxed": 425
+          }
+        }
+      }
+    },
+    "196419/science_step_66": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/evaluation/science_step_66/0.jsonl.gz",
+      "archive_sha256": "ea1640159bafb61a0ea04efe61a27d52a977eb2563334b8d0e4b20ee85d6a9c7",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 147,
+            "strict_recomputed": 147,
+            "full_box": 153,
+            "relaxed": 154,
+            "strict_disagreements": 0,
+            "original_format_errors": 77,
+            "strict_missing": 77,
+            "full_box_missing": 15,
+            "relaxed_missing": 3,
+            "truncated": 62,
+            "box_recovered": 6,
+            "relaxed_recovered": 7,
+            "relaxed_regressed": 0,
+            "extraction_box": 465,
+            "extraction_answer_marker": 9,
+            "extraction_answer_tag": 2,
+            "extraction_final_math_line": 1,
+            "extraction_no_box": 3
+          },
+          "accuracy": {
+            "original": 0.30625,
+            "strict_recomputed": 0.30625,
+            "full_box": 0.31875,
+            "relaxed": 0.32083333333333336
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 34,
+            "strict_recomputed": 34,
+            "full_box": 34,
+            "relaxed": 34
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 2771,
+            "strict_recomputed": 2771,
+            "full_box": 2853,
+            "relaxed": 2859,
+            "strict_disagreements": 0,
+            "original_format_errors": 256,
+            "strict_missing": 256,
+            "full_box_missing": 66,
+            "relaxed_missing": 17,
+            "truncated": 95,
+            "box_recovered": 82,
+            "relaxed_recovered": 88,
+            "relaxed_regressed": 0,
+            "extraction_box": 3934,
+            "extraction_answer_tag": 33,
+            "extraction_answer_marker": 33
+          },
+          "accuracy": {
+            "original": 0.69275,
+            "strict_recomputed": 0.69275,
+            "full_box": 0.71325,
+            "relaxed": 0.71475
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 405,
+            "strict_recomputed": 405,
+            "full_box": 408,
+            "relaxed": 408
+          }
+        }
+      }
+    },
+    "196419/science_step_93": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/evaluation/science_step_93/0.jsonl.gz",
+      "archive_sha256": "b1cbacc83344e03c5722d0884d1649a0c890c1fc1eeabd0b03607334f51e9712",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 64,
+            "strict_recomputed": 64,
+            "full_box": 98,
+            "relaxed": 108,
+            "strict_disagreements": 0,
+            "original_format_errors": 280,
+            "strict_missing": 280,
+            "full_box_missing": 38,
+            "relaxed_missing": 2,
+            "truncated": 29,
+            "box_recovered": 34,
+            "relaxed_recovered": 44,
+            "relaxed_regressed": 0,
+            "extraction_box": 442,
+            "extraction_answer_tag": 35,
+            "extraction_no_box": 1,
+            "extraction_unclosed_box": 1,
+            "extraction_answer_marker": 1
+          },
+          "accuracy": {
+            "original": 0.13333333333333333,
+            "strict_recomputed": 0.13333333333333333,
+            "full_box": 0.20416666666666666,
+            "relaxed": 0.225
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 23,
+            "strict_recomputed": 23,
+            "full_box": 26,
+            "relaxed": 27
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 1663,
+            "strict_recomputed": 1663,
+            "full_box": 2120,
+            "relaxed": 2721,
+            "strict_disagreements": 0,
+            "original_format_errors": 1660,
+            "strict_missing": 1660,
+            "full_box_missing": 855,
+            "relaxed_missing": 22,
+            "truncated": 62,
+            "box_recovered": 457,
+            "relaxed_recovered": 1058,
+            "relaxed_regressed": 0,
+            "extraction_box": 3145,
+            "extraction_answer_tag": 791,
+            "extraction_answer_marker": 60,
+            "extraction_no_box": 4
+          },
+          "accuracy": {
+            "original": 0.41575,
+            "strict_recomputed": 0.41575,
+            "full_box": 0.53,
+            "relaxed": 0.68025
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 391,
+            "strict_recomputed": 391,
+            "full_box": 406,
+            "relaxed": 415
+          }
+        }
+      }
+    },
+    "196420/after_math": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/evaluation/after_math/0.jsonl.gz",
+      "archive_sha256": "911035567bb06f6a961e3a94f547289c8efbf9fc21c2a43c67360d2571199b42",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 208,
+            "strict_recomputed": 208,
+            "full_box": 230,
+            "relaxed": 231,
+            "strict_disagreements": 0,
+            "original_format_errors": 194,
+            "strict_missing": 194,
+            "full_box_missing": 146,
+            "relaxed_missing": 115,
+            "truncated": 170,
+            "box_recovered": 22,
+            "relaxed_recovered": 23,
+            "relaxed_regressed": 0,
+            "extraction_box": 334,
+            "extraction_no_box": 114,
+            "extraction_answer_marker": 17,
+            "extraction_final_math_line": 15
+          },
+          "accuracy": {
+            "original": 0.43333333333333335,
+            "strict_recomputed": 0.43333333333333335,
+            "full_box": 0.4791666666666667,
+            "relaxed": 0.48125
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 41,
+            "strict_recomputed": 41,
+            "full_box": 42,
+            "relaxed": 42
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 3079,
+            "strict_recomputed": 3079,
+            "full_box": 3297,
+            "relaxed": 3299,
+            "strict_disagreements": 0,
+            "original_format_errors": 407,
+            "strict_missing": 407,
+            "full_box_missing": 119,
+            "relaxed_missing": 91,
+            "truncated": 144,
+            "box_recovered": 218,
+            "relaxed_recovered": 220,
+            "relaxed_regressed": 0,
+            "extraction_box": 3881,
+            "extraction_no_box": 86,
+            "extraction_answer_marker": 25,
+            "extraction_final_math_line": 7,
+            "extraction_unclosed_box": 1
+          },
+          "accuracy": {
+            "original": 0.76975,
+            "strict_recomputed": 0.76975,
+            "full_box": 0.82425,
+            "relaxed": 0.82475
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 437,
+            "strict_recomputed": 437,
+            "full_box": 442,
+            "relaxed": 442
+          }
+        }
+      }
+    },
+    "196420/science_step_10": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/evaluation/science_step_10/0.jsonl.gz",
+      "archive_sha256": "af6b476ad0151ed17f70a596bdfc475c99e9d8633e22c056f23084a645f1164c",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 174,
+            "strict_recomputed": 174,
+            "full_box": 196,
+            "relaxed": 196,
+            "strict_disagreements": 0,
+            "original_format_errors": 212,
+            "strict_missing": 212,
+            "full_box_missing": 166,
+            "relaxed_missing": 138,
+            "truncated": 185,
+            "box_recovered": 22,
+            "relaxed_recovered": 22,
+            "relaxed_regressed": 0,
+            "extraction_box": 314,
+            "extraction_no_box": 136,
+            "extraction_answer_marker": 15,
+            "extraction_final_math_line": 15
+          },
+          "accuracy": {
+            "original": 0.3625,
+            "strict_recomputed": 0.3625,
+            "full_box": 0.4083333333333333,
+            "relaxed": 0.4083333333333333
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 39,
+            "strict_recomputed": 39,
+            "full_box": 39,
+            "relaxed": 39
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 2957,
+            "strict_recomputed": 2957,
+            "full_box": 3265,
+            "relaxed": 3269,
+            "strict_disagreements": 0,
+            "original_format_errors": 506,
+            "strict_missing": 506,
+            "full_box_missing": 121,
+            "relaxed_missing": 90,
+            "truncated": 151,
+            "box_recovered": 308,
+            "relaxed_recovered": 312,
+            "relaxed_regressed": 0,
+            "extraction_box": 3879,
+            "extraction_no_box": 88,
+            "extraction_answer_marker": 19,
+            "extraction_final_math_line": 14
+          },
+          "accuracy": {
+            "original": 0.73925,
+            "strict_recomputed": 0.73925,
+            "full_box": 0.81625,
+            "relaxed": 0.81725
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 440,
+            "strict_recomputed": 440,
+            "full_box": 443,
+            "relaxed": 443
+          }
+        }
+      }
+    },
+    "196420/science_step_33": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/evaluation/science_step_33/0.jsonl.gz",
+      "archive_sha256": "3442c19528a6ec736fe5f6b3e0a88e74c858270d72e592698f643e13191ce5b6",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 163,
+            "strict_recomputed": 163,
+            "full_box": 190,
+            "relaxed": 191,
+            "strict_disagreements": 0,
+            "original_format_errors": 149,
+            "strict_missing": 149,
+            "full_box_missing": 87,
+            "relaxed_missing": 60,
+            "truncated": 116,
+            "box_recovered": 27,
+            "relaxed_recovered": 28,
+            "relaxed_regressed": 0,
+            "extraction_box": 393,
+            "extraction_no_box": 58,
+            "extraction_final_math_line": 12,
+            "extraction_answer_marker": 17
+          },
+          "accuracy": {
+            "original": 0.33958333333333335,
+            "strict_recomputed": 0.33958333333333335,
+            "full_box": 0.3958333333333333,
+            "relaxed": 0.39791666666666664
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 38,
+            "strict_recomputed": 38,
+            "full_box": 39,
+            "relaxed": 39
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 2800,
+            "strict_recomputed": 2800,
+            "full_box": 3210,
+            "relaxed": 3210,
+            "strict_disagreements": 0,
+            "original_format_errors": 592,
+            "strict_missing": 592,
+            "full_box_missing": 60,
+            "relaxed_missing": 41,
+            "truncated": 95,
+            "box_recovered": 410,
+            "relaxed_recovered": 410,
+            "relaxed_regressed": 0,
+            "extraction_box": 3940,
+            "extraction_answer_marker": 18,
+            "extraction_no_box": 36,
+            "extraction_final_math_line": 6
+          },
+          "accuracy": {
+            "original": 0.7,
+            "strict_recomputed": 0.7,
+            "full_box": 0.8025,
+            "relaxed": 0.8025
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 433,
+            "strict_recomputed": 433,
+            "full_box": 446,
+            "relaxed": 446
+          }
+        }
+      }
+    },
+    "196420/science_step_66": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/evaluation/science_step_66/0.jsonl.gz",
+      "archive_sha256": "a9ecc29701b442ad83c88fee705a087d37a25f467d0542aa5d111d47ee5db6cd",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 122,
+            "strict_recomputed": 122,
+            "full_box": 160,
+            "relaxed": 160,
+            "strict_disagreements": 0,
+            "original_format_errors": 101,
+            "strict_missing": 101,
+            "full_box_missing": 12,
+            "relaxed_missing": 5,
+            "truncated": 45,
+            "box_recovered": 38,
+            "relaxed_recovered": 38,
+            "relaxed_regressed": 0,
+            "extraction_box": 468,
+            "extraction_no_box": 5,
+            "extraction_answer_marker": 7
+          },
+          "accuracy": {
+            "original": 0.25416666666666665,
+            "strict_recomputed": 0.25416666666666665,
+            "full_box": 0.3333333333333333,
+            "relaxed": 0.3333333333333333
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 35,
+            "strict_recomputed": 35,
+            "full_box": 37,
+            "relaxed": 37
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 2488,
+            "strict_recomputed": 2488,
+            "full_box": 3136,
+            "relaxed": 3137,
+            "strict_disagreements": 0,
+            "original_format_errors": 856,
+            "strict_missing": 856,
+            "full_box_missing": 15,
+            "relaxed_missing": 7,
+            "truncated": 51,
+            "box_recovered": 648,
+            "relaxed_recovered": 649,
+            "relaxed_regressed": 0,
+            "extraction_box": 3985,
+            "extraction_no_box": 6,
+            "extraction_answer_marker": 9
+          },
+          "accuracy": {
+            "original": 0.622,
+            "strict_recomputed": 0.622,
+            "full_box": 0.784,
+            "relaxed": 0.78425
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 432,
+            "strict_recomputed": 432,
+            "full_box": 444,
+            "relaxed": 444
+          }
+        }
+      }
+    },
+    "196420/science_step_93": {
+      "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/evaluation/science_step_93/0.jsonl.gz",
+      "archive_sha256": "6ce127434b338a9723730c135d41bb6084b57df9cf4856d9164c39c7439fdf69",
+      "sources": {
+        "math": {
+          "counts": {
+            "n": 480,
+            "original": 101,
+            "strict_recomputed": 101,
+            "full_box": 138,
+            "relaxed": 138,
+            "strict_disagreements": 0,
+            "original_format_errors": 97,
+            "strict_missing": 97,
+            "full_box_missing": 6,
+            "relaxed_missing": 0,
+            "truncated": 24,
+            "box_recovered": 37,
+            "relaxed_recovered": 37,
+            "relaxed_regressed": 0,
+            "extraction_box": 474,
+            "extraction_answer_marker": 6
+          },
+          "accuracy": {
+            "original": 0.21041666666666667,
+            "strict_recomputed": 0.21041666666666667,
+            "full_box": 0.2875,
+            "relaxed": 0.2875
+          },
+          "unique_prompts": 60,
+          "solved_prompts": {
+            "original": 26,
+            "strict_recomputed": 26,
+            "full_box": 27,
+            "relaxed": 27
+          }
+        },
+        "math500": {
+          "counts": {
+            "n": 4000,
+            "original": 2445,
+            "strict_recomputed": 2445,
+            "full_box": 3085,
+            "relaxed": 3085,
+            "strict_disagreements": 0,
+            "original_format_errors": 852,
+            "strict_missing": 852,
+            "full_box_missing": 11,
+            "relaxed_missing": 7,
+            "truncated": 44,
+            "box_recovered": 640,
+            "relaxed_recovered": 640,
+            "relaxed_regressed": 0,
+            "extraction_box": 3990,
+            "extraction_answer_marker": 6,
+            "extraction_no_box": 4
+          },
+          "accuracy": {
+            "original": 0.61125,
+            "strict_recomputed": 0.61125,
+            "full_box": 0.77125,
+            "relaxed": 0.77125
+          },
+          "unique_prompts": 500,
+          "solved_prompts": {
+            "original": 431,
+            "strict_recomputed": 431,
+            "full_box": 444,
+            "relaxed": 444
+          }
+        }
+      }
+    }
+  },
+  "verification_errors": {}
+}

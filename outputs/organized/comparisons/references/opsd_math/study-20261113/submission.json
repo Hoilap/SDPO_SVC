@@ -1,0 +1,15 @@
+{
+  "job_id": 667321,
+  "state": "PENDING",
+  "pending_reason": "Priority",
+  "estimated_start": "N/A",
+  "remote_repository_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+  "remote_source": "/share/home/dengkn/SDPO_SVC/outputs/opsd_math/study-20261113/source",
+  "remote_output": "/share/home/dengkn/SDPO_SVC/outputs/opsd_math/study-20261113/run",
+  "stdout": "/share/home/dengkn/SDPO_SVC/outputs/opsd_math/study-20261113/logs/667321.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/outputs/opsd_math/study-20261113/logs/667321.err",
+  "tests": "5 remote CPU tests passed; dataset/config preflight passed; component analysis reproduced prior three-run metrics",
+  "model_parameters": "all trainable (lora_rank=0)",
+  "privileged_information": "original final answer only",
+  "analysis_pipeline": "merge step93 -> exact per-matrix FP32 SVD -> aggregate/projection components and bottom-k curves"
+}

@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-06T20:23:51+08:00",
+  "job_id": 589464,
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed": "06:27:41",
+  "completion_marker": true,
+  "evaluation": "full test mean@8",
+  "scores": {
+    "math": 0.30625,
+    "math500": 0.70125,
+    "gpqa": 0.5296717171717171,
+    "sciknoweval": 0.5792050691244239
+  }
+}

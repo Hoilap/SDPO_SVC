@@ -1,0 +1,6 @@
+{
+  "model": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/hf_models/04-code-svc",
+  "metrics": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/evaluation/04-code/0.metrics.json",
+  "step": 93,
+  "continuation_job": "592879"
+}

@@ -1,0 +1,20 @@
+{
+  "original_job": 579949,
+  "science_step_50": {
+    "entropy": 0.6148118376731873,
+    "mean_response_tokens": 1607.6328125
+  },
+  "science_step_52": {
+    "entropy": 0.6479083895683289,
+    "mean_response_tokens": 1276.8515625
+  },
+  "science_step_53": {
+    "entropy": 0.04946575686335564,
+    "mean_response_tokens": 7.078125
+  },
+  "available_science_checkpoints": [
+    93
+  ],
+  "step_50_checkpoint_exists": false,
+  "recommendation": "Rerun Science from original shared Math to step50, evaluate, then matched SDPO/SVC continuation; not submitted"
+}

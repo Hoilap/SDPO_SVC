@@ -1,0 +1,75 @@
+{
+  "arm": "grpo-sdpo",
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "math_fp32": "/share/home/dengkn/SDPO_SVC/outputs/r_free_compare_20261128/668499/fp32_projections",
+  "math_stage": {
+    "precision": "FP32 Math actor minus initial base",
+    "matrix_count": 252,
+    "delta_frobenius": 0.459007417657175,
+    "bottom50_frobenius": 0.0927884160141202,
+    "bottom50_energy": 0.040864681104712745,
+    "top1_frobenius": 0.27232381988556364,
+    "top1_energy": 0.3519912379630491,
+    "normalized_update_energy_entropy_rank_mean": 0.16499461866971427,
+    "pooled_nss": 4.276337367673349e-06,
+    "mean_nss": 5.282122488644124e-06,
+    "mean_max_angle_deg": 0.15677287254701475,
+    "max_angle_deg": 2.01778393549216,
+    "max_angle_matrix": "model.layers.6.self_attn.v_proj.weight",
+    "mean_D64": 0.0005553252575621359,
+    "mean_A64": 4.617229353002703e-06
+  },
+  "science_stage": {
+    "precision": "FP32 Science actor minus actual BF16 stage input",
+    "matrix_count": 252,
+    "delta_frobenius": 0.8104475617653153,
+    "bottom50_frobenius": 0.1216019992292249,
+    "bottom50_energy": 0.02251290766940578,
+    "top1_frobenius": 0.6251475226106045,
+    "top1_energy": 0.5949975656466115,
+    "normalized_update_energy_entropy_rank_mean": 0.0673354754766326,
+    "pooled_nss": 7.941501858705701e-06,
+    "mean_nss": 9.448499930040153e-06,
+    "mean_max_angle_deg": 0.26126794259671526,
+    "max_angle_deg": 1.446102863727647,
+    "max_angle_matrix": "model.layers.11.self_attn.v_proj.weight",
+    "mean_D64": 0.000937640531316773,
+    "mean_A64": 1.0114396572776611e-05
+  },
+  "science_in_math_delta_head": {
+    "left_energy_fraction": 0.08733592038815999,
+    "right_energy_fraction": 0.222686339876212,
+    "joint_energy_fraction": 0.026788075791430093,
+    "touched_energy_fraction": 0.2832341844729419,
+    "focused_overlap_over_isotropic": 7.839239102810751,
+    "focused_rank_mean": 64.0,
+    "signed_update_cosine": -0.00082104987853892
+  },
+  "science_equal_norm": [
+    {
+      "relative_norm": 0.0001,
+      "mean_D64": 0.00016202291725892005,
+      "mean_A64": 1.7755468459125657e-06
+    },
+    {
+      "relative_norm": 0.0003,
+      "mean_D64": 0.0004859749462638969,
+      "mean_A64": 5.32468286939585e-06
+    },
+    {
+      "relative_norm": 0.001,
+      "mean_D64": 0.0016217560170318308,
+      "mean_A64": 1.773336224310276e-05
+    },
+    {
+      "relative_norm": 0.003,
+      "mean_D64": 0.004927664943137994,
+      "mean_A64": 5.3259653989455526e-05
+    },
+    {
+      "relative_norm": 0.01,
+      "mean_D64": 0.017290014043254257,
+      "mean_A64": 0.00018570729018002358
+    }
+  ]
+}

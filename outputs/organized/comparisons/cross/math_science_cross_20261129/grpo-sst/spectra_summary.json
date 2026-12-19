@@ -1,0 +1,75 @@
+{
+  "arm": "grpo-sst",
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "math_fp32": "/share/home/dengkn/SDPO_SVC/outputs/r_free_compare_20261128/668499/fp32_projections",
+  "math_stage": {
+    "precision": "FP32 Math actor minus initial base",
+    "matrix_count": 252,
+    "delta_frobenius": 0.459007417657175,
+    "bottom50_frobenius": 0.0927884160141202,
+    "bottom50_energy": 0.040864681104712745,
+    "top1_frobenius": 0.27232381988556364,
+    "top1_energy": 0.3519912379630491,
+    "normalized_update_energy_entropy_rank_mean": 0.16499461866971427,
+    "pooled_nss": 4.276337367673349e-06,
+    "mean_nss": 5.282122488644124e-06,
+    "mean_max_angle_deg": 0.15677287254701475,
+    "max_angle_deg": 2.01778393549216,
+    "max_angle_matrix": "model.layers.6.self_attn.v_proj.weight",
+    "mean_D64": 0.0005553252575621359,
+    "mean_A64": 4.617229353002703e-06
+  },
+  "science_stage": {
+    "precision": "FP32 Science actor minus actual BF16 stage input",
+    "matrix_count": 252,
+    "delta_frobenius": 0.11260670442052129,
+    "bottom50_frobenius": 0.00012869364122013134,
+    "bottom50_energy": 1.3061278227232247e-06,
+    "top1_frobenius": 0.11260639655342423,
+    "top1_energy": 0.9999945320009538,
+    "normalized_update_energy_entropy_rank_mean": 0.0053007386059882545,
+    "pooled_nss": 1.5303194168579693e-06,
+    "mean_nss": 1.7980217956774478e-06,
+    "mean_max_angle_deg": 7.984901005269082e-05,
+    "max_angle_deg": 0.0017196350965528802,
+    "max_angle_matrix": "model.layers.28.self_attn.v_proj.weight",
+    "mean_D64": 2.714004162852059e-07,
+    "mean_A64": 2.188536998314011e-09
+  },
+  "science_in_math_delta_head": {
+    "left_energy_fraction": 0.09246110225574207,
+    "right_energy_fraction": 0.11015921969917541,
+    "joint_energy_fraction": 0.01391884996790738,
+    "touched_energy_fraction": 0.18870147198701012,
+    "focused_overlap_over_isotropic": 5.093825790969079,
+    "focused_rank_mean": 64.0,
+    "signed_update_cosine": 0.0004295318262446559
+  },
+  "science_equal_norm": [
+    {
+      "relative_norm": 0.0001,
+      "mean_D64": 3.8353111957996857e-07,
+      "mean_A64": 3.188877226283845e-09
+    },
+    {
+      "relative_norm": 0.0003,
+      "mean_D64": 1.1505938084712038e-06,
+      "mean_A64": 9.566627349905098e-09
+    },
+    {
+      "relative_norm": 0.001,
+      "mean_D64": 3.835322615722818e-06,
+      "mean_A64": 3.1888707595057584e-08
+    },
+    {
+      "relative_norm": 0.003,
+      "mean_D64": 1.1506173645648109e-05,
+      "mean_A64": 9.566569623097262e-08
+    },
+    {
+      "relative_norm": 0.01,
+      "mean_D64": 3.836130187529044e-05,
+      "mean_A64": 3.188807872256547e-07
+    }
+  ]
+}

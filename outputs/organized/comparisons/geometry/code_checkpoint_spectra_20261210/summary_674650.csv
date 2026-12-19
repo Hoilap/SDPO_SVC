@@ -1,0 +1,2 @@
+job_id,method,step,lr,base_dtype,target_dtype,matrix_count,effective_rank_energy,directions_90,directions_95,directions_99,prefix_cv_99,full_cv,fixed_tail_cv,prefix_and_full_source
+674650,"SDPO, Tool seed 43",20,1e-05,torch.float32,torch.float32,252,373.4288329230589,710.6507936507936,1057.7619047619048,1656.9603174603174,0.9775061608766598,1.0966939260441486,0.39933177761072025,"hf checkpoint, FP64 Gram, per_matrix_674650.csv"

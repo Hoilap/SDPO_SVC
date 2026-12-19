@@ -1,0 +1,58 @@
+{
+  "grpo_lr1e6": {
+    "job_id": "680905",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=align-grpo_lr1e6",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/grpo_lr1e6-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/grpo_lr1e6-%j.err",
+      "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/run.sbatch",
+      "grpo_lr1e6"
+    ],
+    "stdout": "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/grpo_lr1e6-680905.out",
+    "stderr": "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/grpo_lr1e6-680905.err"
+  },
+  "sdpo_lr1e6": {
+    "job_id": "680906",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=align-sdpo_lr1e6",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sdpo_lr1e6-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sdpo_lr1e6-%j.err",
+      "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/run.sbatch",
+      "sdpo_lr1e6"
+    ],
+    "stdout": "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sdpo_lr1e6-680906.out",
+    "stderr": "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sdpo_lr1e6-680906.err"
+  },
+  "sst_lr1e5": {
+    "job_id": "680907",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=align-sst_lr1e5",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sst_lr1e5-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sst_lr1e5-%j.err",
+      "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/run.sbatch",
+      "sst_lr1e5"
+    ],
+    "stdout": "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sst_lr1e5-680907.out",
+    "stderr": "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sst_lr1e5-680907.err"
+  },
+  "sdpo_lr1e5": {
+    "job_id": "680908",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=align-sdpo_lr1e5",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sdpo_lr1e5-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sdpo_lr1e5-%j.err",
+      "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/run.sbatch",
+      "sdpo_lr1e5"
+    ],
+    "stdout": "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sdpo_lr1e5-680908.out",
+    "stderr": "/share/home/dengkn/SDPO_SVC/outputs/science_alignment_rerun_20261129/logs/sdpo_lr1e5-680908.err"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "job_id": "217456",
+  "previous_job": "215834",
+  "reference_job": "124450",
+  "warmup_steps_all_stages": 0,
+  "logging_mode": "offline",
+  "study_root": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_no_warmup/study-20261021-offline",
+  "run_root": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_no_warmup/study-20261021-offline/runs/217456",
+  "stdout": "/share/home/dengkn/SDPO_SVC/logs/sdpo-cl-w0-217456.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/logs/sdpo-cl-w0-217456.err"
+}

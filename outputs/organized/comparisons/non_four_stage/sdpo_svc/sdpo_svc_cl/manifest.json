@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo_svc_cl",
+  "method": "sdpo_svc",
+  "config_key": "unspecified",
+  "source_path": "outputs/sdpo_svc_cl",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

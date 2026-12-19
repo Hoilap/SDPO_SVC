@@ -1,0 +1,18 @@
+{
+  "job_id": "589465",
+  "method": "sdpo_svc",
+  "shared_math": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+  "shared_science": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/shared_science/hf_models/02-science-raw",
+  "stage_steps": {
+    "science": 50,
+    "tool": 93,
+    "code": 93
+  },
+  "warmup": {
+    "math": 0,
+    "science": 0,
+    "tool": 0,
+    "code": 0
+  },
+  "parent_study": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103"
+}

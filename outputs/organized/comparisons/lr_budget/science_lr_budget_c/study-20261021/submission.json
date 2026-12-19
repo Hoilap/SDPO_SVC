@@ -1,0 +1,13 @@
+{
+  "job_id": "219733",
+  "reference_job": "196420",
+  "study_root": "/share/home/dengkn/SDPO_SVC/outputs/science_lr_budget_c/study-20261021",
+  "run_root": "/share/home/dengkn/SDPO_SVC/outputs/science_lr_budget_c/study-20261021/runs/219733",
+  "lr": 9.408602150537635e-06,
+  "warmup": 0,
+  "steps": 93,
+  "reference_lr_sum": 0.000875,
+  "c_lr_sum": 0.000875,
+  "stdout": "/share/home/dengkn/SDPO_SVC/logs/science-lr-budget-c-219733.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/logs/science-lr-budget-c-219733.err"
+}

@@ -1,0 +1,16 @@
+{
+  "original_job": "667309",
+  "restart_job": "667886",
+  "verified_scheduler_state": "PENDING",
+  "pending_reason": "Priority",
+  "stage": "code",
+  "source": "manager:/share/home/dengkn/SDPO_SVC/.runtime/lora-20261111-math-reuse/a4",
+  "manager_repository_head": "3a04ccd",
+  "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/lora_science50/study-20261111-math-reuse/sdpo/hf_models/03-tool-raw",
+  "training_command": "Identical to the saved Code command from job 667309; preflight comparison passed",
+  "steps": 93,
+  "stdout": "/share/home/dengkn/SDPO_SVC/outputs/lora_science50/study-20261111-math-reuse/logs/sdpo-code-667886.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/outputs/lora_science50/study-20261111-math-reuse/logs/sdpo-code-667886.err",
+  "deleted_file": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_no_warmup/study-20261021-offline/runs/246957/evaluation/test/SDPO-CL-04-code/0.jsonl",
+  "deleted_bytes": 23259460657
+}

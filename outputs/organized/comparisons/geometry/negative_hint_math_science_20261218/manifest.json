@@ -1,0 +1,8 @@
+{
+  "experiment_id": "negative_hint_math_science_20261218",
+  "method": "negative_hint_sdpo",
+  "config_key": "unspecified",
+  "source_path": "outputs/negative_hint_math_science_20261218",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

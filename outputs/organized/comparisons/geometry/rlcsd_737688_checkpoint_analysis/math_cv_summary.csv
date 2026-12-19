@@ -1,0 +1,2 @@
+job_id,stage,step,matrix_count,effective_rank_energy,directions_90,directions_95,directions_99,prefix_cv_99,full_cv,fixed_tail_cv,prefix_and_full_source
+737688,math,50,252,335.1831634423103,557.5992063492064,892.4007936507936,1563.373015873016,1.0586825835698486,1.2137526087773691,0.41758423771144126,FP32 HF checkpoint; archived FP32 delta SVD

@@ -1,0 +1,56 @@
+{
+  "note": "Training loop from tqdm; launch/export/test endpoints from artifact mtimes. Test duration includes evaluator startup, generation, CPU scoring and metric aggregation; no per-batch CPU/GPU evaluation timing was recorded.",
+  "stages": [
+    {
+      "stage": "Math",
+      "training_loop_s": 5320,
+      "initialization_save_export_s": 1035.0,
+      "training_and_export_s": 6355.0,
+      "full_test_process_s": 6277.0,
+      "train_launch": "2026-11-15T19:22:26",
+      "model_export_complete": "2026-11-15T21:08:21",
+      "test_invocation": "2026-11-15T21:08:35",
+      "test_metrics_written": "2026-11-15T22:53:12"
+    },
+    {
+      "stage": "Science",
+      "training_loop_s": 4416,
+      "initialization_save_export_s": 1064.0,
+      "training_and_export_s": 5480.0,
+      "full_test_process_s": 11194.0,
+      "train_launch": "2026-11-16T15:10:14",
+      "model_export_complete": "2026-11-16T16:41:34",
+      "test_invocation": "2026-11-16T16:42:03",
+      "test_metrics_written": "2026-11-16T19:48:37"
+    },
+    {
+      "stage": "Tool",
+      "training_loop_s": 2115,
+      "initialization_save_export_s": 1198.0,
+      "training_and_export_s": 3313.0,
+      "full_test_process_s": 10847.0,
+      "train_launch": "2026-11-16T19:48:38",
+      "model_export_complete": "2026-11-16T20:43:51",
+      "test_invocation": "2026-11-16T20:44:00",
+      "test_metrics_written": "2026-11-16T23:44:47"
+    },
+    {
+      "stage": "Code",
+      "training_loop_s": 4499,
+      "initialization_save_export_s": 1459.0,
+      "training_and_export_s": 5958.0,
+      "full_test_process_s": 33894.0,
+      "train_launch": "2026-11-16T23:44:48",
+      "model_export_complete": "2026-11-17T01:24:06",
+      "test_invocation": "2026-11-17T01:24:30",
+      "test_metrics_written": "2026-11-17T10:49:24"
+    }
+  ],
+  "code_training": {
+    "reward_wait_s": 2742.3901057466865,
+    "step_total_s": 4432.469938732684,
+    "generation_s": 890.1469172909856,
+    "old_log_prob_s": 159.30291728116572,
+    "actor_update_s": 635.8189178239554
+  }
+}

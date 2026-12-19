@@ -1,0 +1,7 @@
+{
+  "job_id": "673964",
+  "metrics": {
+    "03-tool": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/evaluation/03-tool/673964/03-tool/0.metrics.json",
+    "04-code": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/evaluation/04-code/673964/04-code/0.metrics.json"
+  }
+}

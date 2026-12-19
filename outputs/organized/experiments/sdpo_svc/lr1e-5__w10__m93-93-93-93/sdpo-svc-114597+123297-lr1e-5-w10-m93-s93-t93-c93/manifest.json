@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-svc-114597+123297-lr1e-5-w10-m93-s93-t93-c93",
+  "method": "sdpo_svc",
+  "config_key": "lr1e-5__w10__m93-93-93-93",
+  "source_path": "outputs/four_stage/sdpo-svc-114597+123297-lr1e-5-w10-m93-s93-t93-c93",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

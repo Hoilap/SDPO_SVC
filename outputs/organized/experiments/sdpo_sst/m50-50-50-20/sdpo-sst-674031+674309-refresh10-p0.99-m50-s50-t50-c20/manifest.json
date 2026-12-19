@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20",
+  "method": "sdpo_sst",
+  "config_key": "m50-50-50-20",
+  "source_path": "outputs/four_stage/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

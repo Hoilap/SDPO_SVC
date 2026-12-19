@@ -1,0 +1,26 @@
+[
+  {
+    "matrix": "model.layers.0.self_attn.q_proj.weight",
+    "shape": [
+      4096,
+      2560
+    ],
+    "FP32_saved_delta_rank": 26,
+    "BF16_saved_delta_rank": 2560,
+    "FP32_rank130_residual_energy": 9.050730070049927e-07,
+    "BF16_rank130_residual_energy": 0.5328108372195264,
+    "working_precision": "FP64 SVD for FP32 stored delta; FP32 relative numerical rank tolerance"
+  },
+  {
+    "matrix": "model.layers.0.mlp.gate_proj.weight",
+    "shape": [
+      9728,
+      2560
+    ],
+    "FP32_saved_delta_rank": 26,
+    "BF16_saved_delta_rank": 1939,
+    "FP32_rank130_residual_energy": 6.9172237829265665e-06,
+    "BF16_rank130_residual_energy": 0.0024838200246625917,
+    "working_precision": "FP64 SVD for FP32 stored delta; FP32 relative numerical rank tolerance"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "base": {
+    "model-00001-of-00002.safetensors": "48128f64f61bf8330edd5b504a63e7cb12471dfa50e79b00cfda51bce86173af",
+    "model-00002-of-00002.safetensors": "4189c219fd8b14628b6c94d0c3d6d9726953f224a4ab86f37e06c110e1f3b9ac"
+  },
+  "target": {
+    "model-00001-of-00002.safetensors": "2aefe3a04d35589f72bf931f926c59a9327efe9f48dd62d59d2e2ad1a45ba98b",
+    "model-00002-of-00002.safetensors": "957f824ccf6917f124777ec9163e82b61baaa61fcf2b9fc88188b7a5485a4e83"
+  }
+}

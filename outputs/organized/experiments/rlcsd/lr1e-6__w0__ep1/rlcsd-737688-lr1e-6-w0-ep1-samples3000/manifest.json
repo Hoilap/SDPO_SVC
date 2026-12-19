@@ -1,0 +1,8 @@
+{
+  "experiment_id": "rlcsd-737688-lr1e-6-w0-ep1-samples3000",
+  "method": "rlcsd",
+  "config_key": "lr1e-6__w0__ep1",
+  "source_path": "outputs/four_stage/rlcsd-737688-lr1e-6-w0-ep1-samples3000",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

@@ -1,0 +1,31 @@
+{
+  "training_job": 668499,
+  "replaces": 668488,
+  "analysis_job": "668573",
+  "step": 50,
+  "matrix_count": 252,
+  "rank": 64,
+  "metrics": {
+    "pooled_nss": 2.1285629217087327e-06,
+    "mean_matrix_nss": 2.636289883105023e-06,
+    "mean_max_principal_angle_deg": 0.05994303302222288,
+    "global_max_principal_angle_deg": 0.7729904160410802,
+    "bottom50_energy_fraction": 0.2180314058269814,
+    "top1_energy_fraction": 0.0809328150935865,
+    "bottom50_energy_pct": 21.80314058269814,
+    "top1_energy_pct": 8.093281509358649
+  },
+  "definition": {
+    "nss": "W spectra; fp64 smaller-Gram eigh; pooled energy ratio and matrix arithmetic mean.",
+    "angles": "Top-64 left singular subspaces of W; degrees.",
+    "energy": "Delta W spectra; pooled squared singular values; bottom floor(r/2), top ceil(r/100)."
+  },
+  "timing": {
+    "original_job_state": "CANCELLED",
+    "original_job_elapsed": "00:21:56",
+    "replacement_job_state": "COMPLETED",
+    "replacement_job_elapsed": "03:32:24",
+    "replacement_start": "2026-11-15T19:20:49",
+    "replacement_end": "2026-11-15T22:53:13"
+  }
+}

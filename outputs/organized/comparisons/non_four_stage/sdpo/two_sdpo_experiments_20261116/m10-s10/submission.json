@@ -1,0 +1,47 @@
+{
+  "job_id": "668978",
+  "name": "sdpo-m10-s10",
+  "arm": "m10-s10",
+  "base_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "stages": {
+    "math": {
+      "steps": 10,
+      "initial_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+      "final_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/01-math"
+    },
+    "science": {
+      "steps": 10,
+      "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/01-math",
+      "final_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/02-science"
+    }
+  },
+  "source": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/source",
+  "stdout": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/logs/668978.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/logs/668978.err",
+  "manager_repository_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+  "launch_command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=sdpo-m10-s10",
+    "--output=/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/logs/%j.out",
+    "--error=/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/logs/%j.err",
+    "--export=ALL,SDPO_TWO_STUDY=/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50,SDPO_TWO_ARM=m10-s10",
+    "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/run.sbatch"
+  ],
+  "save_freq": -1,
+  "final_HF_only": true,
+  "verified_scheduler_state": "PENDING",
+  "pending_reason": "Priority",
+  "assigned_node": null,
+  "preflight": "passed; all four stage configurations and data selection checked",
+  "startup_verification": "Training and Ray have not started while pending",
+  "resources": {
+    "partition": "gpu_chen",
+    "nodes": 1,
+    "gpus": 4,
+    "cpus": 16,
+    "memory_mb": 460000
+  },
+  "local_commit": null,
+  "pushed_branch": null
+}

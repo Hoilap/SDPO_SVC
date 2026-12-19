@@ -1,0 +1,41 @@
+{
+  "method": "standard_sdpo",
+  "full_parameter": true,
+  "stage_steps": {
+    "math": 50,
+    "science": 50,
+    "tool": 50,
+    "code": 20
+  },
+  "base_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "stages": {
+    "math": {
+      "steps": 50,
+      "initial_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+      "train_rows": 1791700,
+      "test_questions": 560
+    },
+    "science": {
+      "steps": 50,
+      "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261116-m50-s50-t50-c20/sdpo/hf_models/01-math-raw",
+      "train_rows": 3901,
+      "test_questions": 1192
+    },
+    "tool": {
+      "steps": 50,
+      "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261116-m50-s50-t50-c20/sdpo/hf_models/02-science-raw",
+      "train_rows": 4046,
+      "test_questions": 1260
+    },
+    "code": {
+      "steps": 20,
+      "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261116-m50-s50-t50-c20/sdpo/hf_models/03-tool-raw",
+      "train_rows": 20740,
+      "test_questions": 1660
+    }
+  },
+  "driver_sha256": "54afbf5062aac0e9b008751fbf053857e93eccbbe07ef3eb5e9dd7a632bc3328",
+  "evaluator_sha256": "f522ef53830aa847b7d5580fa0cbddcb0e0f3d8984afe07e26b2d1583bc20364",
+  "snapshot_sha256": "519a342dd1196331c7a84cf3ecc0690cf693abde03d67b771c7d99cb9d3d8eac",
+  "selection_audit": "Reference selection and retained-length audit inherited; source, file stats and selected rows/indices verified"
+}

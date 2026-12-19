@@ -1,0 +1,8 @@
+{
+  "job_id": 669367,
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed": "00:08:33",
+  "validated_matrices": 252,
+  "cache_reused": true
+}

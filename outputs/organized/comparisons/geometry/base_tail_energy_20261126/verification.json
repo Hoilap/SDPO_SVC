@@ -1,0 +1,24 @@
+{
+  "checkpoints": 17,
+  "matrices_per_checkpoint": 252,
+  "total_records": 4284,
+  "all_aggregations_verified": true,
+  "base_identity_verified_across_checkpoints": true,
+  "max_basis_orthogonality_error": 7.110643185370691e-10,
+  "max_direct_svd_energy_fraction_error": 4.440892098500626e-16,
+  "prior_delta_energy_relative_errors": {
+    "669355-10": 5.84229011058035e-07,
+    "669355-20": 5.84721477459027e-07,
+    "669355-30": 5.694796537669689e-07,
+    "669355-40": 5.659753932185652e-07,
+    "669355-50": 5.487938329329367e-07
+  },
+  "sha256": {
+    "results.json": "7b8c9e07eb24d25a0b749c1a9064a473869b54be1dab188b9376b6bdd4c006d5",
+    "results.csv": "d6e4963ec28a7e762cf38153c27391d9ba680951dcdd8d2467100451121d93fb",
+    "per_matrix.csv": "9cbc730c499af815f8f06e2b26f75ead4bc1bab299fd8f3843cfa2a9a31e836a",
+    "by_layer.csv": "c4cbcd763e30c9020a08357c0146602841e1f302b515c2189170b2f0f7368666",
+    "by_projection.csv": "ab3ba8129cafdd77a681556eb7586da90cefb6dc23be349169f800ee1ba3aaf6",
+    "measure_base_tail_energy.py": "85ca4572939d5b3afe8753bab3fe66824e59b5eccdc41f7387bd539c3341a7d0"
+  }
+}

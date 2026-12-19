@@ -1,0 +1,456 @@
+method,phase,job_id,planned_steps,logged_steps,step,critic/score/mean,critic/score/min,critic/score/max,critic/rewards/mean,critic/rewards/min,critic/rewards/max,self_distillation/pg_reward_mean,self_distillation/pg_reward_rms,actor/lr,slurm_stdout,source_line
+GRPO,ToolUse,668543,50,50,1,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3452
+GRPO,ToolUse,668543,50,50,2,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3455
+GRPO,ToolUse,668543,50,50,3,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3456
+GRPO,ToolUse,668543,50,50,4,0.1484375,0.0,1.0,0.1484375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3457
+GRPO,ToolUse,668543,50,50,5,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3458
+GRPO,ToolUse,668543,50,50,6,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3459
+GRPO,ToolUse,668543,50,50,7,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3460
+GRPO,ToolUse,668543,50,50,8,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3461
+GRPO,ToolUse,668543,50,50,9,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3462
+GRPO,ToolUse,668543,50,50,10,0.53125,0.0,1.0,0.53125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3463
+GRPO,ToolUse,668543,50,50,11,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3464
+GRPO,ToolUse,668543,50,50,12,0.15625,0.0,1.0,0.15625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3465
+GRPO,ToolUse,668543,50,50,13,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3466
+GRPO,ToolUse,668543,50,50,14,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3467
+GRPO,ToolUse,668543,50,50,15,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3468
+GRPO,ToolUse,668543,50,50,16,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3469
+GRPO,ToolUse,668543,50,50,17,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3470
+GRPO,ToolUse,668543,50,50,18,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3471
+GRPO,ToolUse,668543,50,50,19,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3472
+GRPO,ToolUse,668543,50,50,20,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3473
+GRPO,ToolUse,668543,50,50,21,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3474
+GRPO,ToolUse,668543,50,50,22,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3475
+GRPO,ToolUse,668543,50,50,23,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3476
+GRPO,ToolUse,668543,50,50,24,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3477
+GRPO,ToolUse,668543,50,50,25,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3478
+GRPO,ToolUse,668543,50,50,26,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3479
+GRPO,ToolUse,668543,50,50,27,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3480
+GRPO,ToolUse,668543,50,50,28,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3481
+GRPO,ToolUse,668543,50,50,29,0.4921875,0.0,1.0,0.4921875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3482
+GRPO,ToolUse,668543,50,50,30,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3483
+GRPO,ToolUse,668543,50,50,31,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3484
+GRPO,ToolUse,668543,50,50,32,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3485
+GRPO,ToolUse,668543,50,50,33,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3486
+GRPO,ToolUse,668543,50,50,34,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3487
+GRPO,ToolUse,668543,50,50,35,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3488
+GRPO,ToolUse,668543,50,50,36,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3489
+GRPO,ToolUse,668543,50,50,37,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3490
+GRPO,ToolUse,668543,50,50,38,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3491
+GRPO,ToolUse,668543,50,50,39,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3492
+GRPO,ToolUse,668543,50,50,40,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3493
+GRPO,ToolUse,668543,50,50,41,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3494
+GRPO,ToolUse,668543,50,50,42,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3495
+GRPO,ToolUse,668543,50,50,43,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3496
+GRPO,ToolUse,668543,50,50,44,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3497
+GRPO,ToolUse,668543,50,50,45,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3498
+GRPO,ToolUse,668543,50,50,46,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3499
+GRPO,ToolUse,668543,50,50,47,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3500
+GRPO,ToolUse,668543,50,50,48,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3501
+GRPO,ToolUse,668543,50,50,49,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3502
+GRPO,ToolUse,668543,50,50,50,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,3504
+GRPO,Code,668543,20,20,1,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6301
+GRPO,Code,668543,20,20,2,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6304
+GRPO,Code,668543,20,20,3,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6305
+GRPO,Code,668543,20,20,4,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6306
+GRPO,Code,668543,20,20,5,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6307
+GRPO,Code,668543,20,20,6,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6308
+GRPO,Code,668543,20,20,7,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6309
+GRPO,Code,668543,20,20,8,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6310
+GRPO,Code,668543,20,20,9,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6311
+GRPO,Code,668543,20,20,10,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6312
+GRPO,Code,668543,20,20,11,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6313
+GRPO,Code,668543,20,20,12,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6314
+GRPO,Code,668543,20,20,13,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6315
+GRPO,Code,668543,20,20,14,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6317
+GRPO,Code,668543,20,20,15,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6318
+GRPO,Code,668543,20,20,16,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6319
+GRPO,Code,668543,20,20,17,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6320
+GRPO,Code,668543,20,20,18,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6321
+GRPO,Code,668543,20,20,19,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6322
+GRPO,Code,668543,20,20,20,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,6324
+Dense JS SDPO,ToolUse,669355,50,50,1,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6532
+Dense JS SDPO,ToolUse,669355,50,50,2,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6535
+Dense JS SDPO,ToolUse,669355,50,50,3,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6536
+Dense JS SDPO,ToolUse,669355,50,50,4,0.1328125,0.0,1.0,0.1328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6537
+Dense JS SDPO,ToolUse,669355,50,50,5,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6538
+Dense JS SDPO,ToolUse,669355,50,50,6,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6539
+Dense JS SDPO,ToolUse,669355,50,50,7,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6540
+Dense JS SDPO,ToolUse,669355,50,50,8,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6541
+Dense JS SDPO,ToolUse,669355,50,50,9,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6542
+Dense JS SDPO,ToolUse,669355,50,50,10,0.53125,0.0,1.0,0.53125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6543
+Dense JS SDPO,ToolUse,669355,50,50,11,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6544
+Dense JS SDPO,ToolUse,669355,50,50,12,0.15625,0.0,1.0,0.15625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6545
+Dense JS SDPO,ToolUse,669355,50,50,13,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6546
+Dense JS SDPO,ToolUse,669355,50,50,14,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6547
+Dense JS SDPO,ToolUse,669355,50,50,15,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6548
+Dense JS SDPO,ToolUse,669355,50,50,16,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6549
+Dense JS SDPO,ToolUse,669355,50,50,17,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6550
+Dense JS SDPO,ToolUse,669355,50,50,18,0.5078125,0.0,1.0,0.5078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6551
+Dense JS SDPO,ToolUse,669355,50,50,19,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6552
+Dense JS SDPO,ToolUse,669355,50,50,20,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6553
+Dense JS SDPO,ToolUse,669355,50,50,21,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6554
+Dense JS SDPO,ToolUse,669355,50,50,22,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6555
+Dense JS SDPO,ToolUse,669355,50,50,23,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6556
+Dense JS SDPO,ToolUse,669355,50,50,24,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6557
+Dense JS SDPO,ToolUse,669355,50,50,25,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6558
+Dense JS SDPO,ToolUse,669355,50,50,26,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6559
+Dense JS SDPO,ToolUse,669355,50,50,27,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6560
+Dense JS SDPO,ToolUse,669355,50,50,28,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6561
+Dense JS SDPO,ToolUse,669355,50,50,29,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6562
+Dense JS SDPO,ToolUse,669355,50,50,30,0.4765625,0.0,1.0,0.4765625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6563
+Dense JS SDPO,ToolUse,669355,50,50,31,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6564
+Dense JS SDPO,ToolUse,669355,50,50,32,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6565
+Dense JS SDPO,ToolUse,669355,50,50,33,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6566
+Dense JS SDPO,ToolUse,669355,50,50,34,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6567
+Dense JS SDPO,ToolUse,669355,50,50,35,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6568
+Dense JS SDPO,ToolUse,669355,50,50,36,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6569
+Dense JS SDPO,ToolUse,669355,50,50,37,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6570
+Dense JS SDPO,ToolUse,669355,50,50,38,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6571
+Dense JS SDPO,ToolUse,669355,50,50,39,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6572
+Dense JS SDPO,ToolUse,669355,50,50,40,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6573
+Dense JS SDPO,ToolUse,669355,50,50,41,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6574
+Dense JS SDPO,ToolUse,669355,50,50,42,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6575
+Dense JS SDPO,ToolUse,669355,50,50,43,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6576
+Dense JS SDPO,ToolUse,669355,50,50,44,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6577
+Dense JS SDPO,ToolUse,669355,50,50,45,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6578
+Dense JS SDPO,ToolUse,669355,50,50,46,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6579
+Dense JS SDPO,ToolUse,669355,50,50,47,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6580
+Dense JS SDPO,ToolUse,669355,50,50,48,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6581
+Dense JS SDPO,ToolUse,669355,50,50,49,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6582
+Dense JS SDPO,ToolUse,669355,50,50,50,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,6584
+Dense JS SDPO,Code,669355,20,20,1,0.1796875,0.0,1.0,0.1796875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,9992
+Dense JS SDPO,Code,669355,20,20,2,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,9994
+Dense JS SDPO,Code,669355,20,20,3,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,9995
+Dense JS SDPO,Code,669355,20,20,4,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,9996
+Dense JS SDPO,Code,669355,20,20,5,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,9997
+Dense JS SDPO,Code,669355,20,20,6,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,9998
+Dense JS SDPO,Code,669355,20,20,7,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,9999
+Dense JS SDPO,Code,669355,20,20,8,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10000
+Dense JS SDPO,Code,669355,20,20,9,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10001
+Dense JS SDPO,Code,669355,20,20,10,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10002
+Dense JS SDPO,Code,669355,20,20,11,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10003
+Dense JS SDPO,Code,669355,20,20,12,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10004
+Dense JS SDPO,Code,669355,20,20,13,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10005
+Dense JS SDPO,Code,669355,20,20,14,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10006
+Dense JS SDPO,Code,669355,20,20,15,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10007
+Dense JS SDPO,Code,669355,20,20,16,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10008
+Dense JS SDPO,Code,669355,20,20,17,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10009
+Dense JS SDPO,Code,669355,20,20,18,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10010
+Dense JS SDPO,Code,669355,20,20,19,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10011
+Dense JS SDPO,Code,669355,20,20,20,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,10013
+SDPO (abs_advantage),ToolUse,705318,50,50,1,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8105
+SDPO (abs_advantage),ToolUse,705318,50,50,2,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8108
+SDPO (abs_advantage),ToolUse,705318,50,50,3,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8109
+SDPO (abs_advantage),ToolUse,705318,50,50,4,0.1640625,0.0,1.0,0.1640625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8110
+SDPO (abs_advantage),ToolUse,705318,50,50,5,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8111
+SDPO (abs_advantage),ToolUse,705318,50,50,6,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8112
+SDPO (abs_advantage),ToolUse,705318,50,50,7,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8113
+SDPO (abs_advantage),ToolUse,705318,50,50,8,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8114
+SDPO (abs_advantage),ToolUse,705318,50,50,9,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8115
+SDPO (abs_advantage),ToolUse,705318,50,50,10,0.5234375,0.0,1.0,0.5234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8116
+SDPO (abs_advantage),ToolUse,705318,50,50,11,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8117
+SDPO (abs_advantage),ToolUse,705318,50,50,12,0.1484375,0.0,1.0,0.1484375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8118
+SDPO (abs_advantage),ToolUse,705318,50,50,13,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8119
+SDPO (abs_advantage),ToolUse,705318,50,50,14,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8120
+SDPO (abs_advantage),ToolUse,705318,50,50,15,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8121
+SDPO (abs_advantage),ToolUse,705318,50,50,16,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8122
+SDPO (abs_advantage),ToolUse,705318,50,50,17,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8123
+SDPO (abs_advantage),ToolUse,705318,50,50,18,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8124
+SDPO (abs_advantage),ToolUse,705318,50,50,19,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8125
+SDPO (abs_advantage),ToolUse,705318,50,50,20,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8126
+SDPO (abs_advantage),ToolUse,705318,50,50,21,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8127
+SDPO (abs_advantage),ToolUse,705318,50,50,22,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8128
+SDPO (abs_advantage),ToolUse,705318,50,50,23,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8129
+SDPO (abs_advantage),ToolUse,705318,50,50,24,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8130
+SDPO (abs_advantage),ToolUse,705318,50,50,25,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8131
+SDPO (abs_advantage),ToolUse,705318,50,50,26,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8132
+SDPO (abs_advantage),ToolUse,705318,50,50,27,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8133
+SDPO (abs_advantage),ToolUse,705318,50,50,28,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8134
+SDPO (abs_advantage),ToolUse,705318,50,50,29,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8135
+SDPO (abs_advantage),ToolUse,705318,50,50,30,0.46875,0.0,1.0,0.46875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8136
+SDPO (abs_advantage),ToolUse,705318,50,50,31,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8137
+SDPO (abs_advantage),ToolUse,705318,50,50,32,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8138
+SDPO (abs_advantage),ToolUse,705318,50,50,33,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8139
+SDPO (abs_advantage),ToolUse,705318,50,50,34,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8140
+SDPO (abs_advantage),ToolUse,705318,50,50,35,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8141
+SDPO (abs_advantage),ToolUse,705318,50,50,36,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8142
+SDPO (abs_advantage),ToolUse,705318,50,50,37,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8143
+SDPO (abs_advantage),ToolUse,705318,50,50,38,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8144
+SDPO (abs_advantage),ToolUse,705318,50,50,39,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8145
+SDPO (abs_advantage),ToolUse,705318,50,50,40,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8146
+SDPO (abs_advantage),ToolUse,705318,50,50,41,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8147
+SDPO (abs_advantage),ToolUse,705318,50,50,42,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8148
+SDPO (abs_advantage),ToolUse,705318,50,50,43,0.171875,0.0,1.0,0.171875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8149
+SDPO (abs_advantage),ToolUse,705318,50,50,44,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8150
+SDPO (abs_advantage),ToolUse,705318,50,50,45,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8151
+SDPO (abs_advantage),ToolUse,705318,50,50,46,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8152
+SDPO (abs_advantage),ToolUse,705318,50,50,47,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8153
+SDPO (abs_advantage),ToolUse,705318,50,50,48,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8154
+SDPO (abs_advantage),ToolUse,705318,50,50,49,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8155
+SDPO (abs_advantage),ToolUse,705318,50,50,50,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,8157
+SDPO (abs_advantage),Code,705318,20,20,1,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12361
+SDPO (abs_advantage),Code,705318,20,20,2,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12364
+SDPO (abs_advantage),Code,705318,20,20,3,0.171875,0.0,1.0,0.171875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12365
+SDPO (abs_advantage),Code,705318,20,20,4,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12366
+SDPO (abs_advantage),Code,705318,20,20,5,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12367
+SDPO (abs_advantage),Code,705318,20,20,6,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12368
+SDPO (abs_advantage),Code,705318,20,20,7,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12369
+SDPO (abs_advantage),Code,705318,20,20,8,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12370
+SDPO (abs_advantage),Code,705318,20,20,9,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12371
+SDPO (abs_advantage),Code,705318,20,20,10,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12372
+SDPO (abs_advantage),Code,705318,20,20,11,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12373
+SDPO (abs_advantage),Code,705318,20,20,12,0.1640625,0.0,1.0,0.1640625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12374
+SDPO (abs_advantage),Code,705318,20,20,13,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12375
+SDPO (abs_advantage),Code,705318,20,20,14,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12376
+SDPO (abs_advantage),Code,705318,20,20,15,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12377
+SDPO (abs_advantage),Code,705318,20,20,16,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12378
+SDPO (abs_advantage),Code,705318,20,20,17,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12379
+SDPO (abs_advantage),Code,705318,20,20,18,0.1796875,0.0,1.0,0.1796875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12380
+SDPO (abs_advantage),Code,705318,20,20,19,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12381
+SDPO (abs_advantage),Code,705318,20,20,20,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,12383
+SDPO-SST,ToolUse,674309,50,50,1,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,889
+SDPO-SST,ToolUse,674309,50,50,2,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,890
+SDPO-SST,ToolUse,674309,50,50,3,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,891
+SDPO-SST,ToolUse,674309,50,50,4,0.125,0.0,1.0,0.125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,892
+SDPO-SST,ToolUse,674309,50,50,5,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,893
+SDPO-SST,ToolUse,674309,50,50,6,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,894
+SDPO-SST,ToolUse,674309,50,50,7,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,895
+SDPO-SST,ToolUse,674309,50,50,8,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,896
+SDPO-SST,ToolUse,674309,50,50,9,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,897
+SDPO-SST,ToolUse,674309,50,50,10,0.515625,0.0,1.0,0.515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,898
+SDPO-SST,ToolUse,674309,50,50,11,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,900
+SDPO-SST,ToolUse,674309,50,50,12,0.1796875,0.0,1.0,0.1796875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,901
+SDPO-SST,ToolUse,674309,50,50,13,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,902
+SDPO-SST,ToolUse,674309,50,50,14,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,903
+SDPO-SST,ToolUse,674309,50,50,15,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,904
+SDPO-SST,ToolUse,674309,50,50,16,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,905
+SDPO-SST,ToolUse,674309,50,50,17,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,906
+SDPO-SST,ToolUse,674309,50,50,18,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,907
+SDPO-SST,ToolUse,674309,50,50,19,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,908
+SDPO-SST,ToolUse,674309,50,50,20,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,909
+SDPO-SST,ToolUse,674309,50,50,21,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,911
+SDPO-SST,ToolUse,674309,50,50,22,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,912
+SDPO-SST,ToolUse,674309,50,50,23,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,913
+SDPO-SST,ToolUse,674309,50,50,24,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,914
+SDPO-SST,ToolUse,674309,50,50,25,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,915
+SDPO-SST,ToolUse,674309,50,50,26,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,916
+SDPO-SST,ToolUse,674309,50,50,27,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,917
+SDPO-SST,ToolUse,674309,50,50,28,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,918
+SDPO-SST,ToolUse,674309,50,50,29,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,919
+SDPO-SST,ToolUse,674309,50,50,30,0.4765625,0.0,1.0,0.4765625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,920
+SDPO-SST,ToolUse,674309,50,50,31,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,922
+SDPO-SST,ToolUse,674309,50,50,32,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,923
+SDPO-SST,ToolUse,674309,50,50,33,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,924
+SDPO-SST,ToolUse,674309,50,50,34,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,925
+SDPO-SST,ToolUse,674309,50,50,35,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,926
+SDPO-SST,ToolUse,674309,50,50,36,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,927
+SDPO-SST,ToolUse,674309,50,50,37,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,928
+SDPO-SST,ToolUse,674309,50,50,38,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,929
+SDPO-SST,ToolUse,674309,50,50,39,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,930
+SDPO-SST,ToolUse,674309,50,50,40,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,931
+SDPO-SST,ToolUse,674309,50,50,41,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,933
+SDPO-SST,ToolUse,674309,50,50,42,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,934
+SDPO-SST,ToolUse,674309,50,50,43,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,935
+SDPO-SST,ToolUse,674309,50,50,44,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,936
+SDPO-SST,ToolUse,674309,50,50,45,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,937
+SDPO-SST,ToolUse,674309,50,50,46,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,938
+SDPO-SST,ToolUse,674309,50,50,47,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,939
+SDPO-SST,ToolUse,674309,50,50,48,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,940
+SDPO-SST,ToolUse,674309,50,50,49,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,941
+SDPO-SST,ToolUse,674309,50,50,50,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,943
+SDPO-SST,Code,674309,20,20,1,0.171875,0.0,1.0,0.171875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4322
+SDPO-SST,Code,674309,20,20,2,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4323
+SDPO-SST,Code,674309,20,20,3,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4324
+SDPO-SST,Code,674309,20,20,4,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4325
+SDPO-SST,Code,674309,20,20,5,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4326
+SDPO-SST,Code,674309,20,20,6,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4327
+SDPO-SST,Code,674309,20,20,7,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4328
+SDPO-SST,Code,674309,20,20,8,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4329
+SDPO-SST,Code,674309,20,20,9,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4330
+SDPO-SST,Code,674309,20,20,10,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4331
+SDPO-SST,Code,674309,20,20,11,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4333
+SDPO-SST,Code,674309,20,20,12,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4334
+SDPO-SST,Code,674309,20,20,13,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4335
+SDPO-SST,Code,674309,20,20,14,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4336
+SDPO-SST,Code,674309,20,20,15,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4337
+SDPO-SST,Code,674309,20,20,16,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4338
+SDPO-SST,Code,674309,20,20,17,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4339
+SDPO-SST,Code,674309,20,20,18,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4340
+SDPO-SST,Code,674309,20,20,19,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4341
+SDPO-SST,Code,674309,20,20,20,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/logs/674309.out,4343
+RLCSD,ToolUse,737688,50,50,1,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6533
+RLCSD,ToolUse,737688,50,50,2,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6536
+RLCSD,ToolUse,737688,50,50,3,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6537
+RLCSD,ToolUse,737688,50,50,4,0.140625,0.0,1.0,0.140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6538
+RLCSD,ToolUse,737688,50,50,5,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6539
+RLCSD,ToolUse,737688,50,50,6,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6540
+RLCSD,ToolUse,737688,50,50,7,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6541
+RLCSD,ToolUse,737688,50,50,8,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6542
+RLCSD,ToolUse,737688,50,50,9,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6543
+RLCSD,ToolUse,737688,50,50,10,0.515625,0.0,1.0,0.515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6544
+RLCSD,ToolUse,737688,50,50,11,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6545
+RLCSD,ToolUse,737688,50,50,12,0.1640625,0.0,1.0,0.1640625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6546
+RLCSD,ToolUse,737688,50,50,13,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6547
+RLCSD,ToolUse,737688,50,50,14,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6548
+RLCSD,ToolUse,737688,50,50,15,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6549
+RLCSD,ToolUse,737688,50,50,16,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6550
+RLCSD,ToolUse,737688,50,50,17,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6551
+RLCSD,ToolUse,737688,50,50,18,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6552
+RLCSD,ToolUse,737688,50,50,19,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6553
+RLCSD,ToolUse,737688,50,50,20,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6554
+RLCSD,ToolUse,737688,50,50,21,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6555
+RLCSD,ToolUse,737688,50,50,22,0.5078125,0.0,1.0,0.5078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6556
+RLCSD,ToolUse,737688,50,50,23,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6557
+RLCSD,ToolUse,737688,50,50,24,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6558
+RLCSD,ToolUse,737688,50,50,25,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6559
+RLCSD,ToolUse,737688,50,50,26,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6560
+RLCSD,ToolUse,737688,50,50,27,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6561
+RLCSD,ToolUse,737688,50,50,28,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6562
+RLCSD,ToolUse,737688,50,50,29,0.4765625,0.0,1.0,0.4765625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6563
+RLCSD,ToolUse,737688,50,50,30,0.4765625,0.0,1.0,0.4765625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6564
+RLCSD,ToolUse,737688,50,50,31,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6565
+RLCSD,ToolUse,737688,50,50,32,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6566
+RLCSD,ToolUse,737688,50,50,33,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6567
+RLCSD,ToolUse,737688,50,50,34,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6568
+RLCSD,ToolUse,737688,50,50,35,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6569
+RLCSD,ToolUse,737688,50,50,36,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6570
+RLCSD,ToolUse,737688,50,50,37,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6571
+RLCSD,ToolUse,737688,50,50,38,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6572
+RLCSD,ToolUse,737688,50,50,39,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6573
+RLCSD,ToolUse,737688,50,50,40,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6574
+RLCSD,ToolUse,737688,50,50,41,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6575
+RLCSD,ToolUse,737688,50,50,42,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6576
+RLCSD,ToolUse,737688,50,50,43,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6577
+RLCSD,ToolUse,737688,50,50,44,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6578
+RLCSD,ToolUse,737688,50,50,45,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6579
+RLCSD,ToolUse,737688,50,50,46,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6580
+RLCSD,ToolUse,737688,50,50,47,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6581
+RLCSD,ToolUse,737688,50,50,48,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6582
+RLCSD,ToolUse,737688,50,50,49,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6583
+RLCSD,ToolUse,737688,50,50,50,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,6585
+RLCSD,Code,737688,20,20,1,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9968
+RLCSD,Code,737688,20,20,2,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9971
+RLCSD,Code,737688,20,20,3,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9972
+RLCSD,Code,737688,20,20,4,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9973
+RLCSD,Code,737688,20,20,5,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9974
+RLCSD,Code,737688,20,20,6,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9975
+RLCSD,Code,737688,20,20,7,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9976
+RLCSD,Code,737688,20,20,8,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9977
+RLCSD,Code,737688,20,20,9,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9978
+RLCSD,Code,737688,20,20,10,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9979
+RLCSD,Code,737688,20,20,11,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9980
+RLCSD,Code,737688,20,20,12,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9981
+RLCSD,Code,737688,20,20,13,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9982
+RLCSD,Code,737688,20,20,14,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9983
+RLCSD,Code,737688,20,20,15,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9984
+RLCSD,Code,737688,20,20,16,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9985
+RLCSD,Code,737688,20,20,17,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9986
+RLCSD,Code,737688,20,20,18,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9987
+RLCSD,Code,737688,20,20,19,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9988
+RLCSD,Code,737688,20,20,20,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,9990
+Seq-reward SDPO,ToolUse,682002,50,50,1,0.1953125,0.0,1.0,0.1953125,0.0,1.0,-0.04770832868598518,0.047708328824228374,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,887
+Seq-reward SDPO,ToolUse,682002,50,50,2,0.4140625,0.0,1.0,0.4140625,0.0,1.0,-0.04797185975621687,0.04797186030918965,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,889
+Seq-reward SDPO,ToolUse,682002,50,50,3,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.04526679434638936,0.04526679444825277,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,890
+Seq-reward SDPO,ToolUse,682002,50,50,4,0.125,0.0,1.0,0.125,0.0,1.0,-0.051907346918596886,0.05190734671487007,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,891
+Seq-reward SDPO,ToolUse,682002,50,50,5,0.3203125,0.0,1.0,0.3203125,0.0,1.0,-0.05014130400377326,0.05014130384370219,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,892
+Seq-reward SDPO,ToolUse,682002,50,50,6,0.3984375,0.0,1.0,0.3984375,0.0,1.0,-0.04370828874380095,0.043708288576453924,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,893
+Seq-reward SDPO,ToolUse,682002,50,50,7,0.25,0.0,1.0,0.25,0.0,1.0,-0.04683120039408095,0.046831200728775,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,894
+Seq-reward SDPO,ToolUse,682002,50,50,8,0.375,0.0,1.0,0.375,0.0,1.0,-0.042254478044924326,0.04225447801218252,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,895
+Seq-reward SDPO,ToolUse,682002,50,50,9,0.2421875,0.0,1.0,0.2421875,0.0,1.0,-0.0487606805327232,0.0487606805327232,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,896
+Seq-reward SDPO,ToolUse,682002,50,50,10,0.484375,0.0,1.0,0.484375,0.0,1.0,-0.03909950658271555,0.03909950651723193,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,897
+Seq-reward SDPO,ToolUse,682002,50,50,11,0.2109375,0.0,1.0,0.2109375,0.0,1.0,-0.04837517099076649,0.048375170903455,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,898
+Seq-reward SDPO,ToolUse,682002,50,50,12,0.15625,0.0,1.0,0.15625,0.0,1.0,-0.04213135215832153,0.042131352096475894,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,899
+Seq-reward SDPO,ToolUse,682002,50,50,13,0.28125,0.0,1.0,0.28125,0.0,1.0,-0.0455347477873147,0.04553474761269172,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,900
+Seq-reward SDPO,ToolUse,682002,50,50,14,0.28125,0.0,1.0,0.28125,0.0,1.0,-0.03625053990435845,0.036250540064429515,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,901
+Seq-reward SDPO,ToolUse,682002,50,50,15,0.2734375,0.0,1.0,0.2734375,0.0,1.0,-0.04599337344188825,0.04599337339823251,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,902
+Seq-reward SDPO,ToolUse,682002,50,50,16,0.375,0.0,1.0,0.375,0.0,1.0,-0.03371411554689985,0.03371411559419357,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,903
+Seq-reward SDPO,ToolUse,682002,50,50,17,0.25,0.0,1.0,0.25,0.0,1.0,-0.0292929663319228,0.02929296629190503,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,904
+Seq-reward SDPO,ToolUse,682002,50,50,18,0.4921875,0.0,1.0,0.4921875,0.0,1.0,-0.04608947189990431,0.04608947211818304,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,905
+Seq-reward SDPO,ToolUse,682002,50,50,19,0.2265625,0.0,1.0,0.2265625,0.0,1.0,-0.033686130977002904,0.03368613091879524,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,906
+Seq-reward SDPO,ToolUse,682002,50,50,20,0.28125,0.0,1.0,0.28125,0.0,1.0,-0.028914363254443742,0.0289143631416664,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,907
+Seq-reward SDPO,ToolUse,682002,50,50,21,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.030157016535667935,0.030157016532029957,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,908
+Seq-reward SDPO,ToolUse,682002,50,50,22,0.3515625,0.0,1.0,0.3515625,0.0,1.0,-0.03411249978671549,0.034112499888578895,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,909
+Seq-reward SDPO,ToolUse,682002,50,50,23,0.125,0.0,1.0,0.125,0.0,1.0,-0.026513970447922475,0.026513970316955238,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,910
+Seq-reward SDPO,ToolUse,682002,50,50,24,0.203125,0.0,1.0,0.203125,0.0,1.0,-0.031444397416635184,0.03144439727839199,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,911
+Seq-reward SDPO,ToolUse,682002,50,50,25,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.033622707589529455,0.03362270742945839,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,912
+Seq-reward SDPO,ToolUse,682002,50,50,26,0.2109375,0.0,1.0,0.2109375,0.0,1.0,-0.030732429895579116,0.030732429862837307,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,913
+Seq-reward SDPO,ToolUse,682002,50,50,27,0.1875,0.0,1.0,0.1875,0.0,1.0,-0.029833004118700046,0.029833004100510152,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,914
+Seq-reward SDPO,ToolUse,682002,50,50,28,0.3359375,0.0,1.0,0.3359375,0.0,1.0,-0.03383732796010008,0.033837327618130075,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,915
+Seq-reward SDPO,ToolUse,682002,50,50,29,0.421875,0.0,1.0,0.421875,0.0,1.0,-0.033901542770763626,0.033901542679814156,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,916
+Seq-reward SDPO,ToolUse,682002,50,50,30,0.4453125,0.0,1.0,0.4453125,0.0,1.0,-0.03527105664034025,0.035271056647616206,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,917
+Seq-reward SDPO,ToolUse,682002,50,50,31,0.3046875,0.0,1.0,0.3046875,0.0,1.0,-0.0287062307834276,0.028706230921670794,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,918
+Seq-reward SDPO,ToolUse,682002,50,50,32,0.296875,0.0,1.0,0.296875,0.0,1.0,-0.022058551772715873,0.02205855178726779,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,919
+Seq-reward SDPO,ToolUse,682002,50,50,33,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.025349080951855285,0.025349080926389433,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,920
+Seq-reward SDPO,ToolUse,682002,50,50,34,0.359375,0.0,1.0,0.359375,0.0,1.0,-0.026031005965705845,0.02603100616579468,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,921
+Seq-reward SDPO,ToolUse,682002,50,50,35,0.2578125,0.0,1.0,0.2578125,0.0,1.0,-0.023400106249027885,0.023400106072585913,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,922
+Seq-reward SDPO,ToolUse,682002,50,50,36,0.3046875,0.0,1.0,0.3046875,0.0,1.0,-0.03248611461640394,0.03248611470371543,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,923
+Seq-reward SDPO,ToolUse,682002,50,50,37,0.2421875,0.0,1.0,0.2421875,0.0,1.0,-0.028454653082917503,0.028454652994696517,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,924
+Seq-reward SDPO,ToolUse,682002,50,50,38,0.3828125,0.0,1.0,0.3828125,0.0,1.0,-0.026744281269202475,0.02674428130922024,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,925
+Seq-reward SDPO,ToolUse,682002,50,50,39,0.2578125,0.0,1.0,0.2578125,0.0,1.0,-0.024422543530818075,0.02442254345442052,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,926
+Seq-reward SDPO,ToolUse,682002,50,50,40,0.3671875,0.0,1.0,0.3671875,0.0,1.0,-0.0328293969250808,0.032829396848683245,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,927
+Seq-reward SDPO,ToolUse,682002,50,50,41,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.028136056072980864,0.028136055942013627,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,928
+Seq-reward SDPO,ToolUse,682002,50,50,42,0.21875,0.0,1.0,0.21875,0.0,1.0,-0.025667701511338237,0.025667701214842964,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,929
+Seq-reward SDPO,ToolUse,682002,50,50,43,0.15625,0.0,1.0,0.15625,0.0,1.0,-0.019065544945988222,0.019065544855038752,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,930
+Seq-reward SDPO,ToolUse,682002,50,50,44,0.1796875,0.0,1.0,0.1796875,0.0,1.0,-0.028454717679778696,0.02845471770160657,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,931
+Seq-reward SDPO,ToolUse,682002,50,50,45,0.25,0.0,1.0,0.25,0.0,1.0,-0.024279021063193795,0.024279021034089965,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,932
+Seq-reward SDPO,ToolUse,682002,50,50,46,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.025691628833556024,0.025691628862659854,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,933
+Seq-reward SDPO,ToolUse,682002,50,50,47,0.3203125,0.0,1.0,0.3203125,0.0,1.0,-0.027623330637652543,0.027623330455753603,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,934
+Seq-reward SDPO,ToolUse,682002,50,50,48,0.328125,0.0,1.0,0.328125,0.0,1.0,-0.027007345843230723,0.027007345861420617,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,935
+Seq-reward SDPO,ToolUse,682002,50,50,49,0.2578125,0.0,1.0,0.2578125,0.0,1.0,-0.024848578017554246,0.02484857809577079,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,936
+Seq-reward SDPO,ToolUse,682002,50,50,50,0.3203125,0.0,1.0,0.3203125,0.0,1.0,-0.02860212739869894,0.028602127355043194,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,938
+Seq-reward SDPO,Code,682002,20,20,1,0.1953125,0.0,1.0,0.1953125,0.0,1.0,-0.011348302849000902,0.011348302762598905,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5536
+Seq-reward SDPO,Code,682002,20,20,2,0.28125,0.0,1.0,0.28125,0.0,1.0,-0.013184810734856,0.013184810761686094,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5539
+Seq-reward SDPO,Code,682002,20,20,3,0.234375,0.0,1.0,0.234375,0.0,1.0,-0.014948477034067764,0.014948476977679093,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5540
+Seq-reward SDPO,Code,682002,20,20,4,0.234375,0.0,1.0,0.234375,0.0,1.0,-0.012211073222260893,0.012211073159505759,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5541
+Seq-reward SDPO,Code,682002,20,20,5,0.25,0.0,1.0,0.25,0.0,1.0,-0.010369903077844356,0.010369903056016483,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5542
+Seq-reward SDPO,Code,682002,20,20,6,0.28125,0.0,1.0,0.28125,0.0,1.0,-0.012847985792177496,0.01284798584492819,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5543
+Seq-reward SDPO,Code,682002,20,20,7,0.28125,0.0,1.0,0.28125,0.0,1.0,-0.013285638516435938,0.013285638595561977,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5544
+Seq-reward SDPO,Code,682002,20,20,8,0.21875,0.0,1.0,0.21875,0.0,1.0,-0.010037194462256593,0.010037194362666924,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5545
+Seq-reward SDPO,Code,682002,20,20,9,0.3359375,0.0,1.0,0.3359375,0.0,1.0,-0.015156009857491881,0.015156009919792268,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5546
+Seq-reward SDPO,Code,682002,20,20,10,0.2734375,0.0,1.0,0.2734375,0.0,1.0,-0.0158444948642682,0.015844494813336496,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5547
+Seq-reward SDPO,Code,682002,20,20,11,0.296875,0.0,1.0,0.296875,0.0,1.0,-0.01126998792460654,0.01126998792278755,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5548
+Seq-reward SDPO,Code,682002,20,20,12,0.2265625,0.0,1.0,0.2265625,0.0,1.0,-0.013555363679643051,0.013555363725117786,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5549
+Seq-reward SDPO,Code,682002,20,20,13,0.25,0.0,1.0,0.25,0.0,1.0,-0.01374671028179364,0.013746710146278929,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5550
+Seq-reward SDPO,Code,682002,20,20,14,0.2265625,0.0,1.0,0.2265625,0.0,1.0,-0.01210865053553789,0.012108650540085364,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5551
+Seq-reward SDPO,Code,682002,20,20,15,0.25,0.0,1.0,0.25,0.0,1.0,-0.016152802757915197,0.016152802794294985,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5552
+Seq-reward SDPO,Code,682002,20,20,16,0.296875,0.0,1.0,0.296875,0.0,1.0,-0.013837032803166949,0.013837032697665563,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5553
+Seq-reward SDPO,Code,682002,20,20,17,0.3515625,0.0,1.0,0.3515625,0.0,1.0,-0.014703965959860454,0.014703965932575613,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5554
+Seq-reward SDPO,Code,682002,20,20,18,0.203125,0.0,1.0,0.203125,0.0,1.0,-0.012688372783486557,0.01268837283623725,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5555
+Seq-reward SDPO,Code,682002,20,20,19,0.2109375,0.0,1.0,0.2109375,0.0,1.0,-0.013517560409582074,0.013517560403215612,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5556
+Seq-reward SDPO,Code,682002,20,20,20,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.014491382914513906,0.014491382837675815,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/logs/682002.out,5558
+TailAdamW (10-step run),ToolUse,675167,10,10,1,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,905
+TailAdamW (10-step run),ToolUse,675167,10,10,2,0.1640625,0.0,1.0,0.1640625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,907
+TailAdamW (10-step run),ToolUse,675167,10,10,3,0.1328125,0.0,1.0,0.1328125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,909
+TailAdamW (10-step run),ToolUse,675167,10,10,4,0.1484375,0.0,1.0,0.1484375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,911
+TailAdamW (10-step run),ToolUse,675167,10,10,5,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,913
+TailAdamW (10-step run),ToolUse,675167,10,10,6,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,915
+TailAdamW (10-step run),ToolUse,675167,10,10,7,0.1875,0.0,1.0,0.1875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,917
+TailAdamW (10-step run),ToolUse,675167,10,10,8,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,919
+TailAdamW (10-step run),ToolUse,675167,10,10,9,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,921
+TailAdamW (10-step run),ToolUse,675167,10,10,10,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,1177
+TailAdamW (10-step run),Code,675167,10,10,1,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4595
+TailAdamW (10-step run),Code,675167,10,10,2,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4597
+TailAdamW (10-step run),Code,675167,10,10,3,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4599
+TailAdamW (10-step run),Code,675167,10,10,4,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4601
+TailAdamW (10-step run),Code,675167,10,10,5,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4603
+TailAdamW (10-step run),Code,675167,10,10,6,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4605
+TailAdamW (10-step run),Code,675167,10,10,7,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4607
+TailAdamW (10-step run),Code,675167,10,10,8,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4609
+TailAdamW (10-step run),Code,675167,10,10,9,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4611
+TailAdamW (10-step run),Code,675167,10,10,10,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/logs/675167.out,4867
+TailAdamW (canceled),ToolUse,674308,50,15,1,0.078125,0.0,1.0,0.078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,905
+TailAdamW (canceled),ToolUse,674308,50,15,2,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,907
+TailAdamW (canceled),ToolUse,674308,50,15,3,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,909
+TailAdamW (canceled),ToolUse,674308,50,15,4,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,911
+TailAdamW (canceled),ToolUse,674308,50,15,5,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,913
+TailAdamW (canceled),ToolUse,674308,50,15,6,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,915
+TailAdamW (canceled),ToolUse,674308,50,15,7,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,917
+TailAdamW (canceled),ToolUse,674308,50,15,8,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,919
+TailAdamW (canceled),ToolUse,674308,50,15,9,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,921
+TailAdamW (canceled),ToolUse,674308,50,15,10,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,1176
+TailAdamW (canceled),ToolUse,674308,50,15,11,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,1178
+TailAdamW (canceled),ToolUse,674308,50,15,12,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,1180
+TailAdamW (canceled),ToolUse,674308,50,15,13,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,1182
+TailAdamW (canceled),ToolUse,674308,50,15,14,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,1184
+TailAdamW (canceled),ToolUse,674308,50,15,15,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/tail-673997-t50-c20/logs/674308.out,1186

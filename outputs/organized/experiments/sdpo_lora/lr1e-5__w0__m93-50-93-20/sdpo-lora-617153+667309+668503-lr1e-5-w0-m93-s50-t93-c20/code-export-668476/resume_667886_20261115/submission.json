@@ -1,0 +1,17 @@
+{
+  "job_id": "668476",
+  "previous_cancelled_job": "668457",
+  "original_job": "667886",
+  "dependency": "afterany:668470:668471",
+  "verified_state": "PENDING",
+  "pending_reason": "Dependency",
+  "submitted_at": "2026-11-15T15:09:07+08:00",
+  "training": false,
+  "tasks": ["export step 93 LoRA checkpoint", "full Code boundary evaluation", "archive generations", "560-question reference NLL", "write completion markers"],
+  "checkpoint_retained": true,
+  "frozen_source": "/share/home/dengkn/SDPO_SVC/.runtime/lora-20261111-math-reuse/a4",
+  "remote_head": "3a04ccd",
+  "remote_driver": "/share/home/dengkn/SDPO_SVC/outputs/lora_science50/study-20261111-math-reuse/code_finish_667886/resume_code.py",
+  "stdout": "/share/home/dengkn/SDPO_SVC/outputs/lora_science50/study-20261111-math-reuse/logs/sdpo-code-finish-668476.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/outputs/lora_science50/study-20261111-math-reuse/logs/sdpo-code-finish-668476.err"
+}

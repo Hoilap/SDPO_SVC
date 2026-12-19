@@ -1,0 +1,17 @@
+{
+  "job_id": "679842",
+  "training_job": "675297",
+  "stage": "Math",
+  "step": 50,
+  "array": "0-15",
+  "cpus_per_task": 6,
+  "partition": "x86_64",
+  "command": "sbatch --parsable --mem=0 measure_seq675297.sbatch",
+  "remote_output": "/share/home/dengkn/SDPO_SVC/outputs/top1_matrix_mean_20261127",
+  "preflight": "passed",
+  "state": "COMPLETED",
+  "node": "2488-node01",
+  "completed_parts": 16,
+  "total_parts": 16,
+  "all_exit_codes": "0:0"
+}

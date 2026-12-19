@@ -1,0 +1,3 @@
+tail_energy_fraction_pooled,checkpoint,step,precision,reference,matrix_count,valid_matrices,R_free_mean,R_free_energy_mean,gaussian_R_free_mean
+0.9999989818461039,674031,50,FP32,initial base; fixed 99% protected basis,252,252,0.8838585366525753,0.6329899418457291,0.9988947281467953
+0.5909542534889968,674031,50,BF16,initial base; fixed 99% protected basis,252,252,0.86336830418321,0.5679174587572788,0.9988947281467953

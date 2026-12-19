@@ -1,0 +1,33 @@
+{
+  "original_jobs": [
+    579948,
+    579949,
+    579950
+  ],
+  "reason": "Disk quota recovery",
+  "shared_science": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/hf_models/02-science-raw",
+  "execution": "serial to bound storage peaks",
+  "sdpo_svc": {
+    "job_id": "588594",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-w0-r-svc",
+      "--export=ALL,A4_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105/restart.sbatch",
+      "sdpo_svc"
+    ]
+  },
+  "sdpo": {
+    "job_id": "588595",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-w0-r-sdpo",
+      "--export=ALL,A4_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103",
+      "--dependency=afterany:588594",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105/restart.sbatch",
+      "sdpo"
+    ]
+  }
+}

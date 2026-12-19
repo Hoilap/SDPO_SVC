@@ -1,0 +1,13 @@
+{
+  "training_job": 579948,
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "previous": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "raw": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+  "output": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/dense_js579948_svc_20261116/hf_model",
+  "rank": 64,
+  "alpha": 1,
+  "strength": 0.5,
+  "oversample": 8,
+  "niter": 2,
+  "seed": 0
+}

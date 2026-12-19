@@ -1,0 +1,78 @@
+{
+  "warmup": {
+    "math": 10,
+    "science": 10,
+    "tool": 10,
+    "code": 10
+  },
+  "seed": 42,
+  "updates_per_stage": 93,
+  "learning_rate": 1e-05,
+  "training_response_tokens": 2048,
+  "evaluation_response_tokens": 8192,
+  "evaluation_responses_per_question": 8,
+  "gpus_per_job": 4,
+  "cpus_per_job": 16,
+  "methods": [
+    "sdpo",
+    "sdpo_svc"
+  ],
+  "shared_math": true,
+  "serial_branches": true,
+  "retention": "Final checkpoint only; remove checkpoint after verified HF export; retain HF models and evaluations",
+  "source": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+  "remote_root": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106",
+  "files_sha256": {
+    "a_group_four_stage_w10.py": "32e083f0a9ea230f9d620fcab79e3d8841a87e050c978af248b3e54739afb5ff",
+    "a_group_four_stage_restart.py": "0d9b8320c681729fba55d35922a97f10216064acc30345d7f15f669dbf1eb408"
+  },
+  "checks": [
+    "all-three-branches mock orchestration",
+    "warmup10 / lr / seed / length / budget assertions",
+    "SVC previous-model chain",
+    "py_compile",
+    "bash -n",
+    "git diff --check"
+  ],
+  "submission": {
+    "preflight": {
+      "job_id": 589459,
+      "state": "COMPLETED",
+      "reason": null,
+      "exit_code": "0:0"
+    },
+    "shared_math": {
+      "job_id": 589460,
+      "state": "CANCELLED",
+      "reason": "User requested cancellation"
+    },
+    "sdpo_svc": {
+      "job_id": 589461,
+      "state": "CANCELLED",
+      "reason": "User requested cancellation"
+    },
+    "sdpo": {
+      "job_id": 589462,
+      "state": "CANCELLED",
+      "reason": "User requested cancellation"
+    },
+    "warmup": {
+      "math": 10,
+      "science": 10,
+      "tool": 10,
+      "code": 10
+    },
+    "prepared_checks": "source hash, input file stats, base safetensors structure and 64MiB write passed",
+    "configuration_preflight": "passed",
+    "training_cpu_constraints": {
+      "NumCPUs": 16,
+      "CPUsPerTask": 16,
+      "MinCPUsNode": 16
+    },
+    "remote_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+    "deployment": "isolated scripts; reused audited frozen source, no commit/push or changes to manager worktree",
+    "remote_logs": "/share/home/dengkn/SDPO_SVC/logs/a4-w10-<jobid>.{out,err}",
+    "preflight_logs": "/share/home/dengkn/SDPO_SVC/logs/a4-w10-preflight-589459.{out,err}",
+    "cancellation_verified": "All four jobs absent from squeue; training jobs CANCELLED, preflight previously COMPLETED"
+  }
+}

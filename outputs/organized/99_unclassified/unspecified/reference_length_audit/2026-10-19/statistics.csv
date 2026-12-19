@@ -1,0 +1,18 @@
+dataset,field,n,mean,p50,p95,p99,max,note
+DAPO-Math-17k/train,reward_model.ground_truth,17917,2.32,2.0,4.0,7.0,23,"First source block only; final answers, no derivations"
+Science/biology/train,reward_model.ground_truth,450,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+Science/chemistry/train,reward_model.ground_truth,1890,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+Science/material/train,reward_model.ground_truth,841,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+Science/physics/train,reward_model.ground_truth,720,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+Tool/train,reward_model.ground_truth,4046,62.55,42.0,170.0,312.2,1395,Serialized tool-call JSON
+Science/biology/test,reward_model.ground_truth,50,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+Science/chemistry/test,reward_model.ground_truth,210,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+Science/material/test,reward_model.ground_truth,94,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+Science/physics/test,reward_model.ground_truth,80,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+Tool/test,reward_model.ground_truth,68,56.04,42.0,124.3,208.81,247,Serialized tool-call JSON
+GPQA-Diamond/test,reward_model.ground_truth,198,1.0,1.0,1.0,1.0,1,"Choice labels, no derivations"
+AIME24/test,solution,30,6.77,7.0,7.0,7.0,7,Boxed final answers
+aime25/test,answer,30,2.7,3.0,3.0,3.0,3,
+math500/test,answer,500,4.27,2.5,11.05,23.0,32,
+math500/test,solution,500,219.28,165.0,594.6,825.06,1389,
+AIME24/test-normalized,reward_model.ground_truth,30,2.7666666666666666,3.0,3.0,3.0,3,Boxed wrapper removed by experiment preprocessing

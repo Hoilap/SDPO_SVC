@@ -1,0 +1,2 @@
+job_id,method,step,lr,base_dtype,target_dtype,matrix_count,effective_rank_energy,directions_90,directions_95,directions_99,prefix_cv_99,full_cv,fixed_tail_cv,prefix_and_full_source
+737688,RLCSD,20,1e-06,torch.float32,torch.float32,252,259.9109234790248,496.88492063492066,853.047619047619,1557.5198412698412,1.1629471298489324,1.3131151034947555,0.42458026555243344,"hf checkpoint, FP64 Gram, per_matrix_737688.csv"

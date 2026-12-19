@@ -1,0 +1,103 @@
+{
+  "grpo-sdpo": {
+    "job_id": "681112",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=cross-grpo-sdpo",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/grpo-sdpo-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/grpo-sdpo-%j.err",
+      "--chdir=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129",
+      "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/run.sbatch",
+      "grpo-sdpo"
+    ],
+    "stdout": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/grpo-sdpo-681112.out",
+    "stderr": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/grpo-sdpo-681112.err",
+    "effective_partition": "gpu_chen,gpu_ai",
+    "time_limit": "12:00:00"
+  },
+  "grpo-sst": {
+    "job_id": "681113",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=cross-grpo-sst",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/grpo-sst-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/grpo-sst-%j.err",
+      "--chdir=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129",
+      "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/run.sbatch",
+      "grpo-sst"
+    ],
+    "stdout": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/grpo-sst-681113.out",
+    "stderr": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/grpo-sst-681113.err",
+    "effective_partition": "gpu_chen,gpu_ai",
+    "time_limit": "12:00:00"
+  },
+  "sst-grpo": {
+    "job_id": "681114",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=cross-sst-grpo",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/sst-grpo-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/sst-grpo-%j.err",
+      "--chdir=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129",
+      "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/run.sbatch",
+      "sst-grpo"
+    ],
+    "stdout": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/sst-grpo-681114.out",
+    "stderr": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/sst-grpo-681114.err",
+    "effective_partition": "gpu_chen,gpu_ai",
+    "time_limit": "12:00:00"
+  },
+  "sst-sdpo": {
+    "job_id": "681115",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=cross-sst-sdpo",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/sst-sdpo-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/sst-sdpo-%j.err",
+      "--chdir=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129",
+      "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/run.sbatch",
+      "sst-sdpo"
+    ],
+    "stdout": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/sst-sdpo-681115.out",
+    "stderr": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/sst-sdpo-681115.err",
+    "effective_partition": "gpu_chen,gpu_ai",
+    "time_limit": "12:00:00"
+  },
+  "summary": {
+    "job_id": "681116",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=cross-summary",
+      "--partition=gpu_ai,gpu_chen",
+      "--cpus-per-task=1",
+      "--mem=2G",
+      "--time=00:10:00",
+      "--dependency=afterok:681112:681113:681114:681115",
+      "--kill-on-invalid-dep=yes",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/summary-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/summary-%j.err",
+      "--wrap=/share/home/dengkn/miniconda3/envs/sdpo/bin/python /share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/compare.py"
+    ],
+    "effective_partition": "gpu_ai,gpu_chen"
+  },
+  "math_analysis": {
+    "job_id": "681118",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=cross-math-cpu",
+      "--partition=x86_64",
+      "--cpus-per-task=24",
+      "--mem=0",
+      "--time=02:00:00",
+      "--output=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/math-%j.out",
+      "--error=/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/logs/math-%j.err",
+      "--wrap=export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1; exec /share/home/dengkn/miniconda3/envs/sdpo/bin/python /share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/math_only.py"
+    ]
+  }
+}

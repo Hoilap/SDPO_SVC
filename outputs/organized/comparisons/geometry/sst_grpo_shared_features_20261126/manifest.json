@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sst_grpo_shared_features_20261126",
+  "method": "grpo",
+  "config_key": "unspecified",
+  "source_path": "outputs/sst_grpo_shared_features_20261126",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

@@ -1,0 +1,26 @@
+{
+  "commit": "bee0b6ae0dc7c7057bf9bf8b40bcf7ae1c3c267c",
+  "jobs": [
+    668930,
+    668901,
+    669355
+  ],
+  "config": {
+    "trainer.validation_pipeline": true,
+    "trainer.validation_reward_num_workers": 2,
+    "max_pending_batches": 2,
+    "CODE_REWARD_MAX_CONCURRENCY": 2
+  },
+  "verified": {
+    "source_hashes": true,
+    "historical_lora_source_preserved": true,
+    "actual_evaluator_commands": true,
+    "training_methods_preserved": true,
+    "same_pipeline_implementation_all_jobs": true,
+    "real_code_scoring_parity": true
+  },
+  "real_ray_tests": "8 passed",
+  "runtime_overlap": "awaiting_pending_job_execution",
+  "jobs_released": true,
+  "repository_sync": "local, GitHub and manager at same commit; existing uncommitted work preserved"
+}

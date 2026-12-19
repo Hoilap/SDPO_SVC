@@ -1,0 +1,44 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "models": [
+    {
+      "job_id": 674056,
+      "method": "SDPO gradient rescaling gamma=1.1",
+      "step": 10,
+      "lr": 1e-05,
+      "kind": "hf",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math",
+      "audit": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/audit/math_config.yaml"
+    },
+    {
+      "job_id": 678254,
+      "method": "SDPO_seqreward",
+      "step": 50,
+      "lr": 1e-06,
+      "kind": "actor",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/checkpoints/math/global_step_50/actor",
+      "hf_export": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/hf_models/01-math-raw",
+      "audit": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/audit/math_config.yaml"
+    },
+    {
+      "job_id": 675297,
+      "method": "SDPO_seqreward",
+      "step": 50,
+      "lr": 1e-05,
+      "kind": "actor",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_20261122/sdpo/checkpoints/math/global_step_50/actor",
+      "hf_export": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_20261122/sdpo/hf_models/01-math-raw",
+      "audit": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_20261122/audit/math_config.yaml"
+    },
+    {
+      "job_id": 668901,
+      "method": "SDPO dense JS",
+      "step": 50,
+      "lr": 1e-05,
+      "kind": "actor",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261116-m50-s50-t50-c20/sdpo/checkpoints/math/global_step_50/actor",
+      "hf_export": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261116-m50-s50-t50-c20/sdpo/hf_models/01-math-raw",
+      "audit": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261116-m50-s50-t50-c20/audit/math_config.yaml"
+    }
+  ]
+}

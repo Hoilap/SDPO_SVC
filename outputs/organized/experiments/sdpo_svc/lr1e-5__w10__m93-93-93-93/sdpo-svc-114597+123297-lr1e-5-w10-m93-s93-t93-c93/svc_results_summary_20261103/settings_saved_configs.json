@@ -1,0 +1,3722 @@
+[
+  {
+    "path": "outputs/sdpo_cl_try/124450/wandb/wandb/run-20261012_222232-zvkf0el3/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "../model/Qwen3-4B-Instruct-2507",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 2,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 8,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-CL-01-math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 33,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/evaluation/valid/SDPO-CL-01-math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/sdpo_cl_try/124450/wandb/wandb/run-20261013_071710-w72u0f1u/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/hf_models/01-math-raw",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/hf_models/01-math-raw",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 2,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 8,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-CL-02-science",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 33,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/evaluation/valid/SDPO-CL-02-science",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/sdpo_cl_try/124450/wandb/wandb/run-20261013_151553-tluj4zdc/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/train.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/hf_models/02-science-raw",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/hf_models/02-science-raw",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 2,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 8,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-CL-03-tool",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 33,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/evaluation/valid/SDPO-CL-03-tool",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/sdpo_cl_try/124450/wandb/wandb/run-20261014_004611-u7od2ddh/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/train_data/dolci-code.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/hf_models/03-tool-raw",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/hf_models/03-tool-raw",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 2,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 8,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-CL-04-code",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 33,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/evaluation/valid/SDPO-CL-04-code",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/grpo_cl_try/122088/wandb/wandb/run-20261006_222314-j22rehoc/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/math500.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": null,
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "GRPO-CL-01-math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/evaluation/GRPO-CL-01-math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/grpo_cl_try/122088/wandb/wandb/run-20261007_055211-jq3v6le9/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": null,
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/01-math-raw",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "GRPO-CL-02-science",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/evaluation/GRPO-CL-02-science",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/grpo_cl_try/122088/wandb/wandb/run-20261007_113631-s0axy3f1/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/train.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": null,
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/02-science-raw",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "GRPO-CL-03-tool",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/evaluation/GRPO-CL-03-tool",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/grpo_cl_try/122088/wandb/wandb/run-20261007_131636-e8yosybc/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/train_data/dolci-code.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/eval_data/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": null,
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/03-tool-raw",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "GRPO-CL-04-code",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/evaluation/GRPO-CL-04-code",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/sdpo_svc_cl_try/114597/wandb/wandb/run-20260914_172700-abg15cua/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/math500.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "../model/Qwen3-4B-Instruct-2507",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-SVC-CL-01-math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 100,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/evaluation/SDPO-SVC-CL-01-math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "afad0486eb0700858e0365fa8b8943e19e6d0f05"
+    }
+  },
+  {
+    "path": "outputs/sdpo_svc_cl_try/114597/wandb/wandb/run-20260915_014636-fyfy56i5/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": true,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/hf_models/01-math-svc",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/hf_models/01-math-svc",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-SVC-CL-02-science",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 100,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/evaluation/SDPO-SVC-CL-02-science",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "afad0486eb0700858e0365fa8b8943e19e6d0f05"
+    }
+  },
+  {
+    "path": "outputs/sdpo_svc_cl_try/114597/wandb/wandb/run-20260915_071238-e56akigi/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/train.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": true,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/hf_models/02-science-svc",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/hf_models/02-science-svc",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-SVC-CL-03-tool",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 100,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/evaluation/SDPO-SVC-CL-03-tool",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "afad0486eb0700858e0365fa8b8943e19e6d0f05"
+    }
+  },
+  {
+    "path": "outputs/sdpo_svc_cl_try/114597/wandb/wandb/run-20260915_115309-m8f5ytao/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/train_data/dolci-code.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/eval_data/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": true,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/hf_models/03-tool-svc",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/hf_models/03-tool-svc",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-SVC-CL-04-code",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 100,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/evaluation/SDPO-SVC-CL-04-code",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "afad0486eb0700858e0365fa8b8943e19e6d0f05"
+    }
+  },
+  {
+    "path": "outputs/sdpo_svc_cl_try/123297/wandb/wandb/run-20261008_232826-2ajvlc71/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/code_from_114597/123297/train_data/dolci-code.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/code_from_114597/123297/eval_data/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/code_from_114597/123297/eval_data/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/code_from_114597/123297/eval_data/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/code_from_114597/123297/eval_data/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "training_val_fraction": 0.1,
+        "training_val_seed": 42,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": true,
+        "seed": null,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 4,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": 10,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/hf_models/03-tool-svc",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_svc_cl_try/114597/hf_models/03-tool-svc",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 4,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "SDPO-SVC-CL-04-code",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/code_from_114597/123297/evaluation/SDPO-SVC-CL-04-code",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "675c17d7e356e4537b458ecbc937b39c826736f5"
+    }
+  },
+  {
+    "path": "outputs/causal_tail_seed1/118343/wandb/wandb/run-20260918_072631-4t6nxke6/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": 42,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 1,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": -1,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": null,
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 8,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "tail-seed1-GRPO-Math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/evaluation/during_math/tail-seed1-GRPO-Math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "a2895e2e3bf3903239a94d044b9bdb4fa24eb065"
+    }
+  },
+  {
+    "path": "outputs/causal_tail_seed1/118343/wandb/wandb/run-20260919_142811-qy1pmuhh/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": 42,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 1,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": -1,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "../model/Qwen3-4B-Instruct-2507",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 8,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "tail-seed1-SDPO-Math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/evaluation/during_math/tail-seed1-SDPO-Math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "a2895e2e3bf3903239a94d044b9bdb4fa24eb065"
+    }
+  },
+  {
+    "path": "outputs/causal_tail_seed1/118343/wandb/wandb/run-20260920_152537-nzmy4pev/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": 42,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 1,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": -1,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "../model/Qwen3-4B-Instruct-2507",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 8,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "tail-seed1-SDPO-Math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/evaluation/during_math/tail-seed1-SDPO-Math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "911b2d47df85ee574e1806e5a9d6cbde0d3373f5"
+    }
+  },
+  {
+    "path": "outputs/causal_tail_seed1/118343/wandb/wandb/run-20260920_161633-198qzz8w/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": 42,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 1,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": -1,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "../model/Qwen3-4B-Instruct-2507",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 8,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "tail-seed1-SDPO-Math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/evaluation/during_math/tail-seed1-SDPO-Math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "c874e196d2b1c4056eb62071cf4882095926601d"
+    }
+  },
+  {
+    "path": "outputs/causal_tail_seed1/118343/wandb/wandb/run-20260922_113059-i0k8rlmj/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": 42,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 1,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": -1,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "../model/Qwen3-4B-Instruct-2507",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 8,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "tail-seed1-SDPO-Math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/evaluation/during_math/tail-seed1-SDPO-Math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "9afbb4e7d6427ad41547fd925dceed18417bdb8e"
+    }
+  },
+  {
+    "path": "outputs/causal_tail_seed1/118343/wandb/wandb/run-20260923_172853-1btekpmb/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": false,
+        "seed": 42,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 1,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": -1,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": "../model/Qwen3-4B-Instruct-2507",
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2.0,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "../model/Qwen3-4B-Instruct-2507",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 8,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "tail-seed1-SDPO-Math",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 1000000000,
+      "trainer.val_before_train": false,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/evaluation/during_math/tail-seed1-SDPO-Math",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "68479fd3964ee8ddaef407b24bfe5f52d833dabf"
+    }
+  },
+  {
+    "path": "outputs/causal_tail_seed1/118343/wandb/wandb/run-20261001_035607-lyaqpofd/files/config.yaml",
+    "config": {
+      "data": {
+        "tokenizer": null,
+        "use_shm": false,
+        "train_files": [
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+        ],
+        "val_files": [
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime24.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/aime25.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/math500.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+          "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+          "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+        ],
+        "train_max_samples": 3000,
+        "val_max_samples": -1,
+        "prompt_key": "prompt",
+        "reward_fn_key": "data_source",
+        "max_prompt_length": 2048,
+        "max_response_length": 8192,
+        "train_batch_size": 32,
+        "val_batch_size": 8,
+        "tool_config_path": null,
+        "return_raw_input_ids": false,
+        "return_raw_chat": true,
+        "return_full_prompt": false,
+        "shuffle": true,
+        "seed": 42,
+        "dataloader_num_workers": 8,
+        "image_patch_size": 14,
+        "validation_shuffle": false,
+        "filter_overlong_prompts": true,
+        "filter_overlong_prompts_workers": 1,
+        "truncation": "error",
+        "image_key": "images",
+        "video_key": "videos",
+        "trust_remote_code": true,
+        "custom_cls": {
+          "path": null,
+          "name": null
+        },
+        "return_multi_modal_inputs": true,
+        "sampler": {
+          "class_path": null,
+          "class_name": null
+        },
+        "datagen": {
+          "path": null,
+          "name": null
+        },
+        "apply_chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "actor_rollout_ref.actor.optim": {
+        "_target_": "verl.workers.config.FSDPOptimizerConfig",
+        "optimizer": "AdamW",
+        "optimizer_impl": "torch.optim",
+        "lr": 1e-05,
+        "lr_warmup_steps_ratio": 0.0,
+        "total_training_steps": 93,
+        "weight_decay": 0.01,
+        "lr_warmup_steps": -1,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "clip_grad": 1.0,
+        "min_lr_ratio": 0.0,
+        "num_cycles": 0.5,
+        "lr_scheduler_type": "constant",
+        "warmup_style": null,
+        "override_optimizer_config": null
+      },
+      "actor_rollout_ref.actor.self_distillation": {
+        "_target_": "verl.workers.config.SelfDistillationConfig",
+        "full_logit_distillation": true,
+        "distillation_topk": 100,
+        "distillation_add_tail": true,
+        "alpha": 0.5,
+        "success_reward_threshold": 0.5,
+        "teacher_regularization": "ema",
+        "teacher_update_rate": 0.05,
+        "teacher_path": null,
+        "teacher_init_alpha": 1.0,
+        "mask_ratio": 0.0,
+        "max_reprompt_len": 10240,
+        "reprompt_truncation": "right",
+        "dont_reprompt_on_self_success": true,
+        "remove_thinking_from_demonstration": true,
+        "include_environment_feedback": true,
+        "environment_feedback_only_without_solution": true,
+        "is_clip": 2,
+        "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+        "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+        "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+      },
+      "actor_rollout_ref.actor.data_loader_seed": 42,
+      "actor_rollout_ref.actor.fsdp_config.seed": 42,
+      "actor_rollout_ref.actor.ppo_mini_batch_size": 32,
+      "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu": 1,
+      "actor_rollout_ref.actor.checkpoint": {
+        "_target_": "verl.trainer.config.CheckpointConfig",
+        "save_contents": [
+          "model",
+          "extra"
+        ],
+        "load_contents": [
+          "model",
+          "extra"
+        ],
+        "async_save": false
+      },
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/math_hf/grpo_full",
+      "actor_rollout_ref.model.enable_gradient_checkpointing": true,
+      "actor_rollout_ref.rollout.n": 4,
+      "actor_rollout_ref.rollout.seed": null,
+      "actor_rollout_ref.rollout.temperature": 1.0,
+      "actor_rollout_ref.rollout.top_p": 1,
+      "actor_rollout_ref.rollout.top_k": -1,
+      "actor_rollout_ref.rollout.tensor_model_parallel_size": 2,
+      "actor_rollout_ref.rollout.agent.num_workers": 8,
+      "actor_rollout_ref.rollout.val_kwargs": {
+        "_target_": "verl.workers.config.SamplingConfig",
+        "top_k": -1,
+        "top_p": 0.95,
+        "temperature": 0.6,
+        "n": 16,
+        "do_sample": true
+      },
+      "algorithm": {
+        "rollout_correction": {
+          "rollout_is": "token",
+          "rollout_is_threshold": 2.0,
+          "rollout_rs": null,
+          "rollout_rs_threshold": null,
+          "bypass_mode": false,
+          "loss_type": "ppo_clip",
+          "rollout_is_batch_normalize": false
+        },
+        "_target_": "verl.trainer.config.AlgoConfig",
+        "gamma": 1.0,
+        "lam": 1.0,
+        "adv_estimator": "grpo",
+        "norm_adv_by_std_in_grpo": false,
+        "use_kl_in_reward": false,
+        "kl_penalty": "kl",
+        "kl_ctrl": {
+          "_target_": "verl.trainer.config.KLControlConfig",
+          "type": "fixed",
+          "kl_coef": 0.001,
+          "horizon": 10000,
+          "target_kl": 0.1
+        },
+        "use_pf_ppo": false,
+        "pf_ppo": {
+          "reweight_method": "pow",
+          "weight_pow": 2.0
+        }
+      },
+      "trainer.experiment_name": "tail-seed1-GRPO-full-Science",
+      "trainer.total_epochs": 1,
+      "trainer.total_training_steps": null,
+      "trainer.n_gpus_per_node": 4,
+      "trainer.test_freq": 23,
+      "trainer.val_before_train": true,
+      "trainer.validation_data_dir": "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/evaluation/during_science/tail-seed1-GRPO-full-Science",
+      "trainer.resume_mode": "disable",
+      "custom_reward_function": {
+        "path": "/share/home/dengkn/SDPO_SVC/verl/utils/reward_score/feedback/__init__.py",
+        "name": "compute_score"
+      },
+      "reward_model.reward_manager": "naive"
+    },
+    "git": {
+      "remote": "https://github.com/Hoilap/SDPO_SVC",
+      "commit": "ed25685b7ba103f38ddb6c0edceaac87b9a3c8a1"
+    }
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "dense_model": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+  "sequence_model": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/full_math_579948_20261111/sequence_js/hf_models/step_93",
+  "matrix_count": 252,
+  "definition": "Full spectrum: top/bottom 50% slots per matrix. Active spectrum: top/bottom halves of the first min(64, rank_slots) slots. Energy is sum(sigma^2).",
+  "aggregate": {
+    "dense": {
+      "update_norm": 4.604607967355417,
+      "head50_energy_pct": 89.5601861049368,
+      "tail50_energy_pct": 10.439813895063187,
+      "tail50_norm": 1.4877811057102701,
+      "top10_energy_pct": 57.396939630701766,
+      "top64_energy_pct": 35.90994188416038,
+      "active_head_energy_pct": 75.8467910612767,
+      "active_tail_energy_pct": 24.15320893872329,
+      "active_tail_norm": 1.3560866197685648
+    },
+    "sequence": {
+      "update_norm": 4.062096457073765,
+      "head50_energy_pct": 89.3206915930018,
+      "tail50_energy_pct": 10.679308406998212,
+      "tail50_norm": 1.3274610778971605,
+      "top10_energy_pct": 59.28893949174009,
+      "top64_energy_pct": 39.78520041726677,
+      "active_head_energy_pct": 78.45983539606269,
+      "active_tail_energy_pct": 21.540164603937306,
+      "active_tail_norm": 1.1891469210649828
+    }
+  },
+  "projections": {
+    "q_proj": {
+      "dense": {
+        "update_norm": 1.6249141013536441,
+        "head50_energy_pct": 94.47912585511439,
+        "tail50_energy_pct": 5.520874144885612,
+        "tail50_norm": 0.38179859957605383,
+        "top10_energy_pct": 68.08733942486194,
+        "top64_energy_pct": 44.69752581780868,
+        "active_head_energy_pct": 76.54645384881947,
+        "active_tail_energy_pct": 23.453546151180525,
+        "active_tail_norm": 0.5261098198498065
+      },
+      "sequence": {
+        "update_norm": 1.216770828511877,
+        "head50_energy_pct": 93.79820684710215,
+        "tail50_energy_pct": 6.201793152897849,
+        "tail50_norm": 0.3030173025328436,
+        "top10_energy_pct": 67.43754953072758,
+        "top64_energy_pct": 46.98361974637908,
+        "active_head_energy_pct": 79.55378879757073,
+        "active_tail_energy_pct": 20.446211202429264,
+        "active_tail_norm": 0.3771277125723999
+      }
+    },
+    "k_proj": {
+      "dense": {
+        "update_norm": 0.8331789724987277,
+        "head50_energy_pct": 91.54417251344482,
+        "tail50_energy_pct": 8.455827486555178,
+        "tail50_norm": 0.24227932657130746,
+        "top10_energy_pct": 59.748315882462784,
+        "top64_energy_pct": 50.66920932345832,
+        "active_head_energy_pct": 75.8072018951726,
+        "active_tail_energy_pct": 24.192798104827393,
+        "active_tail_norm": 0.2917114090718868
+      },
+      "sequence": {
+        "update_norm": 0.7101610556791838,
+        "head50_energy_pct": 90.9043186641246,
+        "tail50_energy_pct": 9.095681335875394,
+        "tail50_norm": 0.21417780863476524,
+        "top10_energy_pct": 60.54352175084371,
+        "top64_energy_pct": 52.24551831969236,
+        "active_head_energy_pct": 78.20765239043519,
+        "active_tail_energy_pct": 21.79234760956481,
+        "active_tail_norm": 0.2396256932781926
+      }
+    },
+    "v_proj": {
+      "dense": {
+        "update_norm": 0.7275268577056311,
+        "head50_energy_pct": 89.6666688997885,
+        "tail50_energy_pct": 10.333331100211486,
+        "tail50_norm": 0.23386713922817395,
+        "top10_energy_pct": 55.163665625533184,
+        "top64_energy_pct": 46.268651944654295,
+        "active_head_energy_pct": 75.59218815434863,
+        "active_tail_energy_pct": 24.40781184565136,
+        "active_tail_norm": 0.24448762239789487
+      },
+      "sequence": {
+        "update_norm": 0.7593861268948037,
+        "head50_energy_pct": 89.86074755607828,
+        "tail50_energy_pct": 10.139252443921727,
+        "tail50_norm": 0.2418051948702959,
+        "top10_energy_pct": 58.09153279606257,
+        "top64_energy_pct": 49.95172263990316,
+        "active_head_energy_pct": 78.8284457294942,
+        "active_tail_energy_pct": 21.171554270505794,
+        "active_tail_norm": 0.24695297639186128
+      }
+    },
+    "o_proj": {
+      "dense": {
+        "update_norm": 1.4427035224103149,
+        "head50_energy_pct": 93.94339288473974,
+        "tail50_energy_pct": 6.056607115260268,
+        "tail50_norm": 0.35505186100877256,
+        "top10_energy_pct": 66.25656248039077,
+        "top64_energy_pct": 43.22980704809333,
+        "active_head_energy_pct": 77.37500592426682,
+        "active_tail_energy_pct": 22.624994075733195,
+        "active_tail_norm": 0.45119364887772523
+      },
+      "sequence": {
+        "update_norm": 1.4434373980486814,
+        "head50_energy_pct": 93.99759697764347,
+        "tail50_energy_pct": 6.0024030223565275,
+        "tail50_norm": 0.35363930575207475,
+        "top10_energy_pct": 68.79808876462957,
+        "top64_energy_pct": 48.50314043170123,
+        "active_head_energy_pct": 80.61087906078457,
+        "active_tail_energy_pct": 19.38912093921543,
+        "active_tail_norm": 0.4426515022150678
+      }
+    },
+    "gate_proj": {
+      "dense": {
+        "update_norm": 2.3928226075925494,
+        "head50_energy_pct": 87.62373527425123,
+        "tail50_energy_pct": 12.376264725748758,
+        "tail50_norm": 0.8417929775332896,
+        "top10_energy_pct": 53.46246171712447,
+        "top64_energy_pct": 31.552164427977267,
+        "active_head_energy_pct": 74.88151070488883,
+        "active_tail_energy_pct": 25.11848929511116,
+        "active_tail_norm": 0.6736306505294785
+      },
+      "sequence": {
+        "update_norm": 1.8476611591854677,
+        "head50_energy_pct": 87.05340265518167,
+        "tail50_energy_pct": 12.946597344818336,
+        "tail50_norm": 0.6648139899308508,
+        "top10_energy_pct": 54.36287898849467,
+        "top64_energy_pct": 34.209400541570766,
+        "active_head_energy_pct": 77.10022670765451,
+        "active_tail_energy_pct": 22.89977329234548,
+        "active_tail_norm": 0.5171430027148471
+      }
+    },
+    "up_proj": {
+      "dense": {
+        "update_norm": 2.2399468713939186,
+        "head50_energy_pct": 88.79600171350883,
+        "tail50_energy_pct": 11.203998286491183,
+        "tail50_norm": 0.7497633966880991,
+        "top10_energy_pct": 56.45701116195433,
+        "top64_energy_pct": 34.19919940332533,
+        "active_head_energy_pct": 75.65377583297933,
+        "active_tail_energy_pct": 24.34622416702067,
+        "active_tail_norm": 0.6463406869632949
+      },
+      "sequence": {
+        "update_norm": 2.02496491275273,
+        "head50_energy_pct": 88.44556809972588,
+        "tail50_energy_pct": 11.554431900274132,
+        "tail50_norm": 0.6883222385030823,
+        "top10_energy_pct": 58.480381598093665,
+        "top64_energy_pct": 38.10439330175037,
+        "active_head_energy_pct": 78.10259676831015,
+        "active_tail_energy_pct": 21.89740323168985,
+        "active_tail_norm": 0.584926551838191
+      }
+    },
+    "down_proj": {
+      "dense": {
+        "update_norm": 2.124671903073382,
+        "head50_energy_pct": 87.65001209481669,
+        "tail50_energy_pct": 12.349987905183308,
+        "tail50_norm": 0.7466638768094995,
+        "top10_energy_pct": 52.994475402896704,
+        "top64_energy_pct": 31.33950943767198,
+        "active_head_energy_pct": 75.81181479395656,
+        "active_tail_energy_pct": 24.188185206043432,
+        "active_tail_norm": 0.584978109282653
+      },
+      "sequence": {
+        "update_norm": 2.083567657553331,
+        "head50_energy_pct": 87.90290511196221,
+        "tail50_energy_pct": 12.09709488803778,
+        "tail50_norm": 0.7246831293201719,
+        "top10_energy_pct": 56.59695421552656,
+        "top64_energy_pct": 36.320502289840206,
+        "active_head_energy_pct": 77.93441239526835,
+        "active_tail_energy_pct": 22.065587604731647,
+        "active_tail_norm": 0.5898495860343416
+      }
+    }
+  }
+}

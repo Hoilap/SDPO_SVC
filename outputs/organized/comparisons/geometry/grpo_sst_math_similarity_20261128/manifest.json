@@ -1,0 +1,8 @@
+{
+  "experiment_id": "grpo_sst_math_similarity_20261128",
+  "method": "grpo",
+  "config_key": "unspecified",
+  "source_path": "outputs/grpo_sst_math_similarity_20261128",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

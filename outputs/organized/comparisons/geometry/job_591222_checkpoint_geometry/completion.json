@@ -1,0 +1,10 @@
+{
+  "job_id": "668923",
+  "state": "COMPLETED",
+  "all_exit_codes": "0:0",
+  "checkpoints": 4,
+  "matrices_per_checkpoint": 252,
+  "remote_full_record_validation": "passed",
+  "local_csv_json_consistency": "passed",
+  "full_matrix_records": "manager:/share/home/dengkn/SDPO_SVC/outputs/job_591222_checkpoint_geometry/step_{10,33,66,93}/matrices.jsonl"
+}

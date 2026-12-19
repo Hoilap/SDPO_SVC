@@ -1,0 +1,134 @@
+[
+  {
+    "dtype": "BF16",
+    "synthetic_exact": true
+  },
+  {
+    "dtype": "F32",
+    "synthetic_exact": true
+  },
+  {
+    "dtype": "F64",
+    "synthetic_exact": true
+  },
+  {
+    "model": "668978",
+    "side": "base",
+    "dtype": "torch.float32",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "668978",
+    "side": "target",
+    "dtype": "torch.float32",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "674056",
+    "side": "base",
+    "dtype": "torch.float32",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "674056",
+    "side": "target",
+    "dtype": "torch.float32",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "575705",
+    "side": "base",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "575705",
+    "side": "target",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "668499",
+    "side": "base",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "668499",
+    "side": "target",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "668980",
+    "side": "base",
+    "dtype": "torch.float32",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "668980",
+    "side": "target",
+    "dtype": "torch.float32",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "669355",
+    "side": "base",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "669355",
+    "side": "target",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "675297",
+    "side": "base",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "675297",
+    "side": "target",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "674031",
+    "side": "base",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "674031",
+    "side": "target",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "673997",
+    "side": "base",
+    "dtype": "torch.float32",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "673997",
+    "side": "target",
+    "dtype": "torch.float32",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "668478",
+    "side": "base",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  },
+  {
+    "model": "668478",
+    "side": "target",
+    "dtype": "torch.bfloat16",
+    "torch_bitwise_equal": true
+  }
+]

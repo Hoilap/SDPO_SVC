@@ -1,0 +1,333 @@
+{
+  "results": {
+    "constant": {
+      "after_math": {
+        "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024/runs/575705/evaluation/after_math/0.jsonl.gz",
+        "archive_sha256": "5a0b46a3a1c9bc919e28867a6fdf08120189e7031415602a0f8a159c3d43e099",
+        "sources": {
+          "math": {
+            "counts": {
+              "strict_disagreements": 0,
+              "recovered": 22,
+              "regressed": 0,
+              "samples": 480,
+              "incorrect_format": 198,
+              "truncated": 158,
+              "original": 197.0,
+              "strict_recomputed": 197,
+              "full_box": 219,
+              "relaxed": 219
+            },
+            "questions": 60,
+            "accuracy": {
+              "original": 0.41041666666666665,
+              "full_box": 0.45625,
+              "relaxed": 0.45625
+            }
+          },
+          "math500": {
+            "counts": {
+              "strict_disagreements": 0,
+              "recovered": 296,
+              "regressed": 0,
+              "samples": 4000,
+              "incorrect_format": 469,
+              "truncated": 116,
+              "original": 2979.0,
+              "strict_recomputed": 2979,
+              "full_box": 3272,
+              "relaxed": 3275
+            },
+            "questions": 500,
+            "accuracy": {
+              "original": 0.74475,
+              "full_box": 0.818,
+              "relaxed": 0.81875
+            }
+          }
+        }
+      },
+      "science_step_93": {
+        "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024/runs/575705/evaluation/science_step_93/0.jsonl.gz",
+        "archive_sha256": "b975d2c57fc9c8bf312ae1a548cf3d793e5e15c9a1ccd968ee723798f239ea51",
+        "sources": {
+          "math": {
+            "counts": {
+              "strict_disagreements": 0,
+              "recovered": 28,
+              "regressed": 0,
+              "samples": 480,
+              "incorrect_format": 131,
+              "truncated": 2,
+              "original": 77.0,
+              "strict_recomputed": 77,
+              "full_box": 105,
+              "relaxed": 105
+            },
+            "questions": 60,
+            "accuracy": {
+              "original": 0.16041666666666668,
+              "full_box": 0.21875,
+              "relaxed": 0.21875
+            }
+          },
+          "math500": {
+            "counts": {
+              "strict_disagreements": 0,
+              "recovered": 1159,
+              "regressed": 0,
+              "samples": 4000,
+              "incorrect_format": 1660,
+              "truncated": 4,
+              "original": 1727.0,
+              "strict_recomputed": 1727,
+              "full_box": 2886,
+              "relaxed": 2886
+            },
+            "questions": 500,
+            "accuracy": {
+              "original": 0.43175,
+              "full_box": 0.7215,
+              "relaxed": 0.7215
+            }
+          },
+          "sciknoweval": {
+            "counts": {
+              "samples": 3472,
+              "incorrect_format": 2881,
+              "truncated": 3,
+              "original": 2210.0,
+              "full_box": 2210.0,
+              "relaxed": 2210.0
+            },
+            "questions": 434,
+            "accuracy": {
+              "original": 0.636520737327189,
+              "full_box": 0.636520737327189,
+              "relaxed": 0.636520737327189
+            }
+          },
+          "gpqa": {
+            "counts": {
+              "samples": 1584,
+              "incorrect_format": 0,
+              "truncated": 3,
+              "original": 687.0,
+              "full_box": 687.0,
+              "relaxed": 687.0
+            },
+            "questions": 198,
+            "accuracy": {
+              "original": 0.4337121212121212,
+              "full_box": 0.4337121212121212,
+              "relaxed": 0.4337121212121212
+            }
+          }
+        }
+      }
+    },
+    "warmup": {
+      "after_math": {
+        "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/evaluation/after_math/0.jsonl.gz",
+        "archive_sha256": "911035567bb06f6a961e3a94f547289c8efbf9fc21c2a43c67360d2571199b42",
+        "sources": {
+          "math": {
+            "counts": {
+              "strict_disagreements": 0,
+              "recovered": 23,
+              "regressed": 0,
+              "samples": 480,
+              "incorrect_format": 194,
+              "truncated": 170,
+              "original": 208.0,
+              "strict_recomputed": 208,
+              "full_box": 230,
+              "relaxed": 231
+            },
+            "questions": 60,
+            "accuracy": {
+              "original": 0.43333333333333335,
+              "full_box": 0.4791666666666667,
+              "relaxed": 0.48125
+            }
+          },
+          "math500": {
+            "counts": {
+              "strict_disagreements": 0,
+              "recovered": 220,
+              "regressed": 0,
+              "samples": 4000,
+              "incorrect_format": 407,
+              "truncated": 144,
+              "original": 3079.0,
+              "strict_recomputed": 3079,
+              "full_box": 3297,
+              "relaxed": 3299
+            },
+            "questions": 500,
+            "accuracy": {
+              "original": 0.76975,
+              "full_box": 0.82425,
+              "relaxed": 0.82475
+            }
+          }
+        }
+      },
+      "science_step_93": {
+        "archive": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/evaluation/science_step_93/0.jsonl.gz",
+        "archive_sha256": "6ce127434b338a9723730c135d41bb6084b57df9cf4856d9164c39c7439fdf69",
+        "sources": {
+          "math": {
+            "counts": {
+              "strict_disagreements": 0,
+              "recovered": 37,
+              "regressed": 0,
+              "samples": 480,
+              "incorrect_format": 97,
+              "truncated": 24,
+              "original": 101.0,
+              "strict_recomputed": 101,
+              "full_box": 138,
+              "relaxed": 138
+            },
+            "questions": 60,
+            "accuracy": {
+              "original": 0.21041666666666667,
+              "full_box": 0.2875,
+              "relaxed": 0.2875
+            }
+          },
+          "math500": {
+            "counts": {
+              "strict_disagreements": 0,
+              "recovered": 640,
+              "regressed": 0,
+              "samples": 4000,
+              "incorrect_format": 852,
+              "truncated": 44,
+              "original": 2445.0,
+              "strict_recomputed": 2445,
+              "full_box": 3085,
+              "relaxed": 3085
+            },
+            "questions": 500,
+            "accuracy": {
+              "original": 0.61125,
+              "full_box": 0.77125,
+              "relaxed": 0.77125
+            }
+          },
+          "sciknoweval": {
+            "counts": {
+              "samples": 3472,
+              "incorrect_format": 18,
+              "truncated": 18,
+              "original": 2252.0,
+              "full_box": 2252.0,
+              "relaxed": 2252.0
+            },
+            "questions": 434,
+            "accuracy": {
+              "original": 0.6486175115207373,
+              "full_box": 0.6486175115207373,
+              "relaxed": 0.6486175115207373
+            }
+          },
+          "gpqa": {
+            "counts": {
+              "samples": 1584,
+              "incorrect_format": 0,
+              "truncated": 5,
+              "original": 726.0,
+              "full_box": 726.0,
+              "relaxed": 726.0
+            },
+            "questions": 198,
+            "accuracy": {
+              "original": 0.4583333333333333,
+              "full_box": 0.4583333333333333,
+              "relaxed": 0.4583333333333333
+            }
+          }
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "math": {
+      "constant": {
+        "original": {
+          "after_math": 0.41041666666666665,
+          "after_science": 0.16041666666666668,
+          "forgetting": 0.24999999999999997
+        },
+        "full_box": {
+          "after_math": 0.45625,
+          "after_science": 0.21875,
+          "forgetting": 0.2375
+        },
+        "relaxed": {
+          "after_math": 0.45625,
+          "after_science": 0.21875,
+          "forgetting": 0.2375
+        }
+      },
+      "warmup": {
+        "original": {
+          "after_math": 0.43333333333333335,
+          "after_science": 0.21041666666666667,
+          "forgetting": 0.22291666666666668
+        },
+        "full_box": {
+          "after_math": 0.4791666666666667,
+          "after_science": 0.2875,
+          "forgetting": 0.1916666666666667
+        },
+        "relaxed": {
+          "after_math": 0.48125,
+          "after_science": 0.2875,
+          "forgetting": 0.19375000000000003
+        }
+      }
+    },
+    "math500": {
+      "constant": {
+        "original": {
+          "after_math": 0.74475,
+          "after_science": 0.43175,
+          "forgetting": 0.313
+        },
+        "full_box": {
+          "after_math": 0.818,
+          "after_science": 0.7215,
+          "forgetting": 0.09649999999999992
+        },
+        "relaxed": {
+          "after_math": 0.81875,
+          "after_science": 0.7215,
+          "forgetting": 0.09724999999999995
+        }
+      },
+      "warmup": {
+        "original": {
+          "after_math": 0.76975,
+          "after_science": 0.61125,
+          "forgetting": 0.15850000000000009
+        },
+        "full_box": {
+          "after_math": 0.82425,
+          "after_science": 0.77125,
+          "forgetting": 0.05300000000000005
+        },
+        "relaxed": {
+          "after_math": 0.82475,
+          "after_science": 0.77125,
+          "forgetting": 0.05349999999999999
+        }
+      }
+    }
+  },
+  "verification_errors": {},
+  "matched_prompt_sets": true,
+  "extractor_sha256": "1740b349bf0cbdf2c5478ef273a0f903bfb72f97fb01b92344099f6bc159f52d"
+}

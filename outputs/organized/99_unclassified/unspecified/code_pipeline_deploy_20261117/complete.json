@@ -1,0 +1,13 @@
+{
+  "commit": "bee0b6ae0dc7c7057bf9bf8b40bcf7ae1c3c267c",
+  "jobs": [
+    668930,
+    668901,
+    669355
+  ],
+  "tests": "8 passed",
+  "source_hashes_verified": true,
+  "scheduler": "       JOBID                         NAME        STATE             NODELIST(REASON)\n      668978                 sdpo-m10-s10      PENDING                  (Resources)\n      668980                 sdpo-m50-s50      PENDING                   (Priority)\n      668930          lora-668542-t50-c20      PENDING                       (None)\n      668901        sdpo-full-50-50-50-20      PENDING                       (None)\n      669355              sdpo-full-lr1e6      PENDING                       (None)\n",
+  "actual_gpu_overlap": "awaiting_pending_job_execution",
+  "test_log": "/share/home/dengkn/SDPO_SVC/.runtime/code-pipeline-20261117/full_tests.log"
+}

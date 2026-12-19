@@ -1,0 +1,14 @@
+{
+  "job_id": 669362,
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "trained": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024/runs/575705/hf_models/01-math",
+  "remote_output": "/share/home/dengkn/SDPO_SVC/outputs/math_575705_geometry_20261117",
+  "scope": "252 attention/MLP projection matrices",
+  "rank": 64,
+  "replaces_cancelled_gpu_job": 669361,
+  "device": "cpu",
+  "cpus": 16,
+  "partition": "x86_64",
+  "cache": "/share/home/dengkn/SDPO_SVC/outputs/weight_geometry_cache/Qwen3-4B-Instruct-2507-r64-fp64",
+  "estimated_cache_tensor_bytes": 570507264
+}

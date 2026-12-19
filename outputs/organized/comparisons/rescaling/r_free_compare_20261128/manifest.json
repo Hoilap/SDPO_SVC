@@ -1,0 +1,31 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "protection": 0.99,
+  "scope": "Math50 cumulative delta relative to fixed initial base; 252 projection matrices; same LR1e-6, same 50 steps",
+  "models": [
+    {
+      "checkpoint": "668499",
+      "method": "GRPO 1e-6",
+      "step": 50,
+      "bf16": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/hf_models/01-math-raw",
+      "actor": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/checkpoints/math/global_step_50/actor",
+      "fp32": "/share/home/dengkn/SDPO_SVC/outputs/r_free_compare_20261128/668499/fp32_projections"
+    },
+    {
+      "checkpoint": "669355-50",
+      "method": "Dense JS SDPO 1e-6",
+      "step": 50,
+      "bf16": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/01-math-raw",
+      "actor": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/math/global_step_50/actor",
+      "fp32": "/share/home/dengkn/SDPO_SVC/outputs/r_free_compare_20261128/669355-50/fp32_projections"
+    },
+    {
+      "checkpoint": "674031",
+      "method": "SST 1e-6",
+      "step": 50,
+      "bf16": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+      "actor": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/checkpoints/math/global_step_50/actor",
+      "fp32": "/share/home/dengkn/SDPO_SVC/outputs/r_free_20261127/fp32_projections"
+    }
+  ]
+}

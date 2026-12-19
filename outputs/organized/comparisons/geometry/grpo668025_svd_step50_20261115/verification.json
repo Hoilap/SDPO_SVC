@@ -1,0 +1,10 @@
+{
+  "analysis_job": 668436,
+  "state": "COMPLETED",
+  "elapsed": "00:18:07",
+  "archive_sha256": "de79b8ddfd0dc7565b089b97e2a2cf41fd22fb9a50ae62ac8431dd875c89766f",
+  "matrix_count": 252,
+  "projection_types": 7,
+  "layers": 36,
+  "energy_and_nss_crosscheck": true
+}

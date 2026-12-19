@@ -1,0 +1,8 @@
+{
+  "experiment_id": "seq_js_sdpo_678254_science10_20261203",
+  "method": "sdpo_seq_reward",
+  "config_key": "unspecified",
+  "source_path": "outputs/seq_js_sdpo_678254_science10_20261203",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

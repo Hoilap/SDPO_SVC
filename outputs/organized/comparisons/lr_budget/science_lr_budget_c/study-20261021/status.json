@@ -1,0 +1,18 @@
+{
+  "job_id": "219733",
+  "reference_job": "196420",
+  "study_root": "/share/home/dengkn/SDPO_SVC/outputs/science_lr_budget_c/study-20261021",
+  "run_root": "/share/home/dengkn/SDPO_SVC/outputs/science_lr_budget_c/study-20261021/runs/219733",
+  "lr": 9.408602150537635e-06,
+  "warmup": 0,
+  "steps": 93,
+  "reference_lr_sum": 0.000875,
+  "c_lr_sum": 0.000875,
+  "stdout": "/share/home/dengkn/SDPO_SVC/logs/science-lr-budget-c-219733.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/logs/science-lr-budget-c-219733.err",
+  "state": "FAILED",
+  "preflight": "configuration, numerical PyTorch scheduler, data, paired selection, offline logger all passed",
+  "exit_code": "1:0",
+  "reason": "Checkpoint file write failed at Science step 33; last logged completed step 32.",
+  "superseded_by": "From-base Math -> Science constant-LR study requested on 2026-10-24"
+}

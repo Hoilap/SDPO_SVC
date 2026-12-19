@@ -1,0 +1,771 @@
+method,phase,job_id,step,critic/score/mean,critic/score/min,critic/score/max,critic/rewards/mean,critic/rewards/min,critic/rewards/max,self_distillation/pg_reward_mean,self_distillation/pg_reward_rms,actor/lr,slurm_stdout,source_line
+GRPO,Math50,668499,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,768
+GRPO,Math50,668499,2,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,771
+GRPO,Math50,668499,3,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,772
+GRPO,Math50,668499,4,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,773
+GRPO,Math50,668499,5,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,774
+GRPO,Math50,668499,6,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,775
+GRPO,Math50,668499,7,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,776
+GRPO,Math50,668499,8,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,777
+GRPO,Math50,668499,9,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,778
+GRPO,Math50,668499,10,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,779
+GRPO,Math50,668499,11,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,780
+GRPO,Math50,668499,12,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,781
+GRPO,Math50,668499,13,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,782
+GRPO,Math50,668499,14,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,783
+GRPO,Math50,668499,15,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,784
+GRPO,Math50,668499,16,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,785
+GRPO,Math50,668499,17,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,786
+GRPO,Math50,668499,18,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,787
+GRPO,Math50,668499,19,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,788
+GRPO,Math50,668499,20,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,789
+GRPO,Math50,668499,21,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,790
+GRPO,Math50,668499,22,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,791
+GRPO,Math50,668499,23,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,792
+GRPO,Math50,668499,24,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,793
+GRPO,Math50,668499,25,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,794
+GRPO,Math50,668499,26,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,795
+GRPO,Math50,668499,27,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,796
+GRPO,Math50,668499,28,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,797
+GRPO,Math50,668499,29,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,798
+GRPO,Math50,668499,30,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,799
+GRPO,Math50,668499,31,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,800
+GRPO,Math50,668499,32,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,801
+GRPO,Math50,668499,33,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,802
+GRPO,Math50,668499,34,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,803
+GRPO,Math50,668499,35,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,804
+GRPO,Math50,668499,36,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,805
+GRPO,Math50,668499,37,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,806
+GRPO,Math50,668499,38,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,807
+GRPO,Math50,668499,39,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,808
+GRPO,Math50,668499,40,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,809
+GRPO,Math50,668499,41,0.0859375,0.0,1.0,0.0859375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,810
+GRPO,Math50,668499,42,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,811
+GRPO,Math50,668499,43,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,812
+GRPO,Math50,668499,44,0.0703125,0.0,1.0,0.0703125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,813
+GRPO,Math50,668499,45,0.0703125,0.0,1.0,0.0703125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,814
+GRPO,Math50,668499,46,0.1015625,0.0,1.0,0.1015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,815
+GRPO,Math50,668499,47,0.1171875,0.0,1.0,0.1171875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,816
+GRPO,Math50,668499,48,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,818
+GRPO,Math50,668499,49,0.140625,0.0,1.0,0.140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,819
+GRPO,Math50,668499,50,0.0859375,0.0,1.0,0.0859375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/logs/668499.out,821
+GRPO,Science10,680939,1,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,775
+GRPO,Science10,680939,2,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,778
+GRPO,Science10,680939,3,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,779
+GRPO,Science10,680939,4,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,780
+GRPO,Science10,680939,5,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,781
+GRPO,Science10,680939,6,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,782
+GRPO,Science10,680939,7,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,783
+GRPO,Science10,680939,8,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,784
+GRPO,Science10,680939,9,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,785
+GRPO,Science10,680939,10,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/grpo_lr1e6-680939.out,787
+GRPO,Science50,668543,1,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,795
+GRPO,Science50,668543,2,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,798
+GRPO,Science50,668543,3,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,799
+GRPO,Science50,668543,4,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,800
+GRPO,Science50,668543,5,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,801
+GRPO,Science50,668543,6,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,802
+GRPO,Science50,668543,7,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,803
+GRPO,Science50,668543,8,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,804
+GRPO,Science50,668543,9,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,805
+GRPO,Science50,668543,10,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,806
+GRPO,Science50,668543,11,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,807
+GRPO,Science50,668543,12,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,808
+GRPO,Science50,668543,13,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,809
+GRPO,Science50,668543,14,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,810
+GRPO,Science50,668543,15,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,811
+GRPO,Science50,668543,16,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,812
+GRPO,Science50,668543,17,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,813
+GRPO,Science50,668543,18,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,814
+GRPO,Science50,668543,19,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,815
+GRPO,Science50,668543,20,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,816
+GRPO,Science50,668543,21,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,817
+GRPO,Science50,668543,22,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,818
+GRPO,Science50,668543,23,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,819
+GRPO,Science50,668543,24,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,820
+GRPO,Science50,668543,25,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,821
+GRPO,Science50,668543,26,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,822
+GRPO,Science50,668543,27,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,823
+GRPO,Science50,668543,28,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,824
+GRPO,Science50,668543,29,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,825
+GRPO,Science50,668543,30,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,826
+GRPO,Science50,668543,31,0.53125,0.0,1.0,0.53125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,827
+GRPO,Science50,668543,32,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,828
+GRPO,Science50,668543,33,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,829
+GRPO,Science50,668543,34,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,830
+GRPO,Science50,668543,35,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,831
+GRPO,Science50,668543,36,0.6875,0.0,1.0,0.6875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,832
+GRPO,Science50,668543,37,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,833
+GRPO,Science50,668543,38,0.46875,0.0,1.0,0.46875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,834
+GRPO,Science50,668543,39,0.546875,0.0,1.0,0.546875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,835
+GRPO,Science50,668543,40,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,836
+GRPO,Science50,668543,41,0.5703125,0.0,1.0,0.5703125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,837
+GRPO,Science50,668543,42,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,838
+GRPO,Science50,668543,43,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,839
+GRPO,Science50,668543,44,0.53125,0.0,1.0,0.53125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,840
+GRPO,Science50,668543,45,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,841
+GRPO,Science50,668543,46,0.515625,0.0,1.0,0.515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,842
+GRPO,Science50,668543,47,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,843
+GRPO,Science50,668543,48,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,844
+GRPO,Science50,668543,49,0.625,0.0,1.0,0.625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,845
+GRPO,Science50,668543,50,0.46875,0.0,1.0,0.46875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/logs/668543.out,847
+Dense JS SDPO,Math50,669355,1,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,904
+Dense JS SDPO,Math50,669355,2,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,907
+Dense JS SDPO,Math50,669355,3,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,908
+Dense JS SDPO,Math50,669355,4,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,909
+Dense JS SDPO,Math50,669355,5,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,910
+Dense JS SDPO,Math50,669355,6,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,911
+Dense JS SDPO,Math50,669355,7,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,912
+Dense JS SDPO,Math50,669355,8,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,913
+Dense JS SDPO,Math50,669355,9,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,914
+Dense JS SDPO,Math50,669355,10,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,916
+Dense JS SDPO,Math50,669355,11,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,917
+Dense JS SDPO,Math50,669355,12,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,918
+Dense JS SDPO,Math50,669355,13,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,919
+Dense JS SDPO,Math50,669355,14,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,920
+Dense JS SDPO,Math50,669355,15,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,921
+Dense JS SDPO,Math50,669355,16,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,922
+Dense JS SDPO,Math50,669355,17,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,923
+Dense JS SDPO,Math50,669355,18,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,924
+Dense JS SDPO,Math50,669355,19,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,925
+Dense JS SDPO,Math50,669355,20,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,927
+Dense JS SDPO,Math50,669355,21,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,928
+Dense JS SDPO,Math50,669355,22,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,929
+Dense JS SDPO,Math50,669355,23,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,930
+Dense JS SDPO,Math50,669355,24,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,931
+Dense JS SDPO,Math50,669355,25,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,932
+Dense JS SDPO,Math50,669355,26,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,933
+Dense JS SDPO,Math50,669355,27,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,934
+Dense JS SDPO,Math50,669355,28,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,935
+Dense JS SDPO,Math50,669355,29,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,936
+Dense JS SDPO,Math50,669355,30,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,938
+Dense JS SDPO,Math50,669355,31,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,939
+Dense JS SDPO,Math50,669355,32,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,940
+Dense JS SDPO,Math50,669355,33,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,941
+Dense JS SDPO,Math50,669355,34,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,942
+Dense JS SDPO,Math50,669355,35,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,943
+Dense JS SDPO,Math50,669355,36,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,944
+Dense JS SDPO,Math50,669355,37,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,945
+Dense JS SDPO,Math50,669355,38,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,946
+Dense JS SDPO,Math50,669355,39,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,947
+Dense JS SDPO,Math50,669355,40,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,949
+Dense JS SDPO,Math50,669355,41,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,950
+Dense JS SDPO,Math50,669355,42,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,951
+Dense JS SDPO,Math50,669355,43,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,952
+Dense JS SDPO,Math50,669355,44,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,953
+Dense JS SDPO,Math50,669355,45,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,954
+Dense JS SDPO,Math50,669355,46,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,955
+Dense JS SDPO,Math50,669355,47,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,956
+Dense JS SDPO,Math50,669355,48,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,957
+Dense JS SDPO,Math50,669355,49,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,958
+Dense JS SDPO,Math50,669355,50,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,960
+Dense JS SDPO,Science10,681998,1,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,854
+Dense JS SDPO,Science10,681998,2,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,857
+Dense JS SDPO,Science10,681998,3,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,858
+Dense JS SDPO,Science10,681998,4,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,859
+Dense JS SDPO,Science10,681998,5,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,860
+Dense JS SDPO,Science10,681998,6,0.1796875,0.0,1.0,0.1796875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,861
+Dense JS SDPO,Science10,681998,7,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,862
+Dense JS SDPO,Science10,681998,8,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,863
+Dense JS SDPO,Science10,681998,9,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,864
+Dense JS SDPO,Science10,681998,10,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sdpo_lr1e6-681998.out,866
+Dense JS SDPO,Science50,669355,1,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3335
+Dense JS SDPO,Science50,669355,2,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3338
+Dense JS SDPO,Science50,669355,3,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3339
+Dense JS SDPO,Science50,669355,4,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3340
+Dense JS SDPO,Science50,669355,5,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3341
+Dense JS SDPO,Science50,669355,6,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3342
+Dense JS SDPO,Science50,669355,7,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3343
+Dense JS SDPO,Science50,669355,8,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3344
+Dense JS SDPO,Science50,669355,9,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3345
+Dense JS SDPO,Science50,669355,10,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3346
+Dense JS SDPO,Science50,669355,11,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3347
+Dense JS SDPO,Science50,669355,12,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3348
+Dense JS SDPO,Science50,669355,13,0.484375,0.0,1.0,0.484375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3349
+Dense JS SDPO,Science50,669355,14,0.46875,0.0,1.0,0.46875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3350
+Dense JS SDPO,Science50,669355,15,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3351
+Dense JS SDPO,Science50,669355,16,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3352
+Dense JS SDPO,Science50,669355,17,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3353
+Dense JS SDPO,Science50,669355,18,0.46875,0.0,1.0,0.46875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3354
+Dense JS SDPO,Science50,669355,19,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3355
+Dense JS SDPO,Science50,669355,20,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3356
+Dense JS SDPO,Science50,669355,21,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3357
+Dense JS SDPO,Science50,669355,22,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3358
+Dense JS SDPO,Science50,669355,23,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3359
+Dense JS SDPO,Science50,669355,24,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3360
+Dense JS SDPO,Science50,669355,25,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3361
+Dense JS SDPO,Science50,669355,26,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3362
+Dense JS SDPO,Science50,669355,27,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3363
+Dense JS SDPO,Science50,669355,28,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3364
+Dense JS SDPO,Science50,669355,29,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3365
+Dense JS SDPO,Science50,669355,30,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3366
+Dense JS SDPO,Science50,669355,31,0.53125,0.0,1.0,0.53125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3367
+Dense JS SDPO,Science50,669355,32,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3368
+Dense JS SDPO,Science50,669355,33,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3369
+Dense JS SDPO,Science50,669355,34,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3370
+Dense JS SDPO,Science50,669355,35,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3371
+Dense JS SDPO,Science50,669355,36,0.6015625,0.0,1.0,0.6015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3372
+Dense JS SDPO,Science50,669355,37,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3373
+Dense JS SDPO,Science50,669355,38,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3374
+Dense JS SDPO,Science50,669355,39,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3375
+Dense JS SDPO,Science50,669355,40,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3376
+Dense JS SDPO,Science50,669355,41,0.4765625,0.0,1.0,0.4765625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3377
+Dense JS SDPO,Science50,669355,42,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3378
+Dense JS SDPO,Science50,669355,43,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3379
+Dense JS SDPO,Science50,669355,44,0.4765625,0.0,1.0,0.4765625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3380
+Dense JS SDPO,Science50,669355,45,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3381
+Dense JS SDPO,Science50,669355,46,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3382
+Dense JS SDPO,Science50,669355,47,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3383
+Dense JS SDPO,Science50,669355,48,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3384
+Dense JS SDPO,Science50,669355,49,0.5625,0.0,1.0,0.5625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3385
+Dense JS SDPO,Science50,669355,50,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out,3387
+SDPO (abs_advantage),Math50,705318,1,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,859
+SDPO (abs_advantage),Math50,705318,2,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,861
+SDPO (abs_advantage),Math50,705318,3,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,862
+SDPO (abs_advantage),Math50,705318,4,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,863
+SDPO (abs_advantage),Math50,705318,5,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,864
+SDPO (abs_advantage),Math50,705318,6,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,865
+SDPO (abs_advantage),Math50,705318,7,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,866
+SDPO (abs_advantage),Math50,705318,8,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,867
+SDPO (abs_advantage),Math50,705318,9,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,868
+SDPO (abs_advantage),Math50,705318,10,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,869
+SDPO (abs_advantage),Math50,705318,11,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,870
+SDPO (abs_advantage),Math50,705318,12,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,871
+SDPO (abs_advantage),Math50,705318,13,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,872
+SDPO (abs_advantage),Math50,705318,14,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,873
+SDPO (abs_advantage),Math50,705318,15,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,874
+SDPO (abs_advantage),Math50,705318,16,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,875
+SDPO (abs_advantage),Math50,705318,17,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,876
+SDPO (abs_advantage),Math50,705318,18,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,877
+SDPO (abs_advantage),Math50,705318,19,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,878
+SDPO (abs_advantage),Math50,705318,20,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,879
+SDPO (abs_advantage),Math50,705318,21,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,880
+SDPO (abs_advantage),Math50,705318,22,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,881
+SDPO (abs_advantage),Math50,705318,23,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,882
+SDPO (abs_advantage),Math50,705318,24,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,883
+SDPO (abs_advantage),Math50,705318,25,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,884
+SDPO (abs_advantage),Math50,705318,26,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,885
+SDPO (abs_advantage),Math50,705318,27,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,886
+SDPO (abs_advantage),Math50,705318,28,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,887
+SDPO (abs_advantage),Math50,705318,29,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,888
+SDPO (abs_advantage),Math50,705318,30,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,889
+SDPO (abs_advantage),Math50,705318,31,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,890
+SDPO (abs_advantage),Math50,705318,32,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,891
+SDPO (abs_advantage),Math50,705318,33,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,892
+SDPO (abs_advantage),Math50,705318,34,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,893
+SDPO (abs_advantage),Math50,705318,35,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,894
+SDPO (abs_advantage),Math50,705318,36,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,895
+SDPO (abs_advantage),Math50,705318,37,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,896
+SDPO (abs_advantage),Math50,705318,38,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,897
+SDPO (abs_advantage),Math50,705318,39,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,898
+SDPO (abs_advantage),Math50,705318,40,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,899
+SDPO (abs_advantage),Math50,705318,41,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,900
+SDPO (abs_advantage),Math50,705318,42,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,901
+SDPO (abs_advantage),Math50,705318,43,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,902
+SDPO (abs_advantage),Math50,705318,44,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,903
+SDPO (abs_advantage),Math50,705318,45,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,904
+SDPO (abs_advantage),Math50,705318,46,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,905
+SDPO (abs_advantage),Math50,705318,47,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,906
+SDPO (abs_advantage),Math50,705318,48,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,907
+SDPO (abs_advantage),Math50,705318,49,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,908
+SDPO (abs_advantage),Math50,705318,50,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,910
+SDPO (abs_advantage),Science10,705318,1,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4080
+SDPO (abs_advantage),Science10,705318,2,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4082
+SDPO (abs_advantage),Science10,705318,3,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4083
+SDPO (abs_advantage),Science10,705318,4,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4084
+SDPO (abs_advantage),Science10,705318,5,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4085
+SDPO (abs_advantage),Science10,705318,6,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4086
+SDPO (abs_advantage),Science10,705318,7,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4087
+SDPO (abs_advantage),Science10,705318,8,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4088
+SDPO (abs_advantage),Science10,705318,9,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4089
+SDPO (abs_advantage),Science10,705318,10,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4091
+SDPO (abs_advantage),Science50,705318,1,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4080
+SDPO (abs_advantage),Science50,705318,2,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4082
+SDPO (abs_advantage),Science50,705318,3,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4083
+SDPO (abs_advantage),Science50,705318,4,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4084
+SDPO (abs_advantage),Science50,705318,5,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4085
+SDPO (abs_advantage),Science50,705318,6,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4086
+SDPO (abs_advantage),Science50,705318,7,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4087
+SDPO (abs_advantage),Science50,705318,8,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4088
+SDPO (abs_advantage),Science50,705318,9,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4089
+SDPO (abs_advantage),Science50,705318,10,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4091
+SDPO (abs_advantage),Science50,705318,11,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4092
+SDPO (abs_advantage),Science50,705318,12,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4093
+SDPO (abs_advantage),Science50,705318,13,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4094
+SDPO (abs_advantage),Science50,705318,14,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4095
+SDPO (abs_advantage),Science50,705318,15,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4096
+SDPO (abs_advantage),Science50,705318,16,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4097
+SDPO (abs_advantage),Science50,705318,17,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4098
+SDPO (abs_advantage),Science50,705318,18,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4099
+SDPO (abs_advantage),Science50,705318,19,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4100
+SDPO (abs_advantage),Science50,705318,20,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4101
+SDPO (abs_advantage),Science50,705318,21,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4102
+SDPO (abs_advantage),Science50,705318,22,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4103
+SDPO (abs_advantage),Science50,705318,23,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4104
+SDPO (abs_advantage),Science50,705318,24,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4105
+SDPO (abs_advantage),Science50,705318,25,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4106
+SDPO (abs_advantage),Science50,705318,26,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4107
+SDPO (abs_advantage),Science50,705318,27,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4108
+SDPO (abs_advantage),Science50,705318,28,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4109
+SDPO (abs_advantage),Science50,705318,29,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4110
+SDPO (abs_advantage),Science50,705318,30,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4111
+SDPO (abs_advantage),Science50,705318,31,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4112
+SDPO (abs_advantage),Science50,705318,32,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4113
+SDPO (abs_advantage),Science50,705318,33,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4114
+SDPO (abs_advantage),Science50,705318,34,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4115
+SDPO (abs_advantage),Science50,705318,35,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4116
+SDPO (abs_advantage),Science50,705318,36,0.6015625,0.0,1.0,0.6015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4117
+SDPO (abs_advantage),Science50,705318,37,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4118
+SDPO (abs_advantage),Science50,705318,38,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4119
+SDPO (abs_advantage),Science50,705318,39,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4120
+SDPO (abs_advantage),Science50,705318,40,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4121
+SDPO (abs_advantage),Science50,705318,41,0.5234375,0.0,1.0,0.5234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4122
+SDPO (abs_advantage),Science50,705318,42,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4123
+SDPO (abs_advantage),Science50,705318,43,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4124
+SDPO (abs_advantage),Science50,705318,44,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4125
+SDPO (abs_advantage),Science50,705318,45,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4126
+SDPO (abs_advantage),Science50,705318,46,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4127
+SDPO (abs_advantage),Science50,705318,47,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4128
+SDPO (abs_advantage),Science50,705318,48,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4129
+SDPO (abs_advantage),Science50,705318,49,0.609375,0.0,1.0,0.609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4130
+SDPO (abs_advantage),Science50,705318,50,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out,4132
+SDPO-SST,Math50,674031,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,879
+SDPO-SST,Math50,674031,2,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,880
+SDPO-SST,Math50,674031,3,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,881
+SDPO-SST,Math50,674031,4,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,882
+SDPO-SST,Math50,674031,5,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,883
+SDPO-SST,Math50,674031,6,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,884
+SDPO-SST,Math50,674031,7,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,885
+SDPO-SST,Math50,674031,8,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,886
+SDPO-SST,Math50,674031,9,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,887
+SDPO-SST,Math50,674031,10,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,889
+SDPO-SST,Math50,674031,11,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,891
+SDPO-SST,Math50,674031,12,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,892
+SDPO-SST,Math50,674031,13,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,893
+SDPO-SST,Math50,674031,14,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,894
+SDPO-SST,Math50,674031,15,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,895
+SDPO-SST,Math50,674031,16,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,896
+SDPO-SST,Math50,674031,17,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,897
+SDPO-SST,Math50,674031,18,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,898
+SDPO-SST,Math50,674031,19,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,899
+SDPO-SST,Math50,674031,20,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,901
+SDPO-SST,Math50,674031,21,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,903
+SDPO-SST,Math50,674031,22,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,904
+SDPO-SST,Math50,674031,23,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,905
+SDPO-SST,Math50,674031,24,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,906
+SDPO-SST,Math50,674031,25,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,907
+SDPO-SST,Math50,674031,26,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,908
+SDPO-SST,Math50,674031,27,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,909
+SDPO-SST,Math50,674031,28,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,910
+SDPO-SST,Math50,674031,29,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,911
+SDPO-SST,Math50,674031,30,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,913
+SDPO-SST,Math50,674031,31,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,915
+SDPO-SST,Math50,674031,32,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,916
+SDPO-SST,Math50,674031,33,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,917
+SDPO-SST,Math50,674031,34,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,918
+SDPO-SST,Math50,674031,35,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,919
+SDPO-SST,Math50,674031,36,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,920
+SDPO-SST,Math50,674031,37,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,921
+SDPO-SST,Math50,674031,38,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,922
+SDPO-SST,Math50,674031,39,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,923
+SDPO-SST,Math50,674031,40,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,925
+SDPO-SST,Math50,674031,41,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,927
+SDPO-SST,Math50,674031,42,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,928
+SDPO-SST,Math50,674031,43,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,929
+SDPO-SST,Math50,674031,44,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,930
+SDPO-SST,Math50,674031,45,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,931
+SDPO-SST,Math50,674031,46,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,932
+SDPO-SST,Math50,674031,47,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,933
+SDPO-SST,Math50,674031,48,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,934
+SDPO-SST,Math50,674031,49,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,935
+SDPO-SST,Math50,674031,50,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,937
+SDPO-SST,Science10,681999,1,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,858
+SDPO-SST,Science10,681999,2,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,859
+SDPO-SST,Science10,681999,3,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,860
+SDPO-SST,Science10,681999,4,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,861
+SDPO-SST,Science10,681999,5,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,862
+SDPO-SST,Science10,681999,6,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,863
+SDPO-SST,Science10,681999,7,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,864
+SDPO-SST,Science10,681999,8,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,865
+SDPO-SST,Science10,681999,9,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,866
+SDPO-SST,Science10,681999,10,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/science10_alignment_rerun_20261129/logs/sst_lr1e5-681999.out,868
+SDPO-SST,Science50,674031,1,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3312
+SDPO-SST,Science50,674031,2,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3313
+SDPO-SST,Science50,674031,3,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3314
+SDPO-SST,Science50,674031,4,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3315
+SDPO-SST,Science50,674031,5,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3316
+SDPO-SST,Science50,674031,6,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3317
+SDPO-SST,Science50,674031,7,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3318
+SDPO-SST,Science50,674031,8,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3319
+SDPO-SST,Science50,674031,9,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3320
+SDPO-SST,Science50,674031,10,0.2109375,0.0,1.0,0.2109375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3321
+SDPO-SST,Science50,674031,11,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3323
+SDPO-SST,Science50,674031,12,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3324
+SDPO-SST,Science50,674031,13,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3325
+SDPO-SST,Science50,674031,14,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3326
+SDPO-SST,Science50,674031,15,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3327
+SDPO-SST,Science50,674031,16,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3328
+SDPO-SST,Science50,674031,17,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3329
+SDPO-SST,Science50,674031,18,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3330
+SDPO-SST,Science50,674031,19,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3331
+SDPO-SST,Science50,674031,20,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3332
+SDPO-SST,Science50,674031,21,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3334
+SDPO-SST,Science50,674031,22,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3335
+SDPO-SST,Science50,674031,23,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3336
+SDPO-SST,Science50,674031,24,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3337
+SDPO-SST,Science50,674031,25,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3338
+SDPO-SST,Science50,674031,26,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3339
+SDPO-SST,Science50,674031,27,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3340
+SDPO-SST,Science50,674031,28,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3341
+SDPO-SST,Science50,674031,29,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3342
+SDPO-SST,Science50,674031,30,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3343
+SDPO-SST,Science50,674031,31,0.5234375,0.0,1.0,0.5234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3345
+SDPO-SST,Science50,674031,32,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3346
+SDPO-SST,Science50,674031,33,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3347
+SDPO-SST,Science50,674031,34,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3348
+SDPO-SST,Science50,674031,35,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3349
+SDPO-SST,Science50,674031,36,0.609375,0.0,1.0,0.609375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3350
+SDPO-SST,Science50,674031,37,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3351
+SDPO-SST,Science50,674031,38,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3352
+SDPO-SST,Science50,674031,39,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3353
+SDPO-SST,Science50,674031,40,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3354
+SDPO-SST,Science50,674031,41,0.5078125,0.0,1.0,0.5078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3356
+SDPO-SST,Science50,674031,42,0.171875,0.0,1.0,0.171875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3357
+SDPO-SST,Science50,674031,43,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3358
+SDPO-SST,Science50,674031,44,0.46875,0.0,1.0,0.46875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3359
+SDPO-SST,Science50,674031,45,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3360
+SDPO-SST,Science50,674031,46,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3361
+SDPO-SST,Science50,674031,47,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3362
+SDPO-SST,Science50,674031,48,0.4140625,0.0,1.0,0.4140625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3363
+SDPO-SST,Science50,674031,49,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3364
+SDPO-SST,Science50,674031,50,0.3125,0.0,1.0,0.3125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/logs/674031.out,3366
+TailAdamW SDPO,Math50,673997,1,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,891
+TailAdamW SDPO,Math50,673997,2,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,893
+TailAdamW SDPO,Math50,673997,3,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,895
+TailAdamW SDPO,Math50,673997,4,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,897
+TailAdamW SDPO,Math50,673997,5,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,899
+TailAdamW SDPO,Math50,673997,6,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,901
+TailAdamW SDPO,Math50,673997,7,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,903
+TailAdamW SDPO,Math50,673997,8,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,905
+TailAdamW SDPO,Math50,673997,9,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,907
+TailAdamW SDPO,Math50,673997,10,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1162
+TailAdamW SDPO,Math50,673997,11,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1164
+TailAdamW SDPO,Math50,673997,12,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1166
+TailAdamW SDPO,Math50,673997,13,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1168
+TailAdamW SDPO,Math50,673997,14,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1170
+TailAdamW SDPO,Math50,673997,15,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1172
+TailAdamW SDPO,Math50,673997,16,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1174
+TailAdamW SDPO,Math50,673997,17,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1176
+TailAdamW SDPO,Math50,673997,18,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1178
+TailAdamW SDPO,Math50,673997,19,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1180
+TailAdamW SDPO,Math50,673997,20,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1435
+TailAdamW SDPO,Math50,673997,21,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1437
+TailAdamW SDPO,Math50,673997,22,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1439
+TailAdamW SDPO,Math50,673997,23,0.0625,0.0,1.0,0.0625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1441
+TailAdamW SDPO,Math50,673997,24,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1443
+TailAdamW SDPO,Math50,673997,25,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1445
+TailAdamW SDPO,Math50,673997,26,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1447
+TailAdamW SDPO,Math50,673997,27,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1449
+TailAdamW SDPO,Math50,673997,28,0.0390625,0.0,1.0,0.0390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1451
+TailAdamW SDPO,Math50,673997,29,0.0546875,0.0,1.0,0.0546875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1453
+TailAdamW SDPO,Math50,673997,30,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1708
+TailAdamW SDPO,Math50,673997,31,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1710
+TailAdamW SDPO,Math50,673997,32,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1712
+TailAdamW SDPO,Math50,673997,33,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1714
+TailAdamW SDPO,Math50,673997,34,0.0546875,0.0,1.0,0.0546875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1716
+TailAdamW SDPO,Math50,673997,35,0.0546875,0.0,1.0,0.0546875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1718
+TailAdamW SDPO,Math50,673997,36,0.0703125,0.0,1.0,0.0703125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1720
+TailAdamW SDPO,Math50,673997,37,0.046875,0.0,1.0,0.046875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1722
+TailAdamW SDPO,Math50,673997,38,0.0546875,0.0,1.0,0.0546875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1724
+TailAdamW SDPO,Math50,673997,39,0.0546875,0.0,1.0,0.0546875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1726
+TailAdamW SDPO,Math50,673997,40,0.0859375,0.0,1.0,0.0859375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1981
+TailAdamW SDPO,Math50,673997,41,0.0625,0.0,1.0,0.0625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1983
+TailAdamW SDPO,Math50,673997,42,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1985
+TailAdamW SDPO,Math50,673997,43,0.0625,0.0,1.0,0.0625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1987
+TailAdamW SDPO,Math50,673997,44,0.1015625,0.0,1.0,0.1015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1989
+TailAdamW SDPO,Math50,673997,45,0.0859375,0.0,1.0,0.0859375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1991
+TailAdamW SDPO,Math50,673997,46,0.1015625,0.0,1.0,0.1015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1993
+TailAdamW SDPO,Math50,673997,47,0.1015625,0.0,1.0,0.1015625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1995
+TailAdamW SDPO,Math50,673997,48,0.03125,0.0,1.0,0.03125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1997
+TailAdamW SDPO,Math50,673997,49,0.09375,0.0,1.0,0.09375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,1999
+TailAdamW SDPO,Math50,673997,50,0.0859375,0.0,1.0,0.0859375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/logs/673997.out,2255
+TailAdamW SDPO,Science10,674056,1,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3544
+TailAdamW SDPO,Science10,674056,2,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3546
+TailAdamW SDPO,Science10,674056,3,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3548
+TailAdamW SDPO,Science10,674056,4,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3550
+TailAdamW SDPO,Science10,674056,5,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3552
+TailAdamW SDPO,Science10,674056,6,0.1953125,0.0,1.0,0.1953125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3554
+TailAdamW SDPO,Science10,674056,7,0.2578125,0.0,1.0,0.2578125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3556
+TailAdamW SDPO,Science10,674056,8,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3558
+TailAdamW SDPO,Science10,674056,9,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3560
+TailAdamW SDPO,Science10,674056,10,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/logs/674056.out,3816
+TailAdamW SDPO,Science50,674752,1,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,875
+TailAdamW SDPO,Science50,674752,2,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,877
+TailAdamW SDPO,Science50,674752,3,0.1640625,0.0,1.0,0.1640625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,879
+TailAdamW SDPO,Science50,674752,4,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,881
+TailAdamW SDPO,Science50,674752,5,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,883
+TailAdamW SDPO,Science50,674752,6,0.2265625,0.0,1.0,0.2265625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,885
+TailAdamW SDPO,Science50,674752,7,0.140625,0.0,1.0,0.140625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,887
+TailAdamW SDPO,Science50,674752,8,0.171875,0.0,1.0,0.171875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,889
+TailAdamW SDPO,Science50,674752,9,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,891
+TailAdamW SDPO,Science50,674752,10,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1146
+TailAdamW SDPO,Science50,674752,11,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1148
+TailAdamW SDPO,Science50,674752,12,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1150
+TailAdamW SDPO,Science50,674752,13,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1152
+TailAdamW SDPO,Science50,674752,14,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1154
+TailAdamW SDPO,Science50,674752,15,0.1484375,0.0,1.0,0.1484375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1156
+TailAdamW SDPO,Science50,674752,16,0.15625,0.0,1.0,0.15625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1158
+TailAdamW SDPO,Science50,674752,17,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1160
+TailAdamW SDPO,Science50,674752,18,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1162
+TailAdamW SDPO,Science50,674752,19,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1164
+TailAdamW SDPO,Science50,674752,20,0.203125,0.0,1.0,0.203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1419
+TailAdamW SDPO,Science50,674752,21,0.25,0.0,1.0,0.25,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1421
+TailAdamW SDPO,Science50,674752,22,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1423
+TailAdamW SDPO,Science50,674752,23,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1425
+TailAdamW SDPO,Science50,674752,24,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1427
+TailAdamW SDPO,Science50,674752,25,0.265625,0.0,1.0,0.265625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1429
+TailAdamW SDPO,Science50,674752,26,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1431
+TailAdamW SDPO,Science50,674752,27,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1433
+TailAdamW SDPO,Science50,674752,28,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1435
+TailAdamW SDPO,Science50,674752,29,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1437
+TailAdamW SDPO,Science50,674752,30,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1692
+TailAdamW SDPO,Science50,674752,31,0.4765625,0.0,1.0,0.4765625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1694
+TailAdamW SDPO,Science50,674752,32,0.28125,0.0,1.0,0.28125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1696
+TailAdamW SDPO,Science50,674752,33,0.375,0.0,1.0,0.375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1698
+TailAdamW SDPO,Science50,674752,34,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1700
+TailAdamW SDPO,Science50,674752,35,0.4765625,0.0,1.0,0.4765625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1702
+TailAdamW SDPO,Science50,674752,36,0.5703125,0.0,1.0,0.5703125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1704
+TailAdamW SDPO,Science50,674752,37,0.296875,0.0,1.0,0.296875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1706
+TailAdamW SDPO,Science50,674752,38,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1708
+TailAdamW SDPO,Science50,674752,39,0.2421875,0.0,1.0,0.2421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1710
+TailAdamW SDPO,Science50,674752,40,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1965
+TailAdamW SDPO,Science50,674752,41,0.5390625,0.0,1.0,0.5390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1967
+TailAdamW SDPO,Science50,674752,42,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1969
+TailAdamW SDPO,Science50,674752,43,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1971
+TailAdamW SDPO,Science50,674752,44,0.5078125,0.0,1.0,0.5078125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1973
+TailAdamW SDPO,Science50,674752,45,0.5234375,0.0,1.0,0.5234375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1975
+TailAdamW SDPO,Science50,674752,46,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1977
+TailAdamW SDPO,Science50,674752,47,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1979
+TailAdamW SDPO,Science50,674752,48,0.5390625,0.0,1.0,0.5390625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1981
+TailAdamW SDPO,Science50,674752,49,0.65625,0.0,1.0,0.65625,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,1983
+TailAdamW SDPO,Science50,674752,50,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-05,/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/resume-science-673997/logs/674752.out,2239
+RLCSD,Math50,737688,1,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,876
+RLCSD,Math50,737688,2,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,879
+RLCSD,Math50,737688,3,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,880
+RLCSD,Math50,737688,4,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,881
+RLCSD,Math50,737688,5,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,882
+RLCSD,Math50,737688,6,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,883
+RLCSD,Math50,737688,7,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,884
+RLCSD,Math50,737688,8,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,885
+RLCSD,Math50,737688,9,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,886
+RLCSD,Math50,737688,10,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,887
+RLCSD,Math50,737688,11,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,888
+RLCSD,Math50,737688,12,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,889
+RLCSD,Math50,737688,13,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,890
+RLCSD,Math50,737688,14,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,891
+RLCSD,Math50,737688,15,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,892
+RLCSD,Math50,737688,16,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,893
+RLCSD,Math50,737688,17,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,894
+RLCSD,Math50,737688,18,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,895
+RLCSD,Math50,737688,19,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,896
+RLCSD,Math50,737688,20,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,897
+RLCSD,Math50,737688,21,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,898
+RLCSD,Math50,737688,22,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,899
+RLCSD,Math50,737688,23,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,900
+RLCSD,Math50,737688,24,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,901
+RLCSD,Math50,737688,25,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,902
+RLCSD,Math50,737688,26,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,903
+RLCSD,Math50,737688,27,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,904
+RLCSD,Math50,737688,28,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,905
+RLCSD,Math50,737688,29,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,906
+RLCSD,Math50,737688,30,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,907
+RLCSD,Math50,737688,31,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,908
+RLCSD,Math50,737688,32,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,909
+RLCSD,Math50,737688,33,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,910
+RLCSD,Math50,737688,34,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,911
+RLCSD,Math50,737688,35,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,912
+RLCSD,Math50,737688,36,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,913
+RLCSD,Math50,737688,37,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,914
+RLCSD,Math50,737688,38,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,915
+RLCSD,Math50,737688,39,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,916
+RLCSD,Math50,737688,40,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,917
+RLCSD,Math50,737688,41,0.015625,0.0,1.0,0.015625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,918
+RLCSD,Math50,737688,42,0.0234375,0.0,1.0,0.0234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,919
+RLCSD,Math50,737688,43,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,920
+RLCSD,Math50,737688,44,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,921
+RLCSD,Math50,737688,45,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,922
+RLCSD,Math50,737688,46,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,923
+RLCSD,Math50,737688,47,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,924
+RLCSD,Math50,737688,48,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,925
+RLCSD,Math50,737688,49,0.0078125,0.0,1.0,0.0078125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,926
+RLCSD,Math50,737688,50,0.0,0.0,0.0,0.0,0.0,0.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,928
+RLCSD,Science10,737688,1,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3322
+RLCSD,Science10,737688,2,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3325
+RLCSD,Science10,737688,3,0.1796875,0.0,1.0,0.1796875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3326
+RLCSD,Science10,737688,4,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3327
+RLCSD,Science10,737688,5,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3328
+RLCSD,Science10,737688,6,0.1796875,0.0,1.0,0.1796875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3329
+RLCSD,Science10,737688,7,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3330
+RLCSD,Science10,737688,8,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3331
+RLCSD,Science10,737688,9,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3332
+RLCSD,Science10,737688,10,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3334
+RLCSD,Science50,737688,1,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3322
+RLCSD,Science50,737688,2,0.328125,0.0,1.0,0.328125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3325
+RLCSD,Science50,737688,3,0.1796875,0.0,1.0,0.1796875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3326
+RLCSD,Science50,737688,4,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3327
+RLCSD,Science50,737688,5,0.2890625,0.0,1.0,0.2890625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3328
+RLCSD,Science50,737688,6,0.1796875,0.0,1.0,0.1796875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3329
+RLCSD,Science50,737688,7,0.234375,0.0,1.0,0.234375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3330
+RLCSD,Science50,737688,8,0.3046875,0.0,1.0,0.3046875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3331
+RLCSD,Science50,737688,9,0.390625,0.0,1.0,0.390625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3332
+RLCSD,Science50,737688,10,0.21875,0.0,1.0,0.21875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3334
+RLCSD,Science50,737688,11,0.3359375,0.0,1.0,0.3359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3335
+RLCSD,Science50,737688,12,0.4375,0.0,1.0,0.4375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3336
+RLCSD,Science50,737688,13,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3337
+RLCSD,Science50,737688,14,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3338
+RLCSD,Science50,737688,15,0.2734375,0.0,1.0,0.2734375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3339
+RLCSD,Science50,737688,16,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3340
+RLCSD,Science50,737688,17,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3341
+RLCSD,Science50,737688,18,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3342
+RLCSD,Science50,737688,19,0.3671875,0.0,1.0,0.3671875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3343
+RLCSD,Science50,737688,20,0.421875,0.0,1.0,0.421875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3344
+RLCSD,Science50,737688,21,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3345
+RLCSD,Science50,737688,22,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3346
+RLCSD,Science50,737688,23,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3347
+RLCSD,Science50,737688,24,0.515625,0.0,1.0,0.515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3348
+RLCSD,Science50,737688,25,0.359375,0.0,1.0,0.359375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3349
+RLCSD,Science50,737688,26,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3350
+RLCSD,Science50,737688,27,0.34375,0.0,1.0,0.34375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3351
+RLCSD,Science50,737688,28,0.3828125,0.0,1.0,0.3828125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3352
+RLCSD,Science50,737688,29,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3353
+RLCSD,Science50,737688,30,0.3203125,0.0,1.0,0.3203125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3354
+RLCSD,Science50,737688,31,0.546875,0.0,1.0,0.546875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3355
+RLCSD,Science50,737688,32,0.3515625,0.0,1.0,0.3515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3356
+RLCSD,Science50,737688,33,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3357
+RLCSD,Science50,737688,34,0.5,0.0,1.0,0.5,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3358
+RLCSD,Science50,737688,35,0.4296875,0.0,1.0,0.4296875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3359
+RLCSD,Science50,737688,36,0.6953125,0.0,1.0,0.6953125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3360
+RLCSD,Science50,737688,37,0.453125,0.0,1.0,0.453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3361
+RLCSD,Science50,737688,38,0.515625,0.0,1.0,0.515625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3362
+RLCSD,Science50,737688,39,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3363
+RLCSD,Science50,737688,40,0.484375,0.0,1.0,0.484375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3364
+RLCSD,Science50,737688,41,0.609375,0.0,1.0,0.609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3365
+RLCSD,Science50,737688,42,0.40625,0.0,1.0,0.40625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3366
+RLCSD,Science50,737688,43,0.484375,0.0,1.0,0.484375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3367
+RLCSD,Science50,737688,44,0.625,0.0,1.0,0.625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3368
+RLCSD,Science50,737688,45,0.4453125,0.0,1.0,0.4453125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3369
+RLCSD,Science50,737688,46,0.4609375,0.0,1.0,0.4609375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3370
+RLCSD,Science50,737688,47,0.3984375,0.0,1.0,0.3984375,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3371
+RLCSD,Science50,737688,48,0.5703125,0.0,1.0,0.5703125,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3372
+RLCSD,Science50,737688,49,0.7265625,0.0,1.0,0.7265625,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3373
+RLCSD,Science50,737688,50,0.46875,0.0,1.0,0.46875,0.0,1.0,,,1e-06,/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/logs/rlcsd-cl-lr1e6-737688.out,3375
+Seq-reward SDPO,Math50,678254,1,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.001031713129691525,0.0010317131160491044,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,875
+Seq-reward SDPO,Math50,678254,2,0.0,0.0,0.0,0.0,0.0,0.0,-0.00045837008121907274,0.00045837008008220437,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,878
+Seq-reward SDPO,Math50,678254,3,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0009758011991607418,0.0009758012272413907,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,879
+Seq-reward SDPO,Math50,678254,4,0.0,0.0,0.0,0.0,0.0,0.0,-0.00048702136859901657,0.0004870213690537639,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,880
+Seq-reward SDPO,Math50,678254,5,0.0,0.0,0.0,0.0,0.0,0.0,-0.0004907108267389049,0.0004907108284442074,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,881
+Seq-reward SDPO,Math50,678254,6,0.0,0.0,0.0,0.0,0.0,0.0,-0.00041173439137764944,0.00041173439115027577,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,882
+Seq-reward SDPO,Math50,678254,7,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.001183183449597891,0.0011831834494842042,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,883
+Seq-reward SDPO,Math50,678254,8,0.0,0.0,0.0,0.0,0.0,0.0,-0.00043911370732985233,0.00043911370653404447,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,884
+Seq-reward SDPO,Math50,678254,9,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0011279422684538076,0.0011279422686811813,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,885
+Seq-reward SDPO,Math50,678254,10,0.0,0.0,0.0,0.0,0.0,0.0,-0.0004543349466530344,0.00045433494460667134,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,886
+Seq-reward SDPO,Math50,678254,11,0.0234375,0.0,1.0,0.0234375,0.0,1.0,-0.0022497995049661768,0.002249799506103045,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,887
+Seq-reward SDPO,Math50,678254,12,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0009691141918892754,0.000969114191434528,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,888
+Seq-reward SDPO,Math50,678254,13,0.0,0.0,0.0,0.0,0.0,0.0,-0.00039195710792228056,0.00039195710724015953,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,889
+Seq-reward SDPO,Math50,678254,14,0.0,0.0,0.0,0.0,0.0,0.0,-0.00045300880469767435,0.00045300880503873486,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,890
+Seq-reward SDPO,Math50,678254,15,0.0,0.0,0.0,0.0,0.0,0.0,-0.00039423069245003717,0.00039423069233635033,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,891
+Seq-reward SDPO,Math50,678254,16,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0014999022596384748,0.0014999022616848379,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,892
+Seq-reward SDPO,Math50,678254,17,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0008174992980229945,0.0008174993064358205,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,893
+Seq-reward SDPO,Math50,678254,18,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0008844415337989631,0.0008844415474413836,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,894
+Seq-reward SDPO,Math50,678254,19,0.0,0.0,0.0,0.0,0.0,0.0,-0.0004620530875172335,0.00046205308728985983,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,895
+Seq-reward SDPO,Math50,678254,20,0.0,0.0,0.0,0.0,0.0,0.0,-0.0010937888666830986,0.0010937888525859307,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,896
+Seq-reward SDPO,Math50,678254,21,0.0,0.0,0.0,0.0,0.0,0.0,-0.0006793312655872796,0.0006793312662694007,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,897
+Seq-reward SDPO,Math50,678254,22,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0009066993510487009,0.0009066993501392062,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,898
+Seq-reward SDPO,Math50,678254,23,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0010062530734558095,0.0010062530620871257,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,899
+Seq-reward SDPO,Math50,678254,24,0.0234375,0.0,1.0,0.0234375,0.0,1.0,-0.0016707764431203032,0.001670776413106978,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,900
+Seq-reward SDPO,Math50,678254,25,0.0,0.0,0.0,0.0,0.0,0.0,-0.0006467984895834888,0.0006467984873097521,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,901
+Seq-reward SDPO,Math50,678254,26,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0013543554787247558,0.0013543554791795032,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,902
+Seq-reward SDPO,Math50,678254,27,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0011737963544646846,0.001173796342186506,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,903
+Seq-reward SDPO,Math50,678254,28,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0011789968231141756,0.00117899682152256,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,904
+Seq-reward SDPO,Math50,678254,29,0.0234375,0.0,1.0,0.0234375,0.0,1.0,-0.0020679745176721553,0.0020679745169900343,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,905
+Seq-reward SDPO,Math50,678254,30,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0010275005168978169,0.001027500518148372,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,906
+Seq-reward SDPO,Math50,678254,31,0.015625,0.0,1.0,0.015625,0.0,1.0,-0.0012906973096278307,0.0012906972959854102,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,907
+Seq-reward SDPO,Math50,678254,32,0.0,0.0,0.0,0.0,0.0,0.0,-0.0005597667668553186,0.0005597667668553186,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,908
+Seq-reward SDPO,Math50,678254,33,0.0,0.0,0.0,0.0,0.0,0.0,-0.0004392018713588186,0.000439201873177808,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,909
+Seq-reward SDPO,Math50,678254,34,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0008933574088132445,0.000893357408472184,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,910
+Seq-reward SDPO,Math50,678254,35,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0008285015431965803,0.0008285015435376408,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,911
+Seq-reward SDPO,Math50,678254,36,0.015625,0.0,1.0,0.015625,0.0,1.0,-0.0017246261775198946,0.0017246261763830262,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,912
+Seq-reward SDPO,Math50,678254,37,0.0,0.0,0.0,0.0,0.0,0.0,-0.00045383041162949667,0.00045383041072000196,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,913
+Seq-reward SDPO,Math50,678254,38,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0008306450981763192,0.0008306450993131875,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,914
+Seq-reward SDPO,Math50,678254,39,0.0,0.0,0.0,0.0,0.0,0.0,-0.00047523120099413063,0.00047523120190362533,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,915
+Seq-reward SDPO,Math50,678254,40,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.000984755941090043,0.000984755939725801,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,916
+Seq-reward SDPO,Math50,678254,41,0.0390625,0.0,1.0,0.0390625,0.0,1.0,-0.0027997901031540096,0.002799790161589044,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,917
+Seq-reward SDPO,Math50,678254,42,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0009579385481970348,0.0009579385513802663,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,918
+Seq-reward SDPO,Math50,678254,43,0.0,0.0,0.0,0.0,0.0,0.0,-0.0004676650737565069,0.0004676650728470122,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,919
+Seq-reward SDPO,Math50,678254,44,0.0,0.0,0.0,0.0,0.0,0.0,-0.0005214671581370567,0.0005214671600697329,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,920
+Seq-reward SDPO,Math50,678254,45,0.0,0.0,0.0,0.0,0.0,0.0,-0.000529386978655566,0.000529386976609203,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,921
+Seq-reward SDPO,Math50,678254,46,0.0,0.0,0.0,0.0,0.0,0.0,-0.0005130514346092241,0.0005130514327902347,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,922
+Seq-reward SDPO,Math50,678254,47,0.0,0.0,0.0,0.0,0.0,0.0,-0.0006066752828246536,0.0006066752819151588,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,923
+Seq-reward SDPO,Math50,678254,48,0.0,0.0,0.0,0.0,0.0,0.0,-0.0005016283728309645,0.0005016283705572278,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,924
+Seq-reward SDPO,Math50,678254,49,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0009087696133747158,0.0009087696138294632,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,925
+Seq-reward SDPO,Math50,678254,50,0.0078125,0.0,1.0,0.0078125,0.0,1.0,-0.0008960115936815782,0.000896011596637436,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,927
+Seq-reward SDPO,Science10,684019,1,0.2890625,0.0,1.0,0.2890625,0.0,1.0,-0.01453127950662747,0.01453127947752364,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,856
+Seq-reward SDPO,Science10,684019,2,0.3359375,0.0,1.0,0.3359375,0.0,1.0,-0.01699443598772632,0.016994436053209938,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,859
+Seq-reward SDPO,Science10,684019,3,0.2421875,0.0,1.0,0.2421875,0.0,1.0,-0.013519963133148849,0.013519963118596934,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,860
+Seq-reward SDPO,Science10,684019,4,0.3515625,0.0,1.0,0.3515625,0.0,1.0,-0.016204308536543977,0.016204308427404612,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,861
+Seq-reward SDPO,Science10,684019,5,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.01262892602244392,0.01262892605154775,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,862
+Seq-reward SDPO,Science10,684019,6,0.171875,0.0,1.0,0.171875,0.0,1.0,-0.007228119175124448,0.007228119116916787,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,863
+Seq-reward SDPO,Science10,684019,7,0.2109375,0.0,1.0,0.2109375,0.0,1.0,-0.011508237730595283,0.01150823789066635,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,864
+Seq-reward SDPO,Science10,684019,8,0.2734375,0.0,1.0,0.2734375,0.0,1.0,-0.015013051321147941,0.015013051117421128,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,865
+Seq-reward SDPO,Science10,684019,9,0.359375,0.0,1.0,0.359375,0.0,1.0,-0.01936646021931665,0.01936646024842048,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,866
+Seq-reward SDPO,Science10,684019,10,0.1796875,0.0,1.0,0.1796875,0.0,1.0,-0.008312685604323633,0.008312685560667887,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_science10_20261203/logs/684019.out,868
+Seq-reward SDPO,Science50,678254,1,0.3203125,0.0,1.0,0.3203125,0.0,1.0,-0.01442894121282734,0.014428941198275425,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4805
+Seq-reward SDPO,Science50,678254,2,0.328125,0.0,1.0,0.328125,0.0,1.0,-0.015772267965076026,0.01577226800873177,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4808
+Seq-reward SDPO,Science50,678254,3,0.2265625,0.0,1.0,0.2265625,0.0,1.0,-0.013216745617683046,0.013216745370300487,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4809
+Seq-reward SDPO,Science50,678254,4,0.3515625,0.0,1.0,0.3515625,0.0,1.0,-0.018859274932765402,0.018859274408896454,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4810
+Seq-reward SDPO,Science50,678254,5,0.2890625,0.0,1.0,0.2890625,0.0,1.0,-0.011978014656051528,0.011978014539636206,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4811
+Seq-reward SDPO,Science50,678254,6,0.1875,0.0,1.0,0.1875,0.0,1.0,-0.008281668262497988,0.008281668204290327,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4812
+Seq-reward SDPO,Science50,678254,7,0.1953125,0.0,1.0,0.1953125,0.0,1.0,-0.013240927146398462,0.0132409272773657,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4813
+Seq-reward SDPO,Science50,678254,8,0.2734375,0.0,1.0,0.2734375,0.0,1.0,-0.014389444681000896,0.014389444695552811,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4814
+Seq-reward SDPO,Science50,678254,9,0.375,0.0,1.0,0.375,0.0,1.0,-0.019591428979765624,0.01959142892883392,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4815
+Seq-reward SDPO,Science50,678254,10,0.171875,0.0,1.0,0.171875,0.0,1.0,-0.007854480754758697,0.007854480820242316,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4816
+Seq-reward SDPO,Science50,678254,11,0.3359375,0.0,1.0,0.3359375,0.0,1.0,-0.014765636820811778,0.014765636857191566,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4817
+Seq-reward SDPO,Science50,678254,12,0.34375,0.0,1.0,0.34375,0.0,1.0,-0.015669004591472913,0.015669004678784404,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4818
+Seq-reward SDPO,Science50,678254,13,0.3828125,0.0,1.0,0.3828125,0.0,1.0,-0.02196476522658486,0.021964765270240605,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4819
+Seq-reward SDPO,Science50,678254,14,0.40625,0.0,1.0,0.40625,0.0,1.0,-0.01698442744964268,0.016984427289571613,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4820
+Seq-reward SDPO,Science50,678254,15,0.1640625,0.0,1.0,0.1640625,0.0,1.0,-0.009016296411573421,0.009016296615300234,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4821
+Seq-reward SDPO,Science50,678254,16,0.2265625,0.0,1.0,0.2265625,0.0,1.0,-0.012772562338795979,0.012772562360623851,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4822
+Seq-reward SDPO,Science50,678254,17,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.013961265423859004,0.013961265452962834,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4823
+Seq-reward SDPO,Science50,678254,18,0.375,0.0,1.0,0.375,0.0,1.0,-0.014635941995948087,0.01463594211236341,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4824
+Seq-reward SDPO,Science50,678254,19,0.3515625,0.0,1.0,0.3515625,0.0,1.0,-0.020098917579161935,0.020098917477298528,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4825
+Seq-reward SDPO,Science50,678254,20,0.25,0.0,1.0,0.25,0.0,1.0,-0.01325560692930594,0.013255607220344245,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4826
+Seq-reward SDPO,Science50,678254,21,0.2421875,0.0,1.0,0.2421875,0.0,1.0,-0.01167196687310934,0.01167196684400551,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4827
+Seq-reward SDPO,Science50,678254,22,0.359375,0.0,1.0,0.359375,0.0,1.0,-0.015966230115736835,0.01596623015939258,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4828
+Seq-reward SDPO,Science50,678254,23,0.28125,0.0,1.0,0.28125,0.0,1.0,-0.016426932925242,0.016426932939793915,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4829
+Seq-reward SDPO,Science50,678254,24,0.2421875,0.0,1.0,0.2421875,0.0,1.0,-0.011338563192111906,0.01133856327214744,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4830
+Seq-reward SDPO,Science50,678254,25,0.2734375,0.0,1.0,0.2734375,0.0,1.0,-0.01194154850236373,0.011941548553295434,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4831
+Seq-reward SDPO,Science50,678254,26,0.2890625,0.0,1.0,0.2890625,0.0,1.0,-0.013439815411402378,0.013439815382298548,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4832
+Seq-reward SDPO,Science50,678254,27,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.01170945329067763,0.011709453334333375,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4833
+Seq-reward SDPO,Science50,678254,28,0.2578125,0.0,1.0,0.2578125,0.0,1.0,-0.013749971498327795,0.013749971338256728,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4834
+Seq-reward SDPO,Science50,678254,29,0.296875,0.0,1.0,0.296875,0.0,1.0,-0.010780404933029786,0.01078040501306532,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4835
+Seq-reward SDPO,Science50,678254,30,0.21875,0.0,1.0,0.21875,0.0,1.0,-0.011021215890650637,0.011021215861546807,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4836
+Seq-reward SDPO,Science50,678254,31,0.4140625,0.0,1.0,0.4140625,0.0,1.0,-0.018755672725092154,0.0187556725286413,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4837
+Seq-reward SDPO,Science50,678254,32,0.265625,0.0,1.0,0.265625,0.0,1.0,-0.015255494450684637,0.015255494465236552,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4838
+Seq-reward SDPO,Science50,678254,33,0.2265625,0.0,1.0,0.2265625,0.0,1.0,-0.010657929771696217,0.010657929757144302,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4839
+Seq-reward SDPO,Science50,678254,34,0.25,0.0,1.0,0.25,0.0,1.0,-0.014975569618400186,0.01497556951653678,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4840
+Seq-reward SDPO,Science50,678254,35,0.3046875,0.0,1.0,0.3046875,0.0,1.0,-0.011802844179328531,0.011802844193880446,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4841
+Seq-reward SDPO,Science50,678254,36,0.4140625,0.0,1.0,0.4140625,0.0,1.0,-0.015278331804438494,0.015278331833542325,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4842
+Seq-reward SDPO,Science50,678254,37,0.234375,0.0,1.0,0.234375,0.0,1.0,-0.009593349182978272,0.009593349263013806,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4843
+Seq-reward SDPO,Science50,678254,38,0.3359375,0.0,1.0,0.3359375,0.0,1.0,-0.013563295433414169,0.01356329539703438,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4844
+Seq-reward SDPO,Science50,678254,39,0.1640625,0.0,1.0,0.1640625,0.0,1.0,-0.008767960986006074,0.00876796105876565,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4845
+Seq-reward SDPO,Science50,678254,40,0.34375,0.0,1.0,0.34375,0.0,1.0,-0.014956708168028854,0.014956708153476939,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4846
+Seq-reward SDPO,Science50,678254,41,0.2265625,0.0,1.0,0.2265625,0.0,1.0,-0.012168930057669058,0.01216893014498055,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4847
+Seq-reward SDPO,Science50,678254,42,0.0625,0.0,1.0,0.0625,0.0,1.0,-0.0015812501806067303,0.001581250166054815,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4848
+Seq-reward SDPO,Science50,678254,43,0.1796875,0.0,1.0,0.1796875,0.0,1.0,-0.009552860603434965,0.009552860530675389,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4849
+Seq-reward SDPO,Science50,678254,44,0.328125,0.0,1.0,0.328125,0.0,1.0,-0.014299674978246912,0.01429967513831798,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4850
+Seq-reward SDPO,Science50,678254,45,0.2578125,0.0,1.0,0.2578125,0.0,1.0,-0.007762210312648676,0.00776221021078527,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4851
+Seq-reward SDPO,Science50,678254,46,0.1796875,0.0,1.0,0.1796875,0.0,1.0,-0.007259392587002367,0.007259392659761943,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4852
+Seq-reward SDPO,Science50,678254,47,0.125,0.0,1.0,0.125,0.0,1.0,-0.006187498394865543,0.006187498445797246,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4853
+Seq-reward SDPO,Science50,678254,48,0.171875,0.0,1.0,0.171875,0.0,1.0,-0.004899810301139951,0.004899810337519739,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4854
+Seq-reward SDPO,Science50,678254,49,0.34375,0.0,1.0,0.34375,0.0,1.0,-0.014781293415580876,0.014781293328269385,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4855
+Seq-reward SDPO,Science50,678254,50,0.125,0.0,1.0,0.125,0.0,1.0,-0.0053499817731790245,0.005349981845938601,1e-06,/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/logs/678254.out,4857

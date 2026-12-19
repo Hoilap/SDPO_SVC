@@ -1,0 +1,19 @@
+{
+  "paths": {
+    "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+    "668499": "/share/home/dengkn/SDPO_SVC/outputs/r_free_compare_20261128/668499/fp32_projections",
+    "668980-50": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+    "669355-50": "/share/home/dengkn/SDPO_SVC/outputs/r_free_compare_20261128/669355-50/fp32_projections"
+  },
+  "ranks": [
+    1,
+    8,
+    32,
+    64
+  ],
+  "reference": "Qwen3-4B-Instruct-2507",
+  "matrix_count": 252,
+  "checkpoint_dtype": "FP32",
+  "input_subtraction_dtype": "FP64",
+  "solver": "FP64 smaller Gram eigensolver"
+}

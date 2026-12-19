@@ -1,0 +1,8 @@
+{
+  "experiment_id": "two_sdpo_experiments_20261116",
+  "method": "sdpo",
+  "config_key": "unspecified",
+  "source_path": "outputs/two_sdpo_experiments_20261116",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

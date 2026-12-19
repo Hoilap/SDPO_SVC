@@ -1,0 +1,13 @@
+{
+  "preflight_job": "588395",
+  "previous_preflight": "579947",
+  "reason": "Fix rollout seed default lookup; synchronize Slurm and Ray CPU budgets to16",
+  "training_jobs": [
+    "579948",
+    "579949",
+    "579950"
+  ],
+  "training_cpus": 16,
+  "preflight_cpus": 2,
+  "dependencies_updated": true
+}

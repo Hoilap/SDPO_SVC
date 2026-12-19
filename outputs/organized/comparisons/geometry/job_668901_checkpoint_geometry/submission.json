@@ -1,0 +1,13 @@
+{
+  "training_job_id": 668901,
+  "training_state": "FAILED",
+  "failure": "The Math evaluation script rejected --max-response-length 8192 after the step-50 model export.",
+  "checkpoint_save_steps": [10, 20, 30, 40, 50],
+  "actor_shards_per_checkpoint": 4,
+  "analysis_job_id": 673941,
+  "partition": "x86_64",
+  "remote_output": "/share/home/dengkn/SDPO_SVC/outputs/job_668901_checkpoint_geometry",
+  "base_cache": "/share/home/dengkn/SDPO_SVC/outputs/weight_geometry_cache/Qwen3-4B-Instruct-2507-r64-fp64",
+  "basis": "top-64 left singular vectors of full weights",
+  "checkpoint_precision": "Original FP32 FSDP actor parameters"
+}

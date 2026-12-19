@@ -1,0 +1,17 @@
+{
+  "bf16_job": 680418,
+  "fp32_job": 680419,
+  "postprocess_job": 680437,
+  "status": "completed and verified",
+  "scope": "Math cumulative delta relative to initial base; k=floor(.99*min(m,n))",
+  "checkpoints": [
+    "668980-50",
+    "669355-10"
+  ],
+  "hf_job": 680436,
+  "replaced_jobs": [
+    680418,
+    680420
+  ],
+  "replacement_reason": "668980 HF export is F32; previous dtype assertion correctly rejected BF16 assumption"
+}

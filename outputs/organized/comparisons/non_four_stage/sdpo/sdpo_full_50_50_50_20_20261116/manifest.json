@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo_full_50_50_50_20_20261116",
+  "method": "sdpo",
+  "config_key": "unspecified",
+  "source_path": "outputs/sdpo_full_50_50_50_20_20261116",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

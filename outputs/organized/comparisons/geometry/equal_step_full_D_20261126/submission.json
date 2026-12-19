@@ -1,0 +1,11 @@
+{
+  "validation_job": 678980,
+  "analysis_job": 678981,
+  "postprocess_job": 678982,
+  "full_A_job": 678818,
+  "full_A_postprocess_job": 678979,
+  "status": "complete_verified_locally",
+  "models": 10,
+  "informative_matrices": 1080,
+  "structural_zero_matrices": 1440
+}

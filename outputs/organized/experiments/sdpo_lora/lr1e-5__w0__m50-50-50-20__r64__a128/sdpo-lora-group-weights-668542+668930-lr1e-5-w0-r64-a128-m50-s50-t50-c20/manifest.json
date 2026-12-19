@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-lora-group-weights-668542+668930-lr1e-5-w0-r64-a128-m50-s50-t50-c20",
+  "method": "sdpo_lora",
+  "config_key": "lr1e-5__w0__m50-50-50-20__r64__a128",
+  "source_path": "outputs/four_stage/sdpo-lora-group-weights-668542+668930-lr1e-5-w0-r64-a128-m50-s50-t50-c20",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

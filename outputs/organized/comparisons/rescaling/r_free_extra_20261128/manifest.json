@@ -1,0 +1,33 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "protection": 0.99,
+  "scope": "Math cumulative updates relative to fixed initial base; sigma-entropy R_free with full rectangular free space",
+  "models": [
+    {
+      "checkpoint": "668980-50",
+      "method": "Dense JS SDPO 1e-5",
+      "step": 50,
+      "actor": null,
+      "fp32_status": "existing HF export is FP32; original actor shards not required",
+      "hf": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+      "hf_precision": "FP32",
+      "precisions": [
+        "FP32"
+      ]
+    },
+    {
+      "checkpoint": "669355-10",
+      "method": "Dense JS SDPO 1e-6",
+      "step": 10,
+      "bf16": "/share/home/dengkn/SDPO_SVC/outputs/math_669355_geometry_20261125/exports/step-10-raw",
+      "actor": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/math/global_step_10/actor",
+      "fp32_status": "original four FP32 actor shards available",
+      "hf": "/share/home/dengkn/SDPO_SVC/outputs/math_669355_geometry_20261125/exports/step-10-raw",
+      "hf_precision": "BF16",
+      "precisions": [
+        "FP32",
+        "BF16"
+      ]
+    }
+  ]
+}

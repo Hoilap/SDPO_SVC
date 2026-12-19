@@ -1,0 +1,54 @@
+{
+  "original_jobs": [
+    579948,
+    579949,
+    579950
+  ],
+  "sdpo_svc": {
+    "job_id": 588594,
+    "state": "COMPLETED",
+    "reason": "Resources",
+    "exit_code": "0:0",
+    "elapsed": "05:14:44"
+  },
+  "sdpo": {
+    "job_id": 588595,
+    "state": "RUNNING",
+    "reason": "Dependency",
+    "dependency": "afterany:588594",
+    "stage": "code",
+    "latest_step": 61,
+    "total_steps": 93
+  },
+  "freed_bytes": 141757810130,
+  "preflight": "PASSED: frozen source, input file stats, model shard headers, identical Science training commands, 64MiB write/fsync",
+  "settings": "A-group warmup=0; 93 updates/stage; 4GPU/16CPU; shared completed raw Science for strict paired SVC; final checkpoint only, removed after successful HF export",
+  "remote_root": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105",
+  "code_validation": [
+    "py_compile",
+    "bash -n",
+    "mock orchestration: both arms and SVC previous-model chain",
+    "git diff --check"
+  ],
+  "resource_blocker": {
+    "job_id": 588590,
+    "user": "root",
+    "name": "admin-vram-hold",
+    "gpus": 7,
+    "node": "5500-node07"
+  },
+  "cpu_constraints_verified": {
+    "NumCPUs": 16,
+    "CPUsPerTask": 16,
+    "MinCPUsNode": 16
+  },
+  "diagnostics_20261106": {
+    "svc_tool_code": "all test scores zero, incorrect_format=1.0 across sources; inspected outputs empty",
+    "svc_tool_training_step93": {
+      "entropy": 0,
+      "mean_response_tokens": 1,
+      "mean_reward": 0
+    },
+    "interpretation": "Collapse already present during Tool training before Tool boundary SVC; causal role of calibration unproven"
+  }
+}

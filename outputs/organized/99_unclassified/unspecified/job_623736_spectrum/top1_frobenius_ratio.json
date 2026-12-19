@@ -1,0 +1,24 @@
+{
+  "definition": "Per matrix, retain the largest ceil(rank_slots * 0.01) singular values. R is sqrt(pooled retained squared singular values / pooled total squared singular values). Computed as sqrt(1 - bottom99_energy_fraction).",
+  "matrix_count": 252,
+  "results": [
+    {
+      "experiment": "Dense JS",
+      "top1_energy_pct": 24.30294621791661,
+      "R_Top1": 0.49298018436765395,
+      "R_Top1_pct": 49.298018436765396
+    },
+    {
+      "experiment": "Sequence JS",
+      "top1_energy_pct": 28.136972569693807,
+      "R_Top1": 0.5304429523492022,
+      "R_Top1_pct": 53.04429523492023
+    },
+    {
+      "experiment": "GRPO 122088 (historical)",
+      "top1_energy_pct": 26.3951156928668,
+      "R_Top1": 0.5137617705986579,
+      "R_Top1_pct": 51.37617705986579
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+method,science10_job,science_learning_rate,math_steps_before_science10,math_steps_before_science50,matrix,retained_rank,signed_cosine
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.down_proj.weight,1,0.6118935408306942
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,1,0.7894802085185068
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.up_proj.weight,1,0.773748659534003
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,1,0.567378977992133
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,1,0.43388893278944946
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,1,0.3395352076800022
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,1,0.549889191580348
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.down_proj.weight,1,0.849203065941576
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,1,0.7561997683938813
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.up_proj.weight,1,0.803971112269303
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,1,0.46737063986928995
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,1,0.8423389667479657
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,1,0.6996342426269595
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,1,0.7983371293237471
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.down_proj.weight,1,0.7824738116513227
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,1,0.6577138583860417
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.up_proj.weight,1,0.7231445888854016
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,1,0.8362584132304123
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,1,0.8094629580163614
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,1,0.7942662990663325
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,1,0.8255622882133783
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.down_proj.weight,8,0.6612840758707685
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,8,0.6812227339448769
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.up_proj.weight,8,0.6825861054793759
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,8,0.5199708614040651
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,8,0.644314205643937
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,8,0.538314832430485
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,8,0.6150461081432624
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.down_proj.weight,8,0.7916149199837591
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,8,0.7459454191822379
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.up_proj.weight,8,0.7786083694110397
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,8,0.6912901511393947
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,8,0.7843722271793707
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,8,0.6861257290444811
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,8,0.7911652758307821
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.down_proj.weight,8,0.7060164256661707
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,8,0.5795529083161143
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.up_proj.weight,8,0.6340461446501953
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,8,0.7658911928497802
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,8,0.6988665307169329
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,8,0.6873708261304188
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,8,0.7287534285581623
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.down_proj.weight,32,0.6962491119316522
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,32,0.6926165238452485
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.up_proj.weight,32,0.6929410478688246
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,32,0.586866238447605
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,32,0.6539649258447239
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,32,0.5842420893449558
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,32,0.6162402207845191
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.down_proj.weight,32,0.7858659858361221
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,32,0.7454568451867636
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.up_proj.weight,32,0.7716790932019415
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,32,0.7046825359413612
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,32,0.7746183205538562
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,32,0.6998101982368863
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,32,0.7712356268505183
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.down_proj.weight,32,0.6914121524772274
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,32,0.5831308365910418
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.up_proj.weight,32,0.6291201909462634
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,32,0.7380570789538375
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,32,0.6789089088689972
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,32,0.67238665266621
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,32,0.7146390034185061
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.down_proj.weight,64,0.6714233913742671
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,64,0.6703235999351178
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.mlp.up_proj.weight,64,0.6708961213915993
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,64,0.6001085297062528
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,64,0.6451857941901294
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,64,0.5893803758772094
+Dense JS SDPO,681998,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,64,0.6168064818623049
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.down_proj.weight,64,0.7792660212379867
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,64,0.7406719068337918
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.mlp.up_proj.weight,64,0.763585533791539
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,64,0.7009843293806073
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,64,0.7696367792480542
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,64,0.6949736789953169
+Dense JS SDPO,681998,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,64,0.7648683127510502
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.down_proj.weight,64,0.6853998346489204
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,64,0.5684588093182351
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.mlp.up_proj.weight,64,0.6226637733018981
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,64,0.7198414530902948
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,64,0.6747822957362829
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,64,0.6595123867654293
+Dense JS SDPO,681998,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,64,0.7067128391518198
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.down_proj.weight,1,0.021126503823754063
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.gate_proj.weight,1,0.6687249740343081
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.up_proj.weight,1,0.6513534009784993
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.k_proj.weight,1,0.26920950009152345
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.o_proj.weight,1,-0.0028360600659913205
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.q_proj.weight,1,0.6274086411849973
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.v_proj.weight,1,0.11097770925665681
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.down_proj.weight,1,0.07097476201537856
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.gate_proj.weight,1,0.8696038077613949
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.up_proj.weight,1,0.7007372718981818
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.k_proj.weight,1,0.4754116665161825
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.o_proj.weight,1,0.7626387449815194
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.q_proj.weight,1,0.8277293479144692
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.v_proj.weight,1,0.3119340588103262
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.down_proj.weight,1,0.6691087451816108
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.gate_proj.weight,1,0.6843029219844216
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.up_proj.weight,1,0.7063029357671974
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.k_proj.weight,1,0.6292422674891983
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.o_proj.weight,1,0.8678459653084363
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.q_proj.weight,1,0.9056194004535192
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.v_proj.weight,1,0.9516268361402095
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.down_proj.weight,8,0.5535902390990788
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.gate_proj.weight,8,0.5993055534492014
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.up_proj.weight,8,0.587249792612868
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.k_proj.weight,8,0.5210264526376867
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.o_proj.weight,8,0.6118159627133022
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.q_proj.weight,8,0.5981714492212867
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.v_proj.weight,8,0.5024912344354596
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.down_proj.weight,8,0.806878877968256
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.gate_proj.weight,8,0.7887063793218698
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.up_proj.weight,8,0.7447999218810393
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.k_proj.weight,8,0.7685896784164654
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.o_proj.weight,8,0.7605303536088583
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.q_proj.weight,8,0.7377051547425117
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.v_proj.weight,8,0.7349588470537346
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.down_proj.weight,8,0.6658013169123475
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.gate_proj.weight,8,0.6186175556366077
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.up_proj.weight,8,0.6609659382253947
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.k_proj.weight,8,0.7076606443298953
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.o_proj.weight,8,0.6865170072234201
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.q_proj.weight,8,0.7802311272333761
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.v_proj.weight,8,0.8784690789796102
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.down_proj.weight,32,0.5759954142608285
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.gate_proj.weight,32,0.5923415509853972
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.up_proj.weight,32,0.5850419591919418
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.k_proj.weight,32,0.5126535034117571
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.o_proj.weight,32,0.6020140274365449
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.q_proj.weight,32,0.6227731836803759
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.v_proj.weight,32,0.5061644658246585
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.down_proj.weight,32,0.7737441709527644
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.gate_proj.weight,32,0.7601698690332738
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.up_proj.weight,32,0.7270066170312124
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.k_proj.weight,32,0.7639049029489143
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.o_proj.weight,32,0.7655971457949025
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.q_proj.weight,32,0.7148331857403692
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.v_proj.weight,32,0.7529535977920432
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.down_proj.weight,32,0.658644728119036
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.gate_proj.weight,32,0.5839167972311741
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.up_proj.weight,32,0.6294669101648374
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.k_proj.weight,32,0.7083954788578543
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.o_proj.weight,32,0.6718287189804073
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.q_proj.weight,32,0.7340540853371647
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.v_proj.weight,32,0.882882967635407
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.down_proj.weight,64,0.5759954107374248
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.gate_proj.weight,64,0.5923415234085346
+SDPO-SST,681999,1e-05,50,50,model.layers.0.mlp.up_proj.weight,64,0.5850419380636889
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.k_proj.weight,64,0.5126534873127412
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.o_proj.weight,64,0.6020140117121663
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.q_proj.weight,64,0.6227731722192944
+SDPO-SST,681999,1e-05,50,50,model.layers.0.self_attn.v_proj.weight,64,0.5061644540113629
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.down_proj.weight,64,0.7737441690797464
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.gate_proj.weight,64,0.7601698654660015
+SDPO-SST,681999,1e-05,50,50,model.layers.17.mlp.up_proj.weight,64,0.7270066126141732
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.k_proj.weight,64,0.7639048998928191
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.o_proj.weight,64,0.7655971404018729
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.q_proj.weight,64,0.7148331699478575
+SDPO-SST,681999,1e-05,50,50,model.layers.17.self_attn.v_proj.weight,64,0.7529535920723429
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.down_proj.weight,64,0.6586447272547868
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.gate_proj.weight,64,0.5839167926822909
+SDPO-SST,681999,1e-05,50,50,model.layers.35.mlp.up_proj.weight,64,0.6294669059433667
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.k_proj.weight,64,0.7083954770860217
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.o_proj.weight,64,0.6718287112050866
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.q_proj.weight,64,0.7340540774176336
+SDPO-SST,681999,1e-05,50,50,model.layers.35.self_attn.v_proj.weight,64,0.8828829610819868
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.down_proj.weight,1,0.0012708389936874358
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.gate_proj.weight,1,0.004191142308448359
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.up_proj.weight,1,-5.790756663723795e-05
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.k_proj.weight,1,-0.0037795287012536505
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.o_proj.weight,1,0.03897482019580565
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.q_proj.weight,1,0.004970005640094499
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.v_proj.weight,1,0.022124700267382166
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.down_proj.weight,1,0.5563411252387845
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.gate_proj.weight,1,0.31364397353231455
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.up_proj.weight,1,0.44464916799531895
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.k_proj.weight,1,0.03817265296756459
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.o_proj.weight,1,0.4984742484670397
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.q_proj.weight,1,0.2951974748265648
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.v_proj.weight,1,0.5267016125633668
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.down_proj.weight,1,0.21376053154269722
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.gate_proj.weight,1,0.2113849644267307
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.up_proj.weight,1,0.23636128428423442
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.k_proj.weight,1,0.5959089057479521
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.o_proj.weight,1,0.44356299183714215
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.q_proj.weight,1,0.4028387077969486
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.v_proj.weight,1,0.5069748788387003
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.down_proj.weight,8,0.11639219909168956
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.gate_proj.weight,8,0.07345256747371738
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.up_proj.weight,8,0.0711551493285498
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.k_proj.weight,8,0.03641650918330633
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.o_proj.weight,8,0.1762565193450706
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.q_proj.weight,8,0.0022525092599254394
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.v_proj.weight,8,0.0826821689559949
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.down_proj.weight,8,0.4102175174377175
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.gate_proj.weight,8,0.28840047278027714
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.up_proj.weight,8,0.36571902986165084
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.k_proj.weight,8,0.20831519455428796
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.o_proj.weight,8,0.40271856137613166
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.q_proj.weight,8,0.2390053326647696
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.v_proj.weight,8,0.4368329728958821
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.down_proj.weight,8,0.20710745142439035
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.gate_proj.weight,8,0.16932791631270694
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.up_proj.weight,8,0.15767241512027175
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.k_proj.weight,8,0.3487449052535305
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.o_proj.weight,8,0.31323726308428856
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.q_proj.weight,8,0.2655982061987164
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.v_proj.weight,8,0.3705850715873937
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.down_proj.weight,32,0.1078052143402054
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.gate_proj.weight,32,0.09921390922072486
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.up_proj.weight,32,0.10428487924728706
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.k_proj.weight,32,0.06085107157292819
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.o_proj.weight,32,0.17510169585347132
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.q_proj.weight,32,0.041205017110788875
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.v_proj.weight,32,0.12073766826166095
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.down_proj.weight,32,0.3497412416914398
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.gate_proj.weight,32,0.27240573307819543
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.up_proj.weight,32,0.327686377518088
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.k_proj.weight,32,0.21458547353348062
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.o_proj.weight,32,0.36923117099274244
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.q_proj.weight,32,0.23273713060432968
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.v_proj.weight,32,0.38533999123031604
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.down_proj.weight,32,0.18574946828658048
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.gate_proj.weight,32,0.15357856462969657
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.up_proj.weight,32,0.16311184263070735
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.k_proj.weight,32,0.2777479218320291
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.o_proj.weight,32,0.2601175403974089
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.q_proj.weight,32,0.21849866487751163
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.v_proj.weight,32,0.29386771182049326
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.down_proj.weight,64,0.13833146298917529
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.gate_proj.weight,64,0.12978716603043053
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.mlp.up_proj.weight,64,0.133126459739582
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.k_proj.weight,64,0.07908408396444133
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.o_proj.weight,64,0.17754582075555433
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.q_proj.weight,64,0.08141590805257377
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.0.self_attn.v_proj.weight,64,0.12934217354053573
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.down_proj.weight,64,0.33431988224701853
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.gate_proj.weight,64,0.26914920559993266
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.mlp.up_proj.weight,64,0.31517746368947336
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.k_proj.weight,64,0.21170642570787027
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.o_proj.weight,64,0.3547230768039798
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.q_proj.weight,64,0.22561321840133552
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.17.self_attn.v_proj.weight,64,0.36836602690631165
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.down_proj.weight,64,0.18799181228426787
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.gate_proj.weight,64,0.15258111798498242
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.mlp.up_proj.weight,64,0.16220155635013986
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.k_proj.weight,64,0.2599401266051998
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.o_proj.weight,64,0.24601085792833957
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.q_proj.weight,64,0.21198533757122573
+TailAdamW SDPO,674056,1e-05,10,50,model.layers.35.self_attn.v_proj.weight,64,0.2762658860049421
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.down_proj.weight,1,-0.09673708084429114
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,1,-0.04694008282770545
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.up_proj.weight,1,-0.057408173979433805
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,1,-0.2093747804439878
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,1,-0.13469367995639847
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,1,-0.18817388271612154
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,1,-0.19747843990634573
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.down_proj.weight,1,0.09043959803698573
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,1,0.10874852101094104
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.up_proj.weight,1,0.0817473408455087
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,1,0.057202888052111864
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,1,0.07126151988348034
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,1,0.11934778656129473
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,1,0.1682914480073249
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.down_proj.weight,1,0.06815709215327287
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,1,0.02551258628926761
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.up_proj.weight,1,0.06145090698091734
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,1,-0.12691647799779965
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,1,0.06562706409003995
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,1,-0.012867161884269517
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,1,0.024088980980611373
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.down_proj.weight,8,-0.052898098862533945
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,8,-0.021878565919793955
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.up_proj.weight,8,-0.02728520716686227
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,8,-0.10848454902446605
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,8,-0.01648227121139742
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,8,-0.09637550470607477
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,8,-0.11396566998142256
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.down_proj.weight,8,0.09913227607403563
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,8,0.1010414553911838
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.up_proj.weight,8,0.08986377117578881
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,8,0.1170669999697683
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,8,0.07568773648931519
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,8,0.09001544789588603
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,8,0.15541815130001335
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.down_proj.weight,8,0.03198143578235171
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,8,-0.008736935447522047
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.up_proj.weight,8,0.024446524765233107
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,8,-0.05672366041651614
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,8,0.03163177531026455
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,8,-0.02009185767752434
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,8,-8.714377791186695e-05
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.down_proj.weight,32,-0.04538485501938582
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,32,-0.03834209057474188
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.up_proj.weight,32,-0.04052796714634722
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,32,-0.1311786911925513
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,32,-0.0372831638808316
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,32,-0.11207335827386704
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,32,-0.09529287745534208
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.down_proj.weight,32,0.07204518506139573
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,32,0.08667864139465098
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.up_proj.weight,32,0.06746734093114408
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,32,0.09224292416607559
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,32,0.06060260047273889
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,32,0.07069694272530536
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,32,0.11692139196565939
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.down_proj.weight,32,0.01845697343192432
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,32,-0.01806389619063678
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.up_proj.weight,32,0.011485025412109056
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,32,-0.048014503649083065
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,32,0.018450472654248203
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,32,-0.01858965041112888
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,32,0.004151334504305988
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.down_proj.weight,64,-0.04751215881770744
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,64,-0.05389612474407585
+GRPO,680939,1e-06,50,50,model.layers.0.mlp.up_proj.weight,64,-0.05448432622155578
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,64,-0.12203645951112271
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,64,-0.04400621868028018
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,64,-0.09086151664034835
+GRPO,680939,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,64,-0.09930693881778702
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.down_proj.weight,64,0.06254367707071866
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,64,0.07640427384481056
+GRPO,680939,1e-06,50,50,model.layers.17.mlp.up_proj.weight,64,0.06213419215163951
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,64,0.08019282346176691
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,64,0.053866804214760644
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,64,0.06107600001904859
+GRPO,680939,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,64,0.10430460015500999
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.down_proj.weight,64,0.011255791405554525
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,64,-0.01906195286951421
+GRPO,680939,1e-06,50,50,model.layers.35.mlp.up_proj.weight,64,0.007995545774090241
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,64,-0.039143578890192106
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,64,0.01885647162259448
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,64,-0.02137143466578252
+GRPO,680939,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,64,0.005250662722535127
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.down_proj.weight,1,-0.03328460322175167
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,1,-0.054958531882951286
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.up_proj.weight,1,-0.05100287880836579
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,1,0.012922681756074545
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,1,-0.07841929919823094
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,1,-0.03901069554427457
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,1,-0.026123175980459525
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.down_proj.weight,1,0.08908302666925952
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,1,0.06128542745370031
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.up_proj.weight,1,0.07258767344956046
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,1,0.015441167829725995
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,1,0.13166496022210616
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,1,0.014569967415400198
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,1,0.14167427441911828
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.down_proj.weight,1,-0.0054754676131955225
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,1,0.028986841521137414
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.up_proj.weight,1,0.033968916535499286
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,1,0.06982172477393436
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,1,0.029353670362281346
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,1,0.09371744488087429
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,1,0.03457998922613565
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.down_proj.weight,8,-0.12172342316383225
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,8,-0.098273687706928
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.up_proj.weight,8,-0.1013998766479944
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,8,-0.06675471241474379
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,8,-0.09774408806712424
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,8,-0.07849668181823077
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,8,-0.06926709325519934
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.down_proj.weight,8,0.07717303868588335
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,8,0.040355697560669854
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.up_proj.weight,8,0.06393092489708416
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,8,0.03025848413011069
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,8,0.09737733240955064
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,8,-0.0035270459465230096
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,8,0.09684743804297595
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.down_proj.weight,8,0.006566093830673043
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,8,0.035710317414175415
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.up_proj.weight,8,0.027392764338494247
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,8,0.0505131322453428
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,8,0.026302376445729702
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,8,0.06201021659023871
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,8,0.027453150091806943
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.down_proj.weight,32,-0.08954746672523427
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,32,-0.08464586273913831
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.up_proj.weight,32,-0.08979607954773756
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,32,-0.09374159105990786
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,32,-0.09541737254724172
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,32,-0.10033682563509318
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,32,-0.08484983430220948
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.down_proj.weight,32,0.06607588505111407
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,32,0.030857742477759836
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.up_proj.weight,32,0.05152023657744425
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,32,0.04283410403611465
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,32,0.08132229271934499
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,32,0.012604493911158532
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,32,0.07312151639870067
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.down_proj.weight,32,0.012649065986507927
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,32,0.03257904358560081
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.up_proj.weight,32,0.026465122266741734
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,32,0.046731233214934276
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,32,0.026938713941031256
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,32,0.03970742109621314
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,32,0.023223171858923686
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.down_proj.weight,64,-0.09624197940496686
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.gate_proj.weight,64,-0.09263785705485612
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.mlp.up_proj.weight,64,-0.09695164420985422
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.k_proj.weight,64,-0.0922121869713731
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.o_proj.weight,64,-0.0976412108381775
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.q_proj.weight,64,-0.096785684032249
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.0.self_attn.v_proj.weight,64,-0.08386350726907034
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.down_proj.weight,64,0.059937119372828765
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.gate_proj.weight,64,0.03175039562660175
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.mlp.up_proj.weight,64,0.04997697818329241
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.k_proj.weight,64,0.03821970559000624
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.o_proj.weight,64,0.07510981076053554
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.q_proj.weight,64,0.016504885024749644
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.17.self_attn.v_proj.weight,64,0.06730884356827822
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.down_proj.weight,64,0.009327963607514438
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.gate_proj.weight,64,0.026607870797129007
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.mlp.up_proj.weight,64,0.023645041608170575
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.k_proj.weight,64,0.042897194168004
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.o_proj.weight,64,0.02269580559337571
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.q_proj.weight,64,0.03549432468241651
+Seq-reward SDPO,684019,1e-06,50,50,model.layers.35.self_attn.v_proj.weight,64,0.02093171884919886

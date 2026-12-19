@@ -1,0 +1,29 @@
+{
+  "models": 10,
+  "matrices": 2520,
+  "probe_records": 12600,
+  "structurally_zero_probe_records": 7200,
+  "undefined_probe_records": 0,
+  "definition": "Full thin-SVD left column spaces; tall informative mean and all-matrix mean separate",
+  "max_direct_QR_absolute_error": 1.1709383462843448e-16,
+  "sha256": {
+    "results.json": "b7b2502f9d5b59f469663800f05fff64d182fc81e1e3b084aa59a3af23ed94ec",
+    "summary.csv": "93d9eb48f13c03465e1f1eefb4bde5144dcb6ad49ac6cf29b3c9e80dfc990346",
+    "actual.csv": "e0e0211976cec706edd47c03467571ca1f32ad2974ce34b5cc05b5646e96c99d",
+    "per_matrix.csv": "e34c99359d90c834119c4c4283c1d900ebc7a76a55b7c862870268ed1759204e",
+    "by_projection.csv": "37911627f065b99ac32088a6f77c6841a5518da2a017c4e6fda9f3875de5bb43",
+    "comparison.csv": "86dc20620081895447c22550dcdea68b292cd64727af25752e75b63e23190aa3",
+    "full_geometry_curves.png": "ab2d3e66b0dd9fd62e00839a62834bc8227d1bb76f07146fddccaa1c7296922d",
+    "full_geometry_curves.pdf": "e63261564a805167086e1356b8d8aceb3a86903181ddec0cc819982150adf560",
+    "validation.json": "cef3b1cffea4c3828eee21994ea27593315c5ccf8969bbff1540b5cc5b5f676d",
+    "manifest.json": "a48a0be5ec7b8c42201eca7ea6434cb534f37d75f988941043a9af6453902e31",
+    "identities.json": "5fbe6f67ab8c24a209403859c41c3ecd1f314b9c7486267d35243a37659f72ea",
+    "measure_equal_step_full_left.py": "4d11c4f2deef0961bf62387a5f40cf7f69412e1109cec337aa23c8791820fc9f",
+    "measure_equal_step_geometry.py": "5549a7e76f7ffd6f5e8cca093ef20e3a3906ebedd03290202c549f2f7f160927",
+    "plot_results.py": "1c62be51bfdbac8165cab80243f4f5c62f7ca93cbe4edeb695ce8388df471179",
+    "verify_results.py": "3c9adff3395e38de63ec811e61ee573a1e136d1a74d853a8b3699324606ffec3",
+    "validate.py": "999000d010ab45be5fcb626049305ae04dcbd80320049c318e960e60dd8a5c83",
+    "run.sbatch": "e06560ecb3769da2c075ad5d994ff698e6ddedba5f2d6aedef02990811cf43ee",
+    "postprocess.sbatch": "3a57455609bbe350605b64c94ab1dfef00976afcef765ce6c7a73dbcb856277b"
+  }
+}

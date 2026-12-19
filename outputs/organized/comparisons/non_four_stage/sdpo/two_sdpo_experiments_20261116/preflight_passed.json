@@ -1,0 +1,32 @@
+{
+  "method": "standard_sdpo",
+  "base_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "arms": {
+    "m10-s10": {
+      "math": {
+        "steps": 10,
+        "initial_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "final_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/01-math"
+      },
+      "science": {
+        "steps": 10,
+        "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/01-math",
+        "final_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/02-science"
+      }
+    },
+    "m50-s50": {
+      "math": {
+        "steps": 50,
+        "initial_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+        "final_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math"
+      },
+      "science": {
+        "steps": 50,
+        "initial_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+        "final_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/02-science"
+      }
+    }
+  },
+  "driver_sha256": "a3cee481a6ae0e73417cb2ca1981ca3de2d1f1bb8a2a5e0ff98debb75dfe94c8",
+  "snapshot_sha256": "1064aacdc310e99a83282ad777513bedbe020e7de70ddfa5ba320eb86c640121"
+}

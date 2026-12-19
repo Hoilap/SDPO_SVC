@@ -1,0 +1,6 @@
+{
+  "four_stage_warmup_only_configuration_audit": "passed",
+  "collector_fractional_credit_and_forgetting_fixture": "passed",
+  "local_profile_regressions": 3,
+  "evaluation_with_USER_unset": "passed"
+}

@@ -1,0 +1,8 @@
+{
+  "experiment_id": "a4_s50_svc_lineage_20261111",
+  "method": "sdpo_svc",
+  "config_key": "unspecified",
+  "source_path": "outputs/a4_s50_svc_lineage_20261111",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

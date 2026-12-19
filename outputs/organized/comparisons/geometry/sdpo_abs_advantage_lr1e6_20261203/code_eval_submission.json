@@ -1,0 +1,19 @@
+{
+  "training_job": "705318",
+  "evaluation_job": "705374",
+  "state": "PENDING",
+  "reason": "Dependency",
+  "dependency": "afterok:705318",
+  "account_gpu_limit": 8,
+  "approved_gpus": 4,
+  "cpus": 24,
+  "ray_reward_workers": 8,
+  "ray_cpus_per_reward_worker": 3,
+  "max_parallel_test_cases_per_answer": 2,
+  "validation_pipeline": true,
+  "overlap_measured_for_this_job": false,
+  "stdout": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705374.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705374.err",
+  "scored_checkpoint": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/04-code-raw",
+  "audit": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/audit/evaluation/code/other/full_test/invocation.json"
+}

@@ -1,0 +1,75 @@
+{
+  "668499": {
+    "source": "outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/evaluation/01-math/0.metrics.json",
+    "scores": {
+      "math": 0.48125,
+      "math500": 0.76375
+    },
+    "counts": {
+      "math": 60,
+      "math500": 500
+    },
+    "samples": 4480,
+    "settings": {
+      "data.val_files": "[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\"]",
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/hf_models/01-math-raw",
+      "data.max_prompt_length": "2048",
+      "data.max_response_length": "8192",
+      "actor_rollout_ref.rollout.val_kwargs.n": "8",
+      "actor_rollout_ref.rollout.val_kwargs.temperature": "0.6",
+      "actor_rollout_ref.rollout.val_kwargs.top_p": "0.95",
+      "custom_reward_function.path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6/source/verl/utils/reward_score/feedback/__init__.py"
+    },
+    "math_weighted": 0.7334821428571429
+  },
+  "668980": {
+    "source": "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/evaluation-20261118/m50-s50-01-math/673386/m50-s50-01-math/0.metrics.json",
+    "scores": {
+      "gpqa": 0.5795454545454546,
+      "math": 0.4583333333333333,
+      "math500": 0.76375,
+      "sciknoweval": 0.5057603686635944
+    },
+    "counts": {
+      "math": 60,
+      "math500": 500,
+      "sciknoweval": 434,
+      "gpqa": 198
+    },
+    "samples": 9536,
+    "settings": {
+      "data.val_files": "[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet\"]",
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+      "data.max_prompt_length": "2816",
+      "data.max_response_length": "8192",
+      "actor_rollout_ref.rollout.val_kwargs.n": "8",
+      "actor_rollout_ref.rollout.val_kwargs.temperature": "0.6",
+      "actor_rollout_ref.rollout.val_kwargs.top_p": "0.95",
+      "custom_reward_function.path": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6/source/verl/utils/reward_score/feedback/__init__.py"
+    },
+    "math_weighted": 0.7310267857142857
+  },
+  "669355": {
+    "source": "outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/evaluation/01-math/0.metrics.json",
+    "scores": {
+      "math": 0.44583333333333336,
+      "math500": 0.74825
+    },
+    "counts": {
+      "math": 60,
+      "math500": 500
+    },
+    "samples": 4480,
+    "settings": {
+      "data.val_files": "[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\"]",
+      "actor_rollout_ref.model.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/01-math-raw",
+      "data.max_prompt_length": "2048",
+      "data.max_response_length": "8192",
+      "actor_rollout_ref.rollout.val_kwargs.n": "8",
+      "actor_rollout_ref.rollout.val_kwargs.temperature": "0.6",
+      "actor_rollout_ref.rollout.val_kwargs.top_p": "0.95",
+      "custom_reward_function.path": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/source/verl/utils/reward_score/feedback/__init__.py"
+    },
+    "math_weighted": 0.7158482142857143
+  }
+}

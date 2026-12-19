@@ -1,0 +1,58 @@
+{
+  "job_id": "705318",
+  "job_name": "sdpo-absadv-lr1e6",
+  "manager_head": "bee0b6ae0dc7c7057bf9bf8b40bcf7ae1c3c267c",
+  "status": "PENDING",
+  "reason": "Priority",
+  "assigned_node": null,
+  "startup_logs_created": false,
+  "partition": "gpu_chen",
+  "gpus": 4,
+  "cpus": 16,
+  "method": "Full-parameter direct JS SDPO with abs_advantage weighting and group gate disabled",
+  "base_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "reference_job": "669355",
+  "learning_rate": 1e-06,
+  "learning_rate_schedule": "constant",
+  "warmup_steps": 0,
+  "stage_steps": {
+    "math": 50,
+    "science": 50,
+    "tool": 50,
+    "code": 20
+  },
+  "checkpoint_steps": {
+    "math": [
+      50
+    ],
+    "science": [
+      10,
+      50
+    ],
+    "tool": [
+      50
+    ],
+    "code": [
+      20
+    ]
+  },
+  "checkpoint_dtype": "FP32",
+  "boundary_evaluation_questions": {
+    "math": 560,
+    "science": 1192,
+    "tool": 1260,
+    "code": 1660
+  },
+  "evaluation_response_tokens": 2048,
+  "evaluation_responses_per_question": 8,
+  "manager_study_root": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203",
+  "preflight": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/preflight_passed.json",
+  "resolved_configs": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/audit/",
+  "stdout": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/logs/705318.err",
+  "planned_science_step10_checkpoint": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/checkpoints/science/global_step_10/actor",
+  "planned_science_step10_fp32_export": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/02-science-step10-raw",
+  "planned_results": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/results.md",
+  "code_evaluation_job": "705374",
+  "code_evaluation_submission": "code_eval_submission.json"
+}

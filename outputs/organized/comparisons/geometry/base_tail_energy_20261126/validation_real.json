@@ -1,0 +1,26 @@
+[
+  {
+    "checkpoint": "668499",
+    "matrix": "model.layers.0.self_attn.k_proj.weight",
+    "shape": [
+      1024,
+      2560
+    ],
+    "k": 1013,
+    "direct_svd_fraction": 0.00904427221921973,
+    "computed_fraction": 0.009044272219219725,
+    "absolute_error": 5.204170427930421e-18
+  },
+  {
+    "checkpoint": "674031",
+    "matrix": "model.layers.0.self_attn.k_proj.weight",
+    "shape": [
+      1024,
+      2560
+    ],
+    "k": 1013,
+    "direct_svd_fraction": 0.8379575317742095,
+    "computed_fraction": 0.83795753177421,
+    "absolute_error": 4.440892098500626e-16
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "frozen_source": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/full_math_579948_20261111/source",
+  "files": {
+    "verl/trainer/ppo/core_algos.py": {
+      "baseline_sha256": "8d5856b4aea78265a2a6c20f120ec3eb4b340bb56f72401433eec0bd48bc51ec",
+      "sha256": "c6abcb1b457fdf2a8a4dea44396559f889eb069ba3b7d55c7c76fbc15d36d31e"
+    },
+    "verl/trainer/ppo/ray_trainer.py": {
+      "baseline_sha256": "6e2e74467a576fd4023822a0df62e5918e000140e400297dd6ded8ad08f70076",
+      "sha256": "85bbf547df6353808db193418cd6c2ace10747fddbe8428b363f27c2a28d4a8e"
+    },
+    "verl/workers/actor/dp_actor.py": {
+      "baseline_sha256": "e00631134aaed6da4f8038af20d612b7e9d77bcf2e24c5779e6f5f8ccda03fe4",
+      "sha256": "71e76bbc04a50511878691095feb43b087ea3a7328028c776399157d8dd2857b"
+    },
+    "verl/workers/config/actor.py": {
+      "baseline_sha256": "e3fd8a4e1abd52f8a2198844d67043f2e4614d97cc22297af0d893f4f9364879",
+      "sha256": "a014adfef66b182b6df2b9f2410233b839833a94334e0a12af3e810e4d4d5c14"
+    },
+    "verl/trainer/config/actor/actor.yaml": {
+      "baseline_sha256": "8c6f8902e004e7962aedfa914192d61cf3fe58002215df787cf43596d4201aa3",
+      "sha256": "25520248f817711e549d4fdbcde95a18f3a17ae291e050b7bcaf5831c8870962"
+    },
+    "verl/trainer/ppo/sdpo_group.py": {
+      "sha256": "f5f8693fd4db65f14248bca109bb55b62d510a3607cccd86d14bceb31980ef16"
+    },
+    "experiments/continual/sdpo_group_math.py": {
+      "sha256": "e4ef126638079eda0d294a2762be5579a8f2fb5b0993e00f014ce8733ab5bf4a"
+    },
+    "experiments/continual/sdpo_group_math.sbatch": {
+      "sha256": "8069ed79ac1e7939dde71a838390b9b52758e17207ca5ccddb6550e4b83f2e46"
+    },
+    "tests/trainer/ppo/test_sdpo_group_gate_on_cpu.py": {
+      "sha256": "eaa0ee4e8ac033e2f4de11df0cd70de6b0d88b065c719ddc2fbb4f032a9e7faf"
+    },
+    "tests/trainer/ppo/test_sdpo_sequence_reward_on_cpu.py": {
+      "sha256": "dc408ed52d3e1c4164f80f71e8e20a4a840216ead02cb8ea23fd38ff1fda4ec3"
+    },
+    "tests/data/test_sdpo_group_math.py": {
+      "sha256": "1ef59ca2dd9b1aaad070d83cd1d2848275929211bbd3b3f7466b3e64ba902bce"
+    }
+  },
+  "mode": "direct JS, abs_advantage, no gate, uniform fallback on zero relative signal"
+}

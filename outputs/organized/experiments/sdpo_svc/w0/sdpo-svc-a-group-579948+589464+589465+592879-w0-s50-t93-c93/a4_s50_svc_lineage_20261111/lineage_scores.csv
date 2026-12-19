@@ -1,0 +1,5 @@
+stage,math,math500,gpqa,sciknoweval,tool,livecodebench,metric,source
+Math,40.83,75.50,,,,,score mean@8,/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/evaluation/01-math/0.metrics.json
+Science,31.87,71.12,51.77,57.81,,,score mean@8,/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/evaluation/02-science/0.metrics.json
+Tool,20.00,58.38,46.65,61.09,41.73,,score mean@8,/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/evaluation/03-tool/0.metrics.json
+Code,18.12,30.78,45.83,61.87,12.50,42.69,score mean@8,/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/resume-589465-20261109/full.metrics.json

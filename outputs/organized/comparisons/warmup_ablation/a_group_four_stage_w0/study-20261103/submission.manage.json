@@ -1,0 +1,17 @@
+{
+  "study": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103",
+  "jobs": {
+    "preflight": {
+      "job_id": "579947"
+    },
+    "shared_math": {
+      "job_id": "579948"
+    },
+    "sdpo": {
+      "job_id": "579949"
+    },
+    "sdpo_svc": {
+      "job_id": "579950"
+    }
+  }
+}

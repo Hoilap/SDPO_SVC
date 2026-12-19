@@ -1,0 +1,15 @@
+{
+  "job_id": "682854",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=math50-sigma",
+    "--partition=x86_64",
+    "--cpus-per-task=32",
+    "--mem=0",
+    "--time=01:20:00",
+    "--output=/share/home/dengkn/SDPO_SVC/outputs/math50_singular_value_distribution_20261202/slurm-%j.out",
+    "--error=/share/home/dengkn/SDPO_SVC/outputs/math50_singular_value_distribution_20261202/slurm-%j.err",
+    "--wrap=export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1; exec /share/home/dengkn/miniconda3/envs/sdpo/bin/python /share/home/dengkn/SDPO_SVC/outputs/math50_singular_value_distribution_20261202/measure_distribution.py full"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "submitted_at_asia_shanghai": "2026-11-06 00:29:23",
+  "array_job_id": "589458",
+  "array_concurrency": 1,
+  "gpu_per_task": 4,
+  "groups": {
+    "A": {
+      "task": "589458_0",
+      "gamma": 1.1,
+      "parent_root": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_update/gamma1.1-r32-seed42/588758"
+    },
+    "B": {
+      "task": "589458_1",
+      "gamma": 1.25,
+      "parent_root": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_update/gamma1.25-r32-seed42/588596"
+    }
+  },
+  "verified_state": "PENDING",
+  "pending_reason": "Priority",
+  "startup_verified": false,
+  "math_retrained": false,
+  "curriculum": [
+    "evaluate saved Math",
+    "Science original SDPO, 93 steps",
+    "evaluate Science 10/33/66/93"
+  ],
+  "fix": "++data.gen_batch_size=1 for unused drop-last training loader in val_only; full validation and eight responses per question preserved",
+  "tests": "4 regressions passed (1/30/32/500 questions); Hydra configuration passed; both continuation preflights and output fsync passed",
+  "source_snapshot": "/share/home/dengkn/SDPO_SVC/.runtime/math_tail_continue_20261106_11fcf44f",
+  "parent_source_snapshot": "/share/home/dengkn/SDPO_SVC/.runtime/math_tail_update_20261104_ab418010",
+  "parent_source_files_verified": 576,
+  "source_overlay_manifest": {
+    "experiments/continual/warmup_ab_evaluate.py": "d7ff0775f7cdf9feee52869570b85fe9b622bfb22305403f5d70e8de99724eb4",
+    "experiments/continual/math_tail_continue.py": "aaf57688a817f9688803bdf09c943cab8d936dd0bd0b8f72e3d8a836ec5e7c7a",
+    "experiments/continual/math_tail_continue.sbatch": "357ab0e60bbacb106a83710f78fa651109bfcd2729410f3983c79f9c320bd5dc"
+  },
+  "overlay_archive_sha256": "11fcf44f4110f77eece8002166c5f55d7857995a4f122013601d1519031515f7",
+  "local_head": "3a04ccd",
+  "manager_head": "3a04ccd",
+  "branch": "main",
+  "pushed": false,
+  "output_root": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_continue",
+  "logs": {
+    "A_stdout": "/share/home/dengkn/SDPO_SVC/.runtime/math_tail_continue_20261106_11fcf44f/logs/tail-continue-589458_0.out",
+    "A_stderr": "/share/home/dengkn/SDPO_SVC/.runtime/math_tail_continue_20261106_11fcf44f/logs/tail-continue-589458_0.err",
+    "B_stdout": "/share/home/dengkn/SDPO_SVC/.runtime/math_tail_continue_20261106_11fcf44f/logs/tail-continue-589458_1.out",
+    "B_stderr": "/share/home/dengkn/SDPO_SVC/.runtime/math_tail_continue_20261106_11fcf44f/logs/tail-continue-589458_1.err"
+  },
+  "preserved": "Existing repository modifications, Math weights/checkpoints and SVD logs remain in their original locations."
+}

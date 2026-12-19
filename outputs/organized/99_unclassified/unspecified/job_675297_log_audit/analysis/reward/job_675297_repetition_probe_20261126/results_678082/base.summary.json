@@ -1,0 +1,22 @@
+[
+  {
+    "label": "base",
+    "decoding": "greedy",
+    "count": 8,
+    "length_stops": 2,
+    "mean_length": 4071.625,
+    "mean_tail_repeat": 0.035446545189747755,
+    "max_16gram_count": 14,
+    "boxed": 4
+  },
+  {
+    "label": "base",
+    "decoding": "sample",
+    "count": 8,
+    "length_stops": 4,
+    "mean_length": 4681.875,
+    "mean_tail_repeat": 0.09019921298573537,
+    "max_16gram_count": 22,
+    "boxed": 2
+  }
+]

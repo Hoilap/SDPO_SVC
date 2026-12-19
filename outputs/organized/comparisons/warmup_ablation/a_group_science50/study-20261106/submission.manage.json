@@ -1,0 +1,64 @@
+{
+  "study": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106",
+  "warmup": {
+    "math": 0,
+    "science": 0,
+    "tool": 0,
+    "code": 0
+  },
+  "stage_steps": {
+    "science": 50,
+    "tool": 93,
+    "code": 93
+  },
+  "shared_math_model": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+  "shared_science_model": true,
+  "serial_branches": true,
+  "remote_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+  "preflight": {
+    "job_id": "589463",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-s50-preflight",
+      "--export=ALL,A4_S50_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106,A4_SOURCE_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/preflight.sbatch"
+    ]
+  },
+  "shared_science": {
+    "job_id": "589464",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-s50-science",
+      "--export=ALL,A4_S50_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106,A4_SOURCE_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+      "--dependency=afterok:589463",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/train.sbatch",
+      "shared_science"
+    ]
+  },
+  "sdpo_svc": {
+    "job_id": "589465",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-s50-svc",
+      "--export=ALL,A4_S50_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106,A4_SOURCE_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+      "--dependency=afterok:589464",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/train.sbatch",
+      "sdpo_svc"
+    ]
+  },
+  "sdpo": {
+    "job_id": "589466",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-s50-sdpo",
+      "--export=ALL,A4_S50_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106,A4_SOURCE_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+      "--dependency=afterok:589464,afterany:589465",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/train.sbatch",
+      "sdpo"
+    ]
+  }
+}

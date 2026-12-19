@@ -1,0 +1,5 @@
+{
+  "model": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/shared_science/hf_models/02-science-raw",
+  "metrics": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/shared_science/evaluation/02-science/0.metrics.json",
+  "step": 50
+}

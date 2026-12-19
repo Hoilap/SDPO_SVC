@@ -1,0 +1,26 @@
+{
+  "source_sha256": {
+    "experiments/continual/opsd_train.py": "4f100652724255392aa3d8f9876525fa9c060f0a88b769381c0ab40a1f455ab1",
+    "experiments/continual/opsd_math.py": "b191457e83c326940a4d191d2fab13b6bd3dab9982bd4407242c43144888dc86",
+    "experiments/continual/opsd_math.sbatch": "1d851d59efe0724d344972dff96203c51df94854701c35da62d46a08ebbfc749",
+    "experiments/continual/analyze_opsd_spectra.py": "ffdadc1c3c4071b40dc4629ef5f2f5c571809304c5a76f056a2c66576d4b52e4",
+    "tests/trainer/ppo/test_opsd_on_cpu.py": "1410ba2ccf0933c51f0feaf2718c72b3c9dc34549f4e9b3083e924b150047039"
+  },
+  "tests": {
+    "remote_unittest_passed": 5,
+    "remote_skipped": 0,
+    "preflight": "passed; 3000 scalar reference answers and original dataset stats checked"
+  },
+  "privileged_information": "original dataset final answer only; no external model trajectories",
+  "training": {
+    "full_parameter": true,
+    "rollout_n": 1,
+    "updates": 93,
+    "learning_rate": 1e-05,
+    "warmup_steps": 0,
+    "reverse_kl": "full vocabulary KL(student||teacher), stop-gradient teacher",
+    "teacher_update_rate": 1.0,
+    "environment_scoring": false,
+    "rejection_sampling": false
+  }
+}

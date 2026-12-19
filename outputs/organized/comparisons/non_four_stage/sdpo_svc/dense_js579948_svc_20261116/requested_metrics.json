@@ -1,0 +1,38 @@
+{
+  "training_job": 579948,
+  "transformation": "SVC",
+  "analysis_job": "668909",
+  "step": 93,
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "trained": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/dense_js579948_svc_20261116/hf_model",
+  "matrix_count": 252,
+  "rank": 64,
+  "metrics": {
+    "pooled_nss": 4.300188922824893e-05,
+    "mean_matrix_nss": 5.238740459599965e-05,
+    "mean_max_principal_angle_deg": 1.3722082740296473,
+    "global_max_principal_angle_deg": 11.283161613161878,
+    "bottom50_energy_fraction": 0.10435424766725056,
+    "top1_energy_fraction": 0.24309545495081483,
+    "bottom50_energy_pct": 10.435424766725056,
+    "top1_energy_pct": 24.309545495081483
+  },
+  "svc_job": 668908,
+  "svc_parameters": {
+    "rank": 64,
+    "alpha": 1,
+    "strength": 0.5,
+    "oversample": 8,
+    "niter": 2,
+    "seed": 0
+  },
+  "verification": {
+    "tensor_count": 399,
+    "changed_tensors": [],
+    "changed_count": 0,
+    "max_abs_difference": 0.0,
+    "calibrated_matrix_count": 252,
+    "gamma_min": 1.0,
+    "gamma_max": 1.0
+  }
+}

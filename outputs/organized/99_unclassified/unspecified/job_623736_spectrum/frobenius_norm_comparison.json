@@ -1,0 +1,20 @@
+{
+  "note": "Dense and Sequence full norms use the six-significant-digit values from the remote verified spectrum report; derived norms are approximate. Norm pooling covers 252 projection matrices.",
+  "results": [
+    {
+      "experiment": "Dense JS",
+      "full_norm": 4.60461,
+      "top1_norm": 2.269981486741143
+    },
+    {
+      "experiment": "Sequence JS",
+      "full_norm": 4.0621,
+      "top1_norm": 2.1547123167376943
+    },
+    {
+      "experiment": "GRPO 122088 (historical)",
+      "full_norm": 5.986617695807389,
+      "top1_norm": 3.0756953072952617
+    }
+  ]
+}

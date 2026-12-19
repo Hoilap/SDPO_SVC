@@ -1,0 +1,26 @@
+{
+  "matrices": 252,
+  "precision_pairs": 2,
+  "validation": {
+    "shapes": 3,
+    "scale_invariance": true,
+    "max_ratio_error": 1.5543122344752192e-15
+  },
+  "sha256": {
+    "results.json": "639dfb09ac0c68b75e8a458f943acf0ac4a5a202ec80247549ea274c84cfd8e3",
+    "summary.csv": "8a9f75d460f461fd02133ce88c38fd8b2a5196c7c2c132e94acc5efd0b04d38b",
+    "per_matrix.csv": "c22daa3fd9991ffe8440bf3a91e1bafc0c4c9048931fa6dc4d6da57fc248a2dd",
+    "validation.json": "8355be98793af378de1f34eed05291285b49b4b33c4a3aae4125214e048da2ab",
+    "compute.py": "dd014cceee04696bb2d700428d519ea105edb3781782ef8e265e2beb2dfa4e96",
+    "free_metrics.py": "b00fac470ebbb5beb5f4e63ac72e0dfb3bb1e12ac7397618177a328c231286a9",
+    "export_fp32.py": "7caa11d17c840aaca31825614c6c47d21933b0e41ad7b57086cf98de26fac498",
+    "collect.py": "2a6648ccc31088809ca8130556b559b44d62fc7f07ac5b6405c042f91b85ed4f",
+    "audit_saved_delta.py": "c1022b107449d318986f002bbef949390f02c95e12464917ee461b084d1caa9d",
+    "saved_delta_rank_audit.json": "8782e7d7824948fa0c27bce3dbc21413d51dfe31025f6ce7f8090a32a27cf75b",
+    "measure_base_tail_energy.py": "85ca4572939d5b3afe8753bab3fe66824e59b5eccdc41f7387bd539c3341a7d0",
+    "measure_equal_step_geometry.py": "5549a7e76f7ffd6f5e8cca093ef20e3a3906ebedd03290202c549f2f7f160927",
+    "export.sbatch": "a7fcab56c9c18d55e8636b4156baa44621122580cf2a4a6751f53747f898beea",
+    "run.sbatch": "afeec96d2955f3bdd1aa192960f60fd59407a2f8b80519032ebc8215f235b967",
+    "postprocess.sbatch": "70574771fb9af04a0fb4d2e09ba8193bf96a55e0fadf566756de28b5f163fc02"
+  }
+}

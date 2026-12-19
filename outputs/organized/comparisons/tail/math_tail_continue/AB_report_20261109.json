@@ -1,0 +1,453 @@
+{
+  "A": {
+    "gamma": "1.1",
+    "root": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_continue/gamma1.1/591222",
+    "scores": {
+      "after_math": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.42916666666666664
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.39166666666666666
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.5858585858585859,
+          "val-core/math500/acc/mean@8": 0.787,
+          "val-core/sciknoweval/acc/mean@8": 0.5273617511520737
+        }
+      },
+      "science_step_10": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.42083333333333334
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.3625
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.5782828282828283,
+          "val-core/math500/acc/mean@8": 0.766,
+          "val-core/sciknoweval/acc/mean@8": 0.5273617511520737
+        }
+      },
+      "science_step_33": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.45
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.375
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.5321969696969697,
+          "val-core/math500/acc/mean@8": 0.774,
+          "val-core/sciknoweval/acc/mean@8": 0.5552995391705069
+        }
+      },
+      "science_step_66": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.3875
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.2791666666666667
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.5265151515151515,
+          "val-core/math500/acc/mean@8": 0.75,
+          "val-core/sciknoweval/acc/mean@8": 0.5745967741935484
+        }
+      },
+      "science_step_93": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.32083333333333336
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.2375
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.4741161616161616,
+          "val-core/math500/acc/mean@8": 0.74075,
+          "val-core/sciknoweval/acc/mean@8": 0.5558755760368663
+        }
+      }
+    },
+    "evaluations": [
+      {
+        "name": "after_math/aime24",
+        "seconds": 1262,
+        "start": "2026-11-06T22:33:46+08:00",
+        "end": "2026-11-06T22:54:48+08:00"
+      },
+      {
+        "name": "after_math/aime25",
+        "seconds": 683,
+        "start": "2026-11-06T22:54:53+08:00",
+        "end": "2026-11-06T23:06:16+08:00"
+      },
+      {
+        "name": "after_math/math500_science",
+        "seconds": 13659,
+        "start": "2026-11-06T23:06:21+08:00",
+        "end": "2026-11-07T02:54:00+08:00"
+      },
+      {
+        "name": "science_step_10/aime24",
+        "seconds": 929,
+        "start": "2026-11-07T06:33:28+08:00",
+        "end": "2026-11-07T06:48:57+08:00"
+      },
+      {
+        "name": "science_step_10/aime25",
+        "seconds": 674,
+        "start": "2026-11-07T06:49:02+08:00",
+        "end": "2026-11-07T07:00:16+08:00"
+      },
+      {
+        "name": "science_step_10/math500_science",
+        "seconds": 13608,
+        "start": "2026-11-07T07:00:22+08:00",
+        "end": "2026-11-07T10:47:10+08:00"
+      },
+      {
+        "name": "science_step_33/aime24",
+        "seconds": 912,
+        "start": "2026-11-07T10:51:19+08:00",
+        "end": "2026-11-07T11:06:31+08:00"
+      },
+      {
+        "name": "science_step_33/aime25",
+        "seconds": 665,
+        "start": "2026-11-07T11:06:36+08:00",
+        "end": "2026-11-07T11:17:41+08:00"
+      },
+      {
+        "name": "science_step_33/math500_science",
+        "seconds": 14442,
+        "start": "2026-11-07T11:17:47+08:00",
+        "end": "2026-11-07T15:18:29+08:00"
+      },
+      {
+        "name": "science_step_66/aime24",
+        "seconds": 1202,
+        "start": "2026-11-07T15:32:37+08:00",
+        "end": "2026-11-07T15:52:39+08:00"
+      },
+      {
+        "name": "science_step_66/aime25",
+        "seconds": 647,
+        "start": "2026-11-07T15:52:43+08:00",
+        "end": "2026-11-07T16:03:30+08:00"
+      },
+      {
+        "name": "science_step_66/math500_science",
+        "seconds": 13861,
+        "start": "2026-11-07T16:03:36+08:00",
+        "end": "2026-11-07T19:54:37+08:00"
+      },
+      {
+        "name": "science_step_93/aime24",
+        "seconds": 1055,
+        "start": "2026-11-07T20:06:00+08:00",
+        "end": "2026-11-07T20:23:35+08:00"
+      },
+      {
+        "name": "science_step_93/aime25",
+        "seconds": 610,
+        "start": "2026-11-07T20:23:40+08:00",
+        "end": "2026-11-07T20:33:50+08:00"
+      },
+      {
+        "name": "science_step_93/math500_science",
+        "seconds": 10844,
+        "start": "2026-11-07T20:34:10+08:00",
+        "end": "2026-11-07T23:34:54+08:00"
+      }
+    ],
+    "evaluation_total_seconds": 75053,
+    "training_timing": {
+      "math": {
+        "steps": 93,
+        "summed_timer_seconds": {
+          "start_profile": 0.003794735297560692,
+          "gen": 5613.851210495457,
+          "reward": 15.667648896574974,
+          "old_log_prob": 809.7869499158114,
+          "reward_wait": 0.11199246160686016,
+          "adv": 21.014281310141087,
+          "update_actor": 7219.361563010141,
+          "step": 13684.45345569402,
+          "save_checkpoint": 37.71295072697103,
+          "stop_profile": 0.004004517570137978
+        }
+      },
+      "science": {
+        "steps": 93,
+        "summed_timer_seconds": {
+          "start_profile": 0.004038941115140915,
+          "gen": 4989.076864758506,
+          "reward": 15.452918503433466,
+          "old_log_prob": 773.0898917224258,
+          "reward_wait": 0.15606203861534595,
+          "adv": 29.31885248236358,
+          "update_actor": 6032.033838786185,
+          "step": 11842.152021408081,
+          "save_checkpoint": 143.01149942167103,
+          "stop_profile": 0.004031533375382423
+        }
+      }
+    },
+    "svd": {
+      "total_seconds": 1074.1675148587674,
+      "rounds": 9,
+      "decompositions": 2277,
+      "mean_matrix_seconds": 0.471746822511536,
+      "mean_round_seconds": 119.3519460954186
+    },
+    "delta_percentage_points": {
+      "aime24": {
+        "val-core/math/acc/mean@8": -10.833333333333329
+      },
+      "aime25": {
+        "val-core/math/acc/mean@8": -15.416666666666668
+      },
+      "math500_science": {
+        "val-core/gpqa/acc/mean@8": -11.174242424242426,
+        "val-core/math500/acc/mean@8": -4.625000000000002,
+        "val-core/sciknoweval/acc/mean@8": 2.8513824884792593
+      }
+    }
+  },
+  "B": {
+    "gamma": "1.25",
+    "root": "/share/home/dengkn/SDPO_SVC/outputs/math_tail_continue/gamma1.25/589458",
+    "scores": {
+      "after_math": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.4666666666666667
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.45
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.5763888888888888,
+          "val-core/math500/acc/mean@8": 0.775,
+          "val-core/sciknoweval/acc/mean@8": 0.5279377880184332
+        }
+      },
+      "science_step_10": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.44166666666666665
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.4041666666666667
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.5650252525252525,
+          "val-core/math500/acc/mean@8": 0.7365,
+          "val-core/sciknoweval/acc/mean@8": 0.5383064516129032
+        }
+      },
+      "science_step_33": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.38333333333333336
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.3416666666666667
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.5353535353535354,
+          "val-core/math500/acc/mean@8": 0.752,
+          "val-core/sciknoweval/acc/mean@8": 0.6232718894009217
+        }
+      },
+      "science_step_66": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.3125
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.24166666666666667
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.4911616161616162,
+          "val-core/math500/acc/mean@8": 0.72075,
+          "val-core/sciknoweval/acc/mean@8": 0.648905529953917
+        }
+      },
+      "science_step_93": {
+        "aime24": {
+          "val-core/math/acc/mean@8": 0.26666666666666666
+        },
+        "aime25": {
+          "val-core/math/acc/mean@8": 0.2375
+        },
+        "math500_science": {
+          "val-core/gpqa/acc/mean@8": 0.4602272727272727,
+          "val-core/math500/acc/mean@8": 0.69725,
+          "val-core/sciknoweval/acc/mean@8": 0.6451612903225806
+        }
+      }
+    },
+    "evaluations": [
+      {
+        "name": "after_math/aime24",
+        "seconds": 1241,
+        "start": "2026-11-07T23:40:51+08:00",
+        "end": "2026-11-08T00:01:32+08:00"
+      },
+      {
+        "name": "after_math/aime25",
+        "seconds": 686,
+        "start": "2026-11-08T00:01:37+08:00",
+        "end": "2026-11-08T00:13:03+08:00"
+      },
+      {
+        "name": "after_math/math500_science",
+        "seconds": 13668,
+        "start": "2026-11-08T00:13:11+08:00",
+        "end": "2026-11-08T04:00:59+08:00"
+      },
+      {
+        "name": "science_step_10/aime24",
+        "seconds": 1179,
+        "start": "2026-11-08T07:48:44+08:00",
+        "end": "2026-11-08T08:08:23+08:00"
+      },
+      {
+        "name": "science_step_10/aime25",
+        "seconds": 661,
+        "start": "2026-11-08T08:08:28+08:00",
+        "end": "2026-11-08T08:19:29+08:00"
+      },
+      {
+        "name": "science_step_10/math500_science",
+        "seconds": 14735,
+        "start": "2026-11-08T08:19:34+08:00",
+        "end": "2026-11-08T12:25:09+08:00"
+      },
+      {
+        "name": "science_step_33/aime24",
+        "seconds": 1044,
+        "start": "2026-11-08T12:35:59+08:00",
+        "end": "2026-11-08T12:53:23+08:00"
+      },
+      {
+        "name": "science_step_33/aime25",
+        "seconds": 621,
+        "start": "2026-11-08T12:53:28+08:00",
+        "end": "2026-11-08T13:03:49+08:00"
+      },
+      {
+        "name": "science_step_33/math500_science",
+        "seconds": 10996,
+        "start": "2026-11-08T13:04:21+08:00",
+        "end": "2026-11-08T16:07:37+08:00"
+      },
+      {
+        "name": "science_step_66/aime24",
+        "seconds": 997,
+        "start": "2026-11-08T16:14:21+08:00",
+        "end": "2026-11-08T16:30:58+08:00"
+      },
+      {
+        "name": "science_step_66/aime25",
+        "seconds": 857,
+        "start": "2026-11-08T16:31:03+08:00",
+        "end": "2026-11-08T16:45:20+08:00"
+      },
+      {
+        "name": "science_step_66/math500_science",
+        "seconds": 8591,
+        "start": "2026-11-08T16:45:26+08:00",
+        "end": "2026-11-08T19:08:37+08:00"
+      },
+      {
+        "name": "science_step_93/aime24",
+        "seconds": 956,
+        "start": "2026-11-08T19:20:29+08:00",
+        "end": "2026-11-08T19:36:25+08:00"
+      },
+      {
+        "name": "science_step_93/aime25",
+        "seconds": 554,
+        "start": "2026-11-08T19:36:29+08:00",
+        "end": "2026-11-08T19:45:43+08:00"
+      },
+      {
+        "name": "science_step_93/math500_science",
+        "seconds": 7343,
+        "start": "2026-11-08T19:46:02+08:00",
+        "end": "2026-11-08T21:48:25+08:00"
+      }
+    ],
+    "evaluation_total_seconds": 64129,
+    "training_timing": {
+      "math": {
+        "steps": 93,
+        "summed_timer_seconds": {
+          "start_profile": 0.003929860889911652,
+          "gen": 5603.277166936547,
+          "reward": 16.046121649444103,
+          "old_log_prob": 809.7143284473568,
+          "reward_wait": 0.09918529354035854,
+          "adv": 20.12266970053315,
+          "update_actor": 7238.197721641511,
+          "step": 13690.119604846463,
+          "save_checkpoint": 22.586047757416964,
+          "stop_profile": 0.00418168306350708
+        }
+      },
+      "science": {
+        "steps": 93,
+        "summed_timer_seconds": {
+          "start_profile": 0.003976983949542046,
+          "gen": 4316.924823060632,
+          "reward": 16.230290792882442,
+          "old_log_prob": 751.8975428584963,
+          "reward_wait": 0.1525731384754181,
+          "adv": 35.508684834465384,
+          "update_actor": 5955.032329849899,
+          "step": 11079.47813275829,
+          "save_checkpoint": 206.3331293594092,
+          "stop_profile": 0.003921478986740112
+        }
+      }
+    },
+    "svd": {
+      "total_seconds": 1071.707186806947,
+      "rounds": 9,
+      "decompositions": 2277,
+      "mean_matrix_seconds": 0.4706663095331344,
+      "mean_round_seconds": 119.078576311883
+    },
+    "delta_percentage_points": {
+      "aime24": {
+        "val-core/math/acc/mean@8": -20.0
+      },
+      "aime25": {
+        "val-core/math/acc/mean@8": -21.250000000000004
+      },
+      "math500_science": {
+        "val-core/gpqa/acc/mean@8": -11.616161616161612,
+        "val-core/math500/acc/mean@8": -7.774999999999999,
+        "val-core/sciknoweval/acc/mean@8": 11.722350230414747
+      }
+    }
+  },
+  "scheduler": {
+    "A": {
+      "math_elapsed_seconds": 14793,
+      "continuation_elapsed_seconds": 90543,
+      "completed": "2026-11-07 23:34:57 Asia/Shanghai"
+    },
+    "B": {
+      "math_elapsed_seconds": 14340,
+      "continuation_elapsed_seconds": 80009,
+      "completed": "2026-11-08 21:48:26 Asia/Shanghai"
+    },
+    "continuation_submitted": "2026-11-06 00:29:23 Asia/Shanghai",
+    "continuation_started": "2026-11-06 22:25:54 Asia/Shanghai",
+    "initial_queue_seconds": 78991,
+    "continuation_serial_seconds": 170552,
+    "submission_to_finish_seconds": 249543
+  },
+  "timing_notes": "Training values sum logged timing_s/step over 93 steps. SVD is included in Math and not additive. Evaluation durations use invocation.json to 0.metrics.json mtime and include subprocess initialization. Combined allocation time sums the earlier Math job and continuation job, including associated setup/merge/failure overhead.",
+  "metric": "Per-question mean accuracy across eight sampled responses, not pass@8."
+}

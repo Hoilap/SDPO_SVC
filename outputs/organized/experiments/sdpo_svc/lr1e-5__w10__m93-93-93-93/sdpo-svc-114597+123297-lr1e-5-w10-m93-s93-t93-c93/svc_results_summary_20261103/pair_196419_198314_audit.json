@@ -1,0 +1,46 @@
+{
+  "pair": [
+    "196419",
+    "198314"
+  ],
+  "identical_selection": true,
+  "shared_source_hashes_match": true,
+  "command_differences": {
+    "math": {
+      "trainer.group_name": [
+        "math-warmup-ab",
+        "math-warmup-svc"
+      ],
+      "trainer.experiment_name": [
+        "math-w0-seed42-math",
+        "svc-math-w0-seed42-math"
+      ],
+      "trainer.default_local_dir": [
+        "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/checkpoints/math",
+        "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_svc/math-w0-seed42/198314/checkpoints/math"
+      ]
+    },
+    "science": {
+      "trainer.group_name": [
+        "math-warmup-ab",
+        "math-warmup-svc"
+      ],
+      "trainer.experiment_name": [
+        "math-w0-seed42-science",
+        "svc-math-w0-seed42-science"
+      ],
+      "actor_rollout_ref.model.path": [
+        "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/hf_models/01-math",
+        "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_svc/math-w0-seed42/198314/hf_models/01-math-svc"
+      ],
+      "trainer.default_local_dir": [
+        "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/checkpoints/science",
+        "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_svc/math-w0-seed42/198314/checkpoints/science"
+      ],
+      "actor_rollout_ref.actor.self_distillation.teacher_path": [
+        "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w0-seed42/196419/hf_models/01-math",
+        "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_svc/math-w0-seed42/198314/hf_models/01-math-svc"
+      ]
+    }
+  }
+}

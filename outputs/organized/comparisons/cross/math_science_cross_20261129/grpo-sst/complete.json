@@ -1,0 +1,5 @@
+{
+  "job_id": "681995",
+  "arm": "grpo-sst",
+  "model": "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/grpo-sst/hf_models/02-science-raw"
+}

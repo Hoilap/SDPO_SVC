@@ -1,0 +1,93 @@
+{
+  "analysis_job_id": 667331,
+  "definition": "Stage-local delta: end-of-stage weights minus actual stage initialization weights. Bottom 50% of singular slots per matrix; sum squared singular values pooled across all 252 projection matrices.",
+  "matrix_count": 252,
+  "methods": {
+    "grpo": {
+      "math_job": "122088",
+      "warmup": 10,
+      "max_response_length": 8192
+    },
+    "sdpo": {
+      "math_job": "579948",
+      "science_job": "579949",
+      "tool_code_job": "588595",
+      "warmup": 0,
+      "max_response_length": 2048
+    }
+  },
+  "results": [
+    {
+      "key": "grpo_science",
+      "method": "grpo",
+      "stage": "science",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/01-math-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/02-science-raw",
+      "training_job_id": "122088",
+      "total_norm": 5.4687966049500085,
+      "bottom50_norm": 1.5982625510783735,
+      "bottom50_energy_fraction": 0.08541078321733009,
+      "bottom50_energy_pct": 8.541078321733009
+    },
+    {
+      "key": "sdpo_science",
+      "method": "sdpo",
+      "stage": "science",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/hf_models/02-science-raw",
+      "training_job_id": "579949",
+      "total_norm": 6.660152465613179,
+      "bottom50_norm": 1.681981612369746,
+      "bottom50_energy_fraction": 0.0637784771000602,
+      "bottom50_energy_pct": 6.377847710006019
+    },
+    {
+      "key": "grpo_tool",
+      "method": "grpo",
+      "stage": "tool",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/02-science-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/03-tool-raw",
+      "training_job_id": "122088",
+      "total_norm": 4.437894632433328,
+      "bottom50_norm": 1.2416671443472336,
+      "bottom50_energy_fraction": 0.07828100731347182,
+      "bottom50_energy_pct": 7.828100731347182
+    },
+    {
+      "key": "sdpo_tool",
+      "method": "sdpo",
+      "stage": "tool",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/sdpo/hf_models/02-science-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105/sdpo/hf_models/03-tool-raw",
+      "training_job_id": "588595",
+      "total_norm": 5.317510316627586,
+      "bottom50_norm": 1.505404036217487,
+      "bottom50_energy_fraction": 0.08014740583008646,
+      "bottom50_energy_pct": 8.014740583008646
+    },
+    {
+      "key": "grpo_code",
+      "method": "grpo",
+      "stage": "code",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/03-tool-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/04-code-raw",
+      "training_job_id": "122088",
+      "total_norm": 5.01686305162388,
+      "bottom50_norm": 1.4491428653166076,
+      "bottom50_energy_fraction": 0.08343685272944187,
+      "bottom50_energy_pct": 8.343685272944187
+    },
+    {
+      "key": "sdpo_code",
+      "method": "sdpo",
+      "stage": "code",
+      "base": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105/sdpo/hf_models/03-tool-raw",
+      "trained": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/restart-20261105/sdpo/hf_models/04-code-raw",
+      "training_job_id": "588595",
+      "total_norm": 4.830516488357556,
+      "bottom50_norm": 1.4908271346181305,
+      "bottom50_energy_fraction": 0.09525053853943456,
+      "bottom50_energy_pct": 9.525053853943456
+    }
+  ]
+}

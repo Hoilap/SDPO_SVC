@@ -1,0 +1,54 @@
+{
+  "provenance": {
+    "job_id": 762535,
+    "matrix_count": 252,
+    "scope": "Attention q/k/v/o and MLP gate/up/down projection weights",
+    "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+    "math": "/share/home/dengkn/SDPO_SVC/outputs/negative_hint_sdpo/launch-b6c83363/run/hf_models/01-math-raw",
+    "science10": "/share/home/dengkn/SDPO_SVC/outputs/negative_hint_sdpo/launch-b6c83363/run_resume_757106/checkpoints/Negative-Hint-SDPO-CL-02-science/global_step_10",
+    "science50": "/share/home/dengkn/SDPO_SVC/outputs/negative_hint_sdpo/launch-b6c83363/run_resume_757106/hf_models/02-science-raw",
+    "rank_definition": "exp entropy of normalized singular-value-squared spectrum per matrix",
+    "update_definition": "Math = Math-base; Science10/50 = Science checkpoint-Math checkpoint",
+    "storage_dtype": {
+      "base": "BF16",
+      "math": "F32",
+      "science10": "F32",
+      "science50": "F32"
+    },
+    "index_sha256": {
+      "base": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c",
+      "math": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927",
+      "science10": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927",
+      "science50": "e5329e435c80345f5dab3531a050f217fbcb3a9771d46949f9182097f9ef1927"
+    }
+  },
+  "matrix_count": 252,
+  "math_delta_norm": 0.46210878873543587,
+  "math_delta_energy": 0.21354453262653172,
+  "science10_delta_norm": 0.22569821560994077,
+  "science50_delta_norm": 0.5017446337485558,
+  "science10_science50_direction_cosine_pooled": 0.6688962838334941,
+  "science10_science50_direction_cosine_mean": 0.6734521017795855,
+  "effective_rank_energy_mean": {
+    "math": 270.1289924431909,
+    "science10": 233.77610496494574,
+    "science50": 203.39498189962836
+  },
+  "directions_mean": {
+    "math": {
+      "90": 495.3095238095238,
+      "95": 839.4801587301587,
+      "99": 1541.313492063492
+    },
+    "science10": {
+      "90": 581.9206349206349,
+      "95": 975.968253968254,
+      "99": 1642.623015873016
+    },
+    "science50": {
+      "90": 440.92857142857144,
+      "95": 775.9404761904761,
+      "99": 1488.5714285714287
+    }
+  }
+}

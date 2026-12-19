@@ -1,0 +1,57 @@
+{
+  "study": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106",
+  "warmup": {
+    "math": 10,
+    "science": 10,
+    "tool": 10,
+    "code": 10
+  },
+  "shared_math": {
+    "job_id": "589460",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-w10-math",
+      "--export=ALL,A4_W10_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106,A4_SOURCE_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+      "--dependency=afterok:589459",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106/train.sbatch",
+      "shared_math"
+    ]
+  },
+  "serial_branches": true,
+  "remote_head": "3a04ccd8cbfb536538d67fba0dad84f1fc2602ae",
+  "preflight": {
+    "job_id": "589459",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-w10-preflight",
+      "--export=ALL,A4_W10_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106,A4_SOURCE_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106/preflight.sbatch"
+    ]
+  },
+  "sdpo_svc": {
+    "job_id": "589461",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-w10-svc",
+      "--export=ALL,A4_W10_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106,A4_SOURCE_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+      "--dependency=afterok:589460",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106/train.sbatch",
+      "sdpo_svc"
+    ]
+  },
+  "sdpo": {
+    "job_id": "589462",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--job-name=a4-w10-sdpo",
+      "--export=ALL,A4_W10_STUDY_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106,A4_SOURCE_ROOT=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source",
+      "--dependency=afterok:589460,afterany:589461",
+      "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w10/study-20261106/train.sbatch",
+      "sdpo"
+    ]
+  }
+}

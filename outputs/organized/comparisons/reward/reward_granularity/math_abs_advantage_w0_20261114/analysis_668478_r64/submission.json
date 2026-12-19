@@ -1,0 +1,8 @@
+{
+  "job_id": "668512",
+  "root": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/analysis_668478_r64",
+  "training_job_id": 668478,
+  "step": 50,
+  "device": "cpu",
+  "rank": 64
+}

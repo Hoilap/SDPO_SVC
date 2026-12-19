@@ -1,0 +1,23 @@
+{
+  "synthetic_shapes": 3,
+  "wide_and_square_structural_zero_verified": true,
+  "scale_invariance": true,
+  "real_matrix": "model.layers.0.self_attn.q_proj.weight",
+  "real_checks": [
+    {
+      "r": 0.0001,
+      "computed": 0.00010688567129238208,
+      "direct_QR": 0.00010688567129239585,
+      "QR_fallback": 0.00010688567129238151,
+      "error": 1.3769367590565906e-17
+    },
+    {
+      "r": 0.001,
+      "computed": 0.0010688860032686436,
+      "direct_QR": 0.0010688860032687607,
+      "QR_fallback": 0.001068886003268638,
+      "error": 1.1709383462843448e-16
+    }
+  ],
+  "max_absolute_error": 1.1709383462843448e-16
+}

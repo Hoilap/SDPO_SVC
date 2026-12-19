@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-rescaling-674056+675167-g1.1-m10-s10-t10-c10",
+  "method": "sdpo",
+  "config_key": "m10-10-10-10__gamma1.1",
+  "source_path": "outputs/four_stage/sdpo-rescaling-674056+675167-g1.1-m10-s10-t10-c10",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

@@ -1,0 +1,17 @@
+{
+  "checkpoints": 23,
+  "matrix_records": 5796,
+  "all_aggregations_verified": true,
+  "uniform_and_rank1_spectra_verified": true,
+  "scaling_invariance_verified": true,
+  "sha256": {
+    "summary.csv": "05455b8cb10b8addb36a38f5ecad16c25cc6b14100afa5a58ab598692e302667",
+    "per_matrix.csv": "56e78d57407bf8ea0caa4750dcc308df8e415cf172ca75625eda189098791134",
+    "by_layer.csv": "51e8b5b6cc56fa61032c42d61164dd8211f69abe336cd965d5e173aafdc18f51",
+    "by_projection.csv": "28be25a18e9cab5e0541f8b6a55800e3cc8754ecfb4370a144e6b464bf48f996",
+    "results.json": "975942d37050feb589e1613b67b614fe9894edb40253e9e14b5733e334ed1395",
+    "rank_metrics.py": "4a8e57224c2044a1fe247cf460d05d1630cba6307bb0e1ece4b42b7d4b188571",
+    "collect_remote.py": "e741161c1ed3fcdf88541bfdbc9b518cba42f158bdf93381e7027c6fabbe47c5",
+    "summarize.py": "e1a3cfd9b1fdfe0a759df388e86dab7e00c9eb8e4dda9672af1a9511cb00fe31"
+  }
+}

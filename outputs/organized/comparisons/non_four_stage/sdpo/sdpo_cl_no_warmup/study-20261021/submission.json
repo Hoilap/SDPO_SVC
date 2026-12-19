@@ -1,0 +1,9 @@
+{
+  "job_id": "215834",
+  "reference_job": "124450",
+  "warmup_steps_all_stages": 0,
+  "study_root": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_no_warmup/study-20261021",
+  "run_root": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_no_warmup/study-20261021/runs/215834",
+  "stdout": "/share/home/dengkn/SDPO_SVC/logs/sdpo-cl-w0-215834.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/logs/sdpo-cl-w0-215834.err"
+}

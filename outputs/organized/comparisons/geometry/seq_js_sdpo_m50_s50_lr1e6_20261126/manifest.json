@@ -1,0 +1,8 @@
+{
+  "experiment_id": "seq_js_sdpo_m50_s50_lr1e6_20261126",
+  "method": "sdpo_seq_reward",
+  "config_key": "lr1e6",
+  "source_path": "outputs/seq_js_sdpo_m50_s50_lr1e6_20261126",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

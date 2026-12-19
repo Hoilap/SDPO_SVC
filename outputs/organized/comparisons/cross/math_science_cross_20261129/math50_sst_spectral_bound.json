@@ -1,0 +1,12 @@
+{
+  "checkpoint": 674031,
+  "stage": "Math50",
+  "math_lr_from_archived_config": 1e-05,
+  "precision": "FP32",
+  "source": "outputs/r_free_compare_20261128/per_matrix.csv",
+  "source_sha256": "3324ae1e6124e6720e705c8d4796e56aef56adfdf45741da31d0f71a848626ee",
+  "matrix_count": 252,
+  "pooled_top_1_percent_energy_lower_bound": 0.9999989818461039,
+  "mean_normalized_energy_entropy_rank_upper_bound": 0.010323967951884623,
+  "rationale": "The orthogonal free-to-free block has rank at most k. The best rank-k approximation retains at least the energy of this projection. For a head energy fraction at least p >= k/n, maximum entropy is obtained by putting p uniformly in the head and 1-p uniformly in the tail."
+}

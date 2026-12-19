@@ -1,0 +1,376 @@
+{
+  "execution_host": "manager",
+  "date": "2026-10-19",
+  "tokenizer": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507/tokenizer.json",
+  "units": "tokens",
+  "add_special_tokens": false,
+  "truncation": false,
+  "quantile_method": "numpy.percentile default linear",
+  "results": [
+    {
+      "dataset": "DAPO-Math-17k/train",
+      "field": "reward_model.ground_truth",
+      "n": 17917,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+      ],
+      "note": "First source block only; final answers, no derivations",
+      "mean": 2.32,
+      "min": 1,
+      "max": 23,
+      "p50": 2.0,
+      "p90": 4.0,
+      "p95": 4.0,
+      "p99": 7.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Science/biology/train",
+      "field": "reward_model.ground_truth",
+      "n": 450,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Science/chemistry/train",
+      "field": "reward_model.ground_truth",
+      "n": 1890,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Science/material/train",
+      "field": "reward_model.ground_truth",
+      "n": 841,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Science/physics/train",
+      "field": "reward_model.ground_truth",
+      "n": 720,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Tool/train",
+      "field": "reward_model.ground_truth",
+      "n": 4046,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/tooluse/train.parquet"
+      ],
+      "note": "Serialized tool-call JSON",
+      "mean": 62.55,
+      "min": 15,
+      "max": 1395,
+      "p50": 42.0,
+      "p90": 121.0,
+      "p95": 170.0,
+      "p99": 312.2,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Science/biology/test",
+      "field": "reward_model.ground_truth",
+      "n": 50,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Science/chemistry/test",
+      "field": "reward_model.ground_truth",
+      "n": 210,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Science/material/test",
+      "field": "reward_model.ground_truth",
+      "n": 94,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Science/physics/test",
+      "field": "reward_model.ground_truth",
+      "n": 80,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "Tool/test",
+      "field": "reward_model.ground_truth",
+      "n": 68,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet"
+      ],
+      "note": "Serialized tool-call JSON",
+      "mean": 56.04,
+      "min": 15,
+      "max": 247,
+      "p50": 42.0,
+      "p90": 119.3,
+      "p95": 124.3,
+      "p99": 208.81,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "GPQA-Diamond/test",
+      "field": "reward_model.ground_truth",
+      "n": 198,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/cl/science/gpqa/gpqa_diamond.parquet"
+      ],
+      "note": "Choice labels, no derivations",
+      "mean": 1.0,
+      "min": 1,
+      "max": 1,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "AIME24/test",
+      "field": "solution",
+      "n": 30,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/cl/math/aime24/test-00000-of-00001.parquet"
+      ],
+      "note": "Boxed final answers",
+      "mean": 6.77,
+      "min": 6,
+      "max": 7,
+      "p50": 7.0,
+      "p90": 7.0,
+      "p95": 7.0,
+      "p99": 7.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "aime25/test",
+      "field": "answer",
+      "n": 30,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/cl/math/aime25/test.jsonl"
+      ],
+      "note": "",
+      "mean": 2.7,
+      "min": 2,
+      "max": 3,
+      "p50": 3.0,
+      "p90": 3.0,
+      "p95": 3.0,
+      "p99": 3.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "math500/test",
+      "field": "answer",
+      "n": 500,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/cl/math/math500/test.jsonl"
+      ],
+      "note": "",
+      "mean": 4.27,
+      "min": 1,
+      "max": 32,
+      "p50": 2.5,
+      "p90": 9.0,
+      "p95": 11.05,
+      "p99": 23.0,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "dataset": "math500/test",
+      "field": "solution",
+      "n": 500,
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/datasets/cl/math/math500/test.jsonl"
+      ],
+      "note": "",
+      "mean": 219.28,
+      "min": 18,
+      "max": 1389,
+      "p50": 165.0,
+      "p90": 468.6,
+      "p95": 594.6,
+      "p99": 825.06,
+      "empty": 0,
+      "gt_2048": 0,
+      "gt_4096": 0,
+      "gt_8192": 0
+    },
+    {
+      "n": 30,
+      "mean": 2.7666666666666666,
+      "min": 2,
+      "max": 3,
+      "p50": 3.0,
+      "p95": 3.0,
+      "p99": 3.0,
+      "dataset": "AIME24/test-normalized",
+      "field": "reward_model.ground_truth",
+      "files": [
+        "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet"
+      ],
+      "note": "Boxed wrapper removed by experiment preprocessing"
+    }
+  ],
+  "unavailable_reference_solutions": [
+    {
+      "dataset": "Dolci-Code/normalized-train",
+      "n": 20740,
+      "reason": "ground_truth contains test suites, not reference solution code"
+    },
+    {
+      "dataset": "LiveCodeBench-v6/test6.jsonl",
+      "n": 175,
+      "reason": "No reference solution field",
+      "source_fields": [
+        "question_title",
+        "question_content",
+        "platform",
+        "question_id",
+        "contest_id",
+        "contest_date",
+        "starter_code",
+        "difficulty",
+        "public_test_cases",
+        "private_test_cases",
+        "metadata"
+      ]
+    }
+  ],
+  "validation": {
+    "matching_transformers_and_native_stat_rows": 16,
+    "scope": "Complete datasets, except DAPO uses first 17917 source rows; no 3000-example try-profile subsampling",
+    "excluded": "Code test-suite token lengths were not completed and are not reference-answer measurements"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "job_id": "575705",
+  "relaunch_of": "391346",
+  "from_base": true,
+  "base_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "study_root": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024",
+  "run_root": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024/runs/575705",
+  "stages": {
+    "math": {
+      "lr": 9.408602150537635e-06,
+      "warmup": 0,
+      "steps": 93
+    },
+    "science": {
+      "lr": 9.408602150537635e-06,
+      "warmup": 0,
+      "steps": 93
+    }
+  },
+  "source_and_data_hashes_verified": true,
+  "stdout": "/share/home/dengkn/SDPO_SVC/logs/math-science-const-c-575705.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/logs/math-science-const-c-575705.err"
+}

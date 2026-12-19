@@ -1,0 +1,41 @@
+{
+  "method": "paired prompt bootstrap, 2000 replicates; conditional on these two trained models, not seed uncertainty",
+  "sources": {
+    "math": {
+      "final_accuracy_gain": {
+        "estimate": 0.0625,
+        "ci95": [
+          0.022916666666666665,
+          0.10416666666666667
+        ],
+        "prompts": 60
+      },
+      "forgetting_reduction": {
+        "estimate": 0.0125,
+        "ci95": [
+          -0.041666666666666664,
+          0.06875
+        ],
+        "prompts": 60
+      }
+    },
+    "math500": {
+      "final_accuracy_gain": {
+        "estimate": 0.091,
+        "ci95": [
+          0.07125,
+          0.11225
+        ],
+        "prompts": 500
+      },
+      "forgetting_reduction": {
+        "estimate": 0.056,
+        "ci95": [
+          0.033,
+          0.07925
+        ],
+        "prompts": 500
+      }
+    }
+  }
+}

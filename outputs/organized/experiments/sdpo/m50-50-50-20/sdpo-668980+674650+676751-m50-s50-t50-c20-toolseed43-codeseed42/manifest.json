@@ -1,0 +1,8 @@
+{
+  "experiment_id": "sdpo-668980+674650+676751-m50-s50-t50-c20-toolseed43-codeseed42",
+  "method": "sdpo",
+  "config_key": "m50-50-50-20",
+  "source_path": "outputs/four_stage/sdpo-668980+674650+676751-m50-s50-t50-c20-toolseed43-codeseed42",
+  "origin": "local",
+  "analysis_location": "outputs/organized/comparisons"
+}

@@ -1,0 +1,37 @@
+{
+  "archive": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/analysis_668478_r64/delta_spectrum.json",
+  "weight_precision": "BF16",
+  "matrix_count": 252,
+  "bf16_spectrum_mean": {
+    "prefix_rank": 1870.9285714285713,
+    "retained_energy_fraction": 0.9900337924915871,
+    "cv": 0.6913947829519935,
+    "exact_99_cv": 0.6915274627251901,
+    "full_cv": 0.7438706257876757,
+    "full_variance": 5.432587385002205e-06
+  },
+  "math_science_evaluation": {
+    "after_math": {
+      "math": {
+        "questions": 560,
+        "score": 73.41517857142857
+      },
+      "science": {
+        "questions": 0,
+        "score": null
+      },
+      "source": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/math_science_668478_20261122/evaluation/after_math/after_math/0.metrics.json"
+    },
+    "after_science": {
+      "math": {
+        "questions": 560,
+        "score": 67.76785714285714
+      },
+      "science": {
+        "questions": 632,
+        "score": 54.58860759493671
+      },
+      "source": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/math_science_668478_20261122/evaluation/after_science/after_science/0.metrics.json"
+    }
+  }
+}

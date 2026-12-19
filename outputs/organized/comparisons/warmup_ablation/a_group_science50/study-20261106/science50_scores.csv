@@ -1,0 +1,2 @@
+method,after_stage,training_steps,Math_pct,Math500_pct,GPQA_pct,SciKnowEval_pct
+shared_raw,science,50,30.625000000000004,70.125,52.96717171717171,57.92050691244239

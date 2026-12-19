@@ -1,0 +1,9 @@
+{
+  "decision": "Do not use external-model trajectories; use original final answers for OPSD as requested.",
+  "original_math_rows": 3000,
+  "local_opsd_reference_matched_rows": 146,
+  "external_dapo_low_effort_exact_prompt_matches": 3000,
+  "external_dapo_low_effort_correct_final_answers": 2060,
+  "external_data_used_for_training": false,
+  "temporary_downloads_removed": true
+}

@@ -1,0 +1,35 @@
+{
+  "parameter_displacement": [
+    {
+      "stage": "Math",
+      "w0_l2": 4.722115549835388,
+      "w10_l2": 4.006460554888137,
+      "reduction_fraction": 0.15155389303681888
+    },
+    {
+      "stage": "Science",
+      "w0_l2": 4.901492036804479,
+      "w10_l2": 4.721054041647407,
+      "reduction_fraction": 0.036812871224148336
+    },
+    {
+      "stage": "Total",
+      "w0_l2": 6.838339150291493,
+      "w10_l2": 6.20106896157931,
+      "reduction_fraction": 0.09319078429811711
+    }
+  ],
+  "math_update_direction_cosine": 0.08563218675806758,
+  "interpretation": [
+    "Warmup has smaller saved-endpoint displacements in both stages; a smaller-update explanation remains viable.",
+    "Different Math-update directions do not establish a warmup-specific benefit: learning-rate changes and online sampling also change trajectories.",
+    "Corrected MATH500 final gap is 9.10 percentage points; forgetting reduction is 5.60 points after adjusting for post-Math baselines.",
+    "Corrected AIME final gap is 6.25 points; forgetting reduction is only 1.25 points."
+  ],
+  "limits": [
+    "Single training seed.",
+    "BF16 saved endpoints; not full optimizer update path length.",
+    "No retrained update-matched causal control.",
+    "Conservative extraction is not an exhaustive assessment of mathematical reasoning."
+  ]
+}

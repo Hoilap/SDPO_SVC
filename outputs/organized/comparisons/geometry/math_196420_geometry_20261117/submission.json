@@ -1,0 +1,10 @@
+{
+  "job_id": 669367,
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "trained": "/share/home/dengkn/SDPO_SVC/outputs/math_warmup_ab/math-w10-seed42/196420/hf_models/01-math",
+  "device": "cpu",
+  "cpus": 16,
+  "rank": 64,
+  "remote_output": "/share/home/dengkn/SDPO_SVC/outputs/math_196420_geometry_20261117/cpu",
+  "cache": "/share/home/dengkn/SDPO_SVC/outputs/weight_geometry_cache/Qwen3-4B-Instruct-2507-r64-fp64"
+}

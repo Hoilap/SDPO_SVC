@@ -1,0 +1,966 @@
+{
+  "original_job": 589465,
+  "completed_questions": 1480,
+  "remaining_questions": 180,
+  "preserved_samples": 11840,
+  "expected_new_samples": 1440,
+  "total_questions": 1660,
+  "original_scores": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/evaluation/04-code/score_rescue_589465/scores-185-batches.jsonl",
+  "original_scores_sha256": "eef0410dab7759fbbc0a5df1aff9d0ff6b9709ab8f9cbf4ba21de121dcd944f3",
+  "original_model": "/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/hf_models/04-code-svc",
+  "original_invocation": [
+    "/share/home/dengkn/miniconda3/envs/sdpo/bin/python3",
+    "-m",
+    "verl.trainer.main_ppo",
+    "--config-name",
+    "baseline_grpo",
+    "ray_kwargs.ray_init.num_cpus=24",
+    "data.train_files=[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\"]",
+    "data.train_max_samples=32",
+    "data.shuffle=False",
+    "data.val_files=[\"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet\", \"/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet\", \"/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet\"]",
+    "data.val_max_samples=-1",
+    "data.training_val_fraction=1.0",
+    "data.filter_overlong_prompts=False",
+    "data.truncation=error",
+    "data.max_prompt_length=2816",
+    "data.max_response_length=8192",
+    "data.val_batch_size=8",
+    "data.dataloader_num_workers=2",
+    "max_model_len=11008",
+    "actor_rollout_ref.model.path=/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/hf_models/04-code-svc",
+    "actor_rollout_ref.rollout.tensor_model_parallel_size=2",
+    "actor_rollout_ref.rollout.agent.num_workers=2",
+    "actor_rollout_ref.rollout.val_kwargs.n=8",
+    "actor_rollout_ref.rollout.val_kwargs.temperature=0.6",
+    "actor_rollout_ref.rollout.val_kwargs.top_p=0.95",
+    "actor_rollout_ref.rollout.val_kwargs.top_k=-1",
+    "actor_rollout_ref.rollout.val_kwargs.do_sample=True",
+    "trainer.val_only=True",
+    "trainer.val_before_train=True",
+    "trainer.resume_mode=disable",
+    "trainer.logger=['console']",
+    "trainer.n_gpus_per_node=4",
+    "trainer.nnodes=1",
+    "trainer.validation_dump_generations=True",
+    "trainer.validation_data_dir=/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/evaluation/04-code",
+    "trainer.default_local_dir=/share/home/dengkn/SDPO_SVC/outputs/a_group_science50/study-20261106/sdpo_svc/evaluation/runtime/04-code",
+    "custom_reward_function.path=/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/source/verl/utils/reward_score/feedback/__init__.py",
+    "reward_model.launch_reward_fn_async=False"
+  ],
+  "original_files": [
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/tooluse/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/livecodebench-v6.parquet"
+  ],
+  "expected": [
+    {
+      "evaluation_question_index": 1480,
+      "prompt_sha256": "3fbbed9dd3d4abde7d37c0295bdd37931dd3871e5bf7de753dec5e0e4c540f48",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1481,
+      "prompt_sha256": "022f596a85921b27156c36d4c1425fd2e9c5f55c4e1ba5c698f3e8583b1ad33f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1482,
+      "prompt_sha256": "cebdf6eb86309da789c44ac251f4bb9edff7fb72f969205529189eca051324d9",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1483,
+      "prompt_sha256": "61cc4497b27fa9cb50f295443033f5e4117628e4fbee4d4922c478286b00283d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1484,
+      "prompt_sha256": "b97f66154f26473965c448ec9ce411cd7c2d7dc5a6752aa552aeb3a85a530eb3",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1485,
+      "prompt_sha256": "515176096ccaa6643eb27ede3d80abd8d39596850c62506882581c21b7d544e3",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1486,
+      "prompt_sha256": "fce96965582ace7e3ccf384494bbecb0d6449332f2a62b91ab9d99be578d5306",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1487,
+      "prompt_sha256": "4867351b449ac29590cd2770bd714caf44ac86f704355c636db1a44910f3504d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1488,
+      "prompt_sha256": "b10e4f674f5923298940af9e7ff8a5fae27ced2045a8d49a060a13751ec0b8e9",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1489,
+      "prompt_sha256": "ba07c44de1f1fa022630c68c47edca36e0cdbfe3efe9b0c1280566bf52267acf",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1490,
+      "prompt_sha256": "e10aa1b6a9895541d3775d8be57bc4e5833b9617da343af6648d32453a52e3d5",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1491,
+      "prompt_sha256": "88ff4e425cb99d2804e5e8a5ff7cbd521f001c11c4959e9433369ef41a6fc610",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1492,
+      "prompt_sha256": "a5dad014f2cb5f6d01d427f9bbc645867e1f766d4b44b935c54420b2eda0a16e",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1493,
+      "prompt_sha256": "722bf414270f999fb25cbd4579d4b96dabe809e5bbf8085a39cba84f6814bef0",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1494,
+      "prompt_sha256": "85defb1bb7dd79b890f4ed7ab7cc8c1614b4d59a5e92c5965a0c51f254da27e4",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1495,
+      "prompt_sha256": "bc6332161b7dc70e6df0c85b4a780fdf925853bb20107e6f015dfa2a1bf8259c",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1496,
+      "prompt_sha256": "9f0c351a6c62d6781a331687443b41f6c9672d3f2bb09fbeb489768185413028",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1497,
+      "prompt_sha256": "054705e721b0ddb76e107f1111fd5a950b8173a7bcded8cfff27b1871a433c1c",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1498,
+      "prompt_sha256": "02111ae7e468a1c9f9d7847208c43d213c3486b092e8a1a82e0c924e0ed8435c",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1499,
+      "prompt_sha256": "290573da9fe532d8b2e1596d62bfcc0e5ec614ad485622e605be9a5354bc45ab",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1500,
+      "prompt_sha256": "41157dbe879419f1d2276b27c48e25f98b08de548ade26246797ba0575330fbf",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1501,
+      "prompt_sha256": "71c2af6d1a59abb0a13aaa326881d652dba180efebb07311640bbeaad2fc1668",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1502,
+      "prompt_sha256": "bf2209a314f77f499fa1282b4f8eeb6a2222b8f913d1c54f2da7af66e39f5a1b",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1503,
+      "prompt_sha256": "e6af535d255a59bc790bb665dcf04792ec760249120c0c197d3df150c4b3f094",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1504,
+      "prompt_sha256": "9a505d8756c235a2166a3add0105faff2d064ea07d6047fda308bf23a18606da",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1505,
+      "prompt_sha256": "bc688df14c9fa9588809e1fb88740eef599d08ab85e1aaeca033cccb97731653",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1506,
+      "prompt_sha256": "25e3f10f4d4893f5fb5e040b04af335554fd73f0f1215d717000c74d200d13bc",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1507,
+      "prompt_sha256": "aa5ae87adcd9e0357f2e48cb387d7e0feb9d0ae8cdff30b489207dd73fc31237",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1508,
+      "prompt_sha256": "277db76c08f76bfd2d99dbbb60056854bf71802c1f80314f126938fdc3fc5b82",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1509,
+      "prompt_sha256": "984eb42df883a8faa30c87549c424978b23c3c782061675ac62663c31ec502a8",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1510,
+      "prompt_sha256": "c9fe4daa69e2f75c9eab7af4c3bd22ed6f47f5ec7b215f7f7f2633df7729726f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1511,
+      "prompt_sha256": "128c5188a260d382df4858f269cfe795c3ab6204096fff52cee0cd4178a86159",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1512,
+      "prompt_sha256": "33090c2ce1e7d2518c0b14be44273404db1e718b26cb6fb1def32429d2f91720",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1513,
+      "prompt_sha256": "047cc70340c8622ff2129cb8982bef9bc0fadcfa86d80491caa114b1a93da912",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1514,
+      "prompt_sha256": "747590e67f0a8d2fa42d0ebc3491ef5b8e220b5ceb1cb99134e64a480b81a9aa",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1515,
+      "prompt_sha256": "aa2cc3fb86302e22a0baa787f47f39a46af417083d609245f8c67e8e6f96654c",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1516,
+      "prompt_sha256": "1477bd5ce74e23d239d25c60c8995b41af12de3d2b685188a965ceb99451d17c",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1517,
+      "prompt_sha256": "2a5f063809dd1825065b79b4f210d1af7c6bba61d4a64f71387f1c2458400764",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1518,
+      "prompt_sha256": "b70a17ec58db737421bbe107349b5238348d59b5c18ec8c07db691ceb151da7f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1519,
+      "prompt_sha256": "e1bdc7f94d17e76785a0dec9a498741db3c789f8eb04a2b72dd876e594163798",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1520,
+      "prompt_sha256": "67132cc792ae8b778bec615f00631561cea9344f3cb426703fae83985b498dd0",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1521,
+      "prompt_sha256": "176041cdfb691f95aca5773a15c3763f59e0e127d3d9d72ef457eb724ea895aa",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1522,
+      "prompt_sha256": "e34d2fecae6dbf91bbbb89a2a2405673edbf252cebe4ce03ce2dce4ff584c0b9",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1523,
+      "prompt_sha256": "b8794279338df63b2fa782a7d339a1471fceb1a85a2bec491f72ef1c0671e2b6",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1524,
+      "prompt_sha256": "cda12a2e6cca07f358bf3a54f147ec82329d7cc5c01f34ff8b776ee023ea10c9",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1525,
+      "prompt_sha256": "21428e741fd85dd97ae1c61a30a8283dd7623bdf6b2d6e69fa7cc3f12d5f8f61",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1526,
+      "prompt_sha256": "4d68f7818b89728aa8d08dcd341857f3e8412b1dbe97914922e7e7384f39251c",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1527,
+      "prompt_sha256": "2183cca0e4b99424c2437c1bfdb191555b17b47ad754e0a95d711f33a80d24e8",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1528,
+      "prompt_sha256": "901b83e832f06090a025111ea1c7b55077fbe16c16309f2326fdabbf2c1dcdcf",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1529,
+      "prompt_sha256": "2810c5b53db759dba380a499c4dff02d5ca00e8755f2696ef374a3a4958126eb",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1530,
+      "prompt_sha256": "cfadb8ef26d297ef3775cb8ac4751e6905351a9aa697105b998a4c49e24c9554",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1531,
+      "prompt_sha256": "1e419c21a8f0e435912308ad17be24cbdfd3c6acc1c013a04ff6c08283dd6298",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1532,
+      "prompt_sha256": "6067130107072903ab2127f230a1df5075f1a1a8e87bac6571bf0d566b2296d6",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1533,
+      "prompt_sha256": "58bcc87d1ed14db965da26eeb59c14e93ef00570867abba7ae86bb65afed7e3f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1534,
+      "prompt_sha256": "e5fd6182f654acfdfb698b25fb591e48df0c69b79582080da8846156e1dcac3e",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1535,
+      "prompt_sha256": "48ca8fec2d5623cc2a0cdec523e65d020e2de814b67066ce6de7f4d8133d771f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1536,
+      "prompt_sha256": "9aa4eeded40bfd2314dbdeb7ecb3c07fc9356b70faf1a8f709451dc7dbb59b53",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1537,
+      "prompt_sha256": "1acc98bcd7d19e70e3c22acd6eeaf33315e778133e5abe2fa5cb50207e32469b",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1538,
+      "prompt_sha256": "3fcdc792f4f235434d050817268a42ba9b2e68de47be70c99a4a1a2f9ab9f69f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1539,
+      "prompt_sha256": "2982e8b36244581bdc5cc9ad92b378b4860a4c751e59ab82bd8dd308cc666216",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1540,
+      "prompt_sha256": "e4eb9e66b128fe5e42f774cc575ddddb5ff8f849e413f1a8fbfda1d979363665",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1541,
+      "prompt_sha256": "dd8c3079465ee613a41da0d2bc6144049de377d9e9a1651c88f9796d834c4058",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1542,
+      "prompt_sha256": "6d63ac4ffeacb77b1a6c69e7f1ab5ad455e9f686be6ea5e0775b08aa290f7114",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1543,
+      "prompt_sha256": "c648e07d47c07d5045617af1e0d90bc753b2ee9a982e7c4522b6709d0eac5c61",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1544,
+      "prompt_sha256": "5ae560673eb6f13af5ebe6fd9341355df0af98f553d9aca963515fd70ef573b3",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1545,
+      "prompt_sha256": "eb94f5a827d071dc33c456ac9beb40a9e274e4c24878aa59ba044d5f992a884a",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1546,
+      "prompt_sha256": "58930b6f10cf3024a24213d79fe40f5d3ee820b8c4fd36158db80429d2a67e2b",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1547,
+      "prompt_sha256": "e33d874e08d4bd5b279da699493473db23c88cce277f8006d4b4753a8f7b84e9",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1548,
+      "prompt_sha256": "d79c92ef64918de27a13bbc339a217985934d5f6f986c7b5e3c618c18fbcfdb3",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1549,
+      "prompt_sha256": "6503863e7f8dcec7d34a901a38b9a2d66826649741b14d6430f81375f7dc4e4d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1550,
+      "prompt_sha256": "3bd0b829691f66e8712cc57072237b65efe972780601451a0b0821eda940cd92",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1551,
+      "prompt_sha256": "3b2c2c50e422f5890d44bcae32b1ec8e9c2fb59ba7dd1452fc93b9d551f7cc0c",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1552,
+      "prompt_sha256": "28a2e900a829d8faffb22795d57dd8d896dc8490bbd7e8475497c28590097229",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1553,
+      "prompt_sha256": "442bf0223a5949c627e9de19db30a856f28593fffc5ff2b3702a67f5210df65e",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1554,
+      "prompt_sha256": "a5ab4b17c5e462dc0a0b4d77feba8d320141ca1b7721715c2be3ee08301f8330",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1555,
+      "prompt_sha256": "775259001955450e306047687518ed71e11997b138a2e619831bb4f274f743b4",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1556,
+      "prompt_sha256": "8b97e5022dda762913a68ff255f644eef5086f67aa10715d0033e24a141c7474",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1557,
+      "prompt_sha256": "22df5464e45190bc4ee1ba7a7d4fa68077710689fcf923c4e97218c4828918b6",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1558,
+      "prompt_sha256": "42a5a278fda4b0c40705ad066b79e3abd84044e529808d339243bee251633b68",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1559,
+      "prompt_sha256": "1c6bf90a0fe7a56b17c73dc6e9cfae531d9c58748ebdd0a0f21929e6e2af3ef4",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1560,
+      "prompt_sha256": "cfbba8c535bd4721dd0d26a0a8b151ce9642381846742cb9924b254813023c36",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1561,
+      "prompt_sha256": "4ac5e3f7871e6775d12bd352fda5f8ce468ac51f77c58a0fbd105555a290a791",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1562,
+      "prompt_sha256": "55ba05a58cee2532f65fd54c2fe46b3c9acc76358d2dc57ebcfe58be1c1851f2",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1563,
+      "prompt_sha256": "11bfe90e9ef94d3da3649b9c65251216c12c71cc8af228cdbbe39857dad721af",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1564,
+      "prompt_sha256": "88d216aafe1b09b15e184d2610375b942a382a7149058cc2d82390eea08406b7",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1565,
+      "prompt_sha256": "60f203b31c3ecbb551791e2923867f2fc8cb4e0c6e9f5e492644982da837aba2",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1566,
+      "prompt_sha256": "3ecec596bb1ee09b4f98587d401049fc0cdfd0d6c510bb417624175f0f98a486",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1567,
+      "prompt_sha256": "f6c88d8194a6a7b11583c05fff9b47217cfe7fdc5cc58540badfa9d743ca4db5",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1568,
+      "prompt_sha256": "0922df808ea9d8533f8fd47ccb497df930806e48567cb295558de55703880a57",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1569,
+      "prompt_sha256": "d22279b6a515466de1f5262e5f8dae41a5dea5c5748d1cc3c1fc3d2f76b5b8ca",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1570,
+      "prompt_sha256": "76d37a1a9cc75d8fc3ca50541fe00d52b6ec1b26d3e749db61318dfd6a1fdde6",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1571,
+      "prompt_sha256": "9a6d9349ef8b1e960cd39003d60827e78e96847ecc600a9af19f635489a7c2fd",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1572,
+      "prompt_sha256": "40b035efc046173fb4ea86b344b12b0d1a9278908bad850ab55a76a6fdb54eea",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1573,
+      "prompt_sha256": "37b46361da8cf53cf836b9bcce76fd21161f8907e76425891973099fd79e2e05",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1574,
+      "prompt_sha256": "bd27bb609239caa1046ccfc1d2e3d853982302a3fba51ebc240adc0f52f111b2",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1575,
+      "prompt_sha256": "93480445e383278dbe149ed1359b772929605fa98bfbb451f43744ce8c45d2a9",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1576,
+      "prompt_sha256": "fe16d3720f1057c0f834bf6ac13e366961f54e129c054a312ad074d7b5318c9b",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1577,
+      "prompt_sha256": "67fb4fb744f42a3d87ade646057f726ba36e26683290eb77455785bbfff0df74",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1578,
+      "prompt_sha256": "638cb543d5f38b34e462f6ae730177eea091d9ed2eba174cefdef71f5847ee24",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1579,
+      "prompt_sha256": "dd5ab5f58372fd0d64df178ebba1315b253d0cce372cb7762e1b65ffe53908b7",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1580,
+      "prompt_sha256": "c70ca63256cd5e758f05bda1446db44e90e2cc56749fc9679b7102356ddec866",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1581,
+      "prompt_sha256": "e6e070fde3280a49995cf12ab62175bb93363fc1390e7703b2a8b98cf9d8d230",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1582,
+      "prompt_sha256": "c96f1c69cd4628982f748c888397355bb8011ea84cd23f54d10205e17d94fba6",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1583,
+      "prompt_sha256": "0caee0b31f4ebb48a7c7b5c19897f56b35f4a06821b00d9093fd90505d6161d5",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1584,
+      "prompt_sha256": "e70775cecf317474ac4bd1519195f3292ce840124695d0ff454defae9bcc049d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1585,
+      "prompt_sha256": "2462c0b5b803d67e7167a2b2e9a1599694004a44e1069622e4d999bbacc4a780",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1586,
+      "prompt_sha256": "b4373b688fcd745860a90930f15dea7743b87ae9cf1d990e6fa4a36e438d7cfb",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1587,
+      "prompt_sha256": "a4a138edbdda14c49dba6c4a83640b2e09a75874a27f0121d99f0f4923ecd2c0",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1588,
+      "prompt_sha256": "337a07a7e5cd816ac7e4311264feb223acd3ba8a26ca327284326bd2d7395a4a",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1589,
+      "prompt_sha256": "a68120d7a20987047f0e1eba80b4ebabfdd503a7320e27fbf25f14b4300a791d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1590,
+      "prompt_sha256": "396cc04437030b0a2ccc65fa8a4531a5b86d11a36de21af41ff0d4535c68e8ac",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1591,
+      "prompt_sha256": "3bc3196f9254569d8f7c2349c7ad8a68a9838e7775ed7dd018d1955fc89f9253",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1592,
+      "prompt_sha256": "3854de8888293f175d3408865eb20ae1fbd50b9cc46a6522ccfd3e3a76f24182",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1593,
+      "prompt_sha256": "3aaedd68cad295f2f767ff683ca47571f5bd5ad3c278c65d328149c21c729f30",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1594,
+      "prompt_sha256": "a082ddb889ebdef37ea76885f1d9adc91f9ed575dcabf32146c56fcf202c9684",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1595,
+      "prompt_sha256": "1bcdc62db3612f24c7d268a1c9e55b413cfccc6519217af498f88c63e357f239",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1596,
+      "prompt_sha256": "0cdfb94fd6821bf55aedbb51a9bca3801399c463da40708cd08bf762f346bb89",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1597,
+      "prompt_sha256": "6136791b5b80fc5509d2b87bbaaad688dab705d07e44e71fed8aef718f1d31a4",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1598,
+      "prompt_sha256": "f0ddac8457eb5f3f6a091beb4e2d219fda2cb693da61096b07cb910e276d2701",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1599,
+      "prompt_sha256": "1bf98e9421f76b32746c042bcfe59c0fa2b647c10fe821bba9b51fdcd6e01ae7",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1600,
+      "prompt_sha256": "4a23fbb1116fcc1f71c363b3200f6a88032c2f36375412f5082f109ca4b4d603",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1601,
+      "prompt_sha256": "32976c90d24adb945c1fbd5cf9295d92d383030fa9f1b54125030aea4497af23",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1602,
+      "prompt_sha256": "6432e5096a2d255e86520a9c0ace29a5375697598fe2248b27a28dae6c199b89",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1603,
+      "prompt_sha256": "dfa7d2dd382d3a12650c53b9e04d22a0ad814bd7a9255d648ea85e4da9606ae7",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1604,
+      "prompt_sha256": "587fc171c659842b9d28b03041fbb4ef901e96aafd56196fca3d3db1b96f2dc6",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1605,
+      "prompt_sha256": "8866ad5b8c6c60c7b868913b3f23377f6deebfa3a289a5927decf795a4f8b33d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1606,
+      "prompt_sha256": "be34045f3b00dbcd4d78955a20ec656265262f73ed58f6e33629a658e60f4ffd",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1607,
+      "prompt_sha256": "805b53daf442c545c1d9257f768097beb0edb1e8a9cb7f20b17cc24bdae53055",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1608,
+      "prompt_sha256": "b949a4f7f1f6db1037d3c1452a13f7f988797d4cfdff160a30493ebbe43ed099",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1609,
+      "prompt_sha256": "0d6cdab51ad8742cfb4655385639b9486669dd85193e0ee4c1873ee80fc0bb5a",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1610,
+      "prompt_sha256": "d8bbd9b0f51c5f8ff590d74d13450e3aeee666ae4a905d9bf35581b386c46abb",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1611,
+      "prompt_sha256": "3fd60a5fbedcd974a3f0e21a3d4abe330edfb3f88122160c8042083b0a243aed",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1612,
+      "prompt_sha256": "79886865ed53617b62c30c7758f9ddead7b7adf301ac68ae94715a67a0b0981f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1613,
+      "prompt_sha256": "cef2b7ded75f3a37c7b8b8c81c38e3bd20be6e57d4501e7e346f916f5f108c5b",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1614,
+      "prompt_sha256": "870dae403f015760c62f3652ebd2bcc761186bb6d899fb0b370e162f4a94d0ee",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1615,
+      "prompt_sha256": "7cb2c33d96c61fb5c86d0af09c255159ef216ba97fe06045dc273089e92f3bc0",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1616,
+      "prompt_sha256": "c9cd788db924a83fc04477c07932a1ecde8593fb6588ac5f5a04b861162801b8",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1617,
+      "prompt_sha256": "410eacf61ded521f0ba05566a07e2e0bb25ab025e5520329197e8695ec0f2a52",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1618,
+      "prompt_sha256": "24db1674016edd94e0dce72dc6adf51c22aa63de9b4c984ff521b03afa28e06e",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1619,
+      "prompt_sha256": "1f472934ec388bf2a895ab28639a71a0b63e2765a1980ec3219a22d340fc8a8a",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1620,
+      "prompt_sha256": "73f3baa2b4139cc40b0e60ced9713a86dd52105eff2ca95e6fb1f18a5604327d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1621,
+      "prompt_sha256": "d9b72f13feec0864cd796668f7e9b978cd559f5b6f2cadf3d092be4a6d19d43a",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1622,
+      "prompt_sha256": "ee987e31606c382df28893728d7aa72b43667e787603fc950849ab328ed0fd08",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1623,
+      "prompt_sha256": "d014651df119dde2d4498863f438a5a61e6e252a463099a672c358dcd7537258",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1624,
+      "prompt_sha256": "d8b7540871ab6c7a351f759455028608b4312577baff423a55796adf374c6270",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1625,
+      "prompt_sha256": "ee31907872dff5d0cf8ccea16831504476f5e982b9d20dce69b16d96cab62fb0",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1626,
+      "prompt_sha256": "66ffee1a8272c11ccf6f930b774dc9baa0f39e6c47924d4eea5828d1d4e0acb2",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1627,
+      "prompt_sha256": "17c9e8d9a5f86be5112a60e64730d95cad8f3f7c04fe2040681ddfd7c753cc3d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1628,
+      "prompt_sha256": "34ed59e75c7d2e395527e00afd82496be5cfc7457cd7686651ff12f205117997",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1629,
+      "prompt_sha256": "f5e58691fa92ba02c3094de7ed1049e93605f16920b66853ad336d9998567a12",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1630,
+      "prompt_sha256": "f5da1c3ffa8960f0f1b4045972df4153c5056de934d76b5f51c0a0372ff1e38d",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1631,
+      "prompt_sha256": "d750bd5001ef237437a333debd2b531ad2bba774b10e6ae62044f877c9277923",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1632,
+      "prompt_sha256": "b2d3b850a1e11db672fc7f459af3e08eb0daed502f196ae3260e8966344ee9b4",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1633,
+      "prompt_sha256": "388b38f2304b96b34e0e95dbf0a14c59edd45dde080308f18c19035d451ce6dc",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1634,
+      "prompt_sha256": "9277021bf44c2b089c4a4d85b5659bc543c84165fde123f0cd0be02dffdcfe69",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1635,
+      "prompt_sha256": "246cbdd75831861452407771c4552832e3bf9372ebb05727b9add879ce80ce54",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1636,
+      "prompt_sha256": "d74376bd652702cd1d4da13552f39d16206f02e719119a4076b7f7ee9600ed5f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1637,
+      "prompt_sha256": "7ec7ff4246ba14c4e8486bbdeda47142911ffa33b3ff635f6414e6b11fece6a2",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1638,
+      "prompt_sha256": "b790c7c06b867403e344126b52670bdd73003bf5c518cb9f77a2f64089f7f0a9",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1639,
+      "prompt_sha256": "ff09e77ed0b4e86035f08fdb09f56354a873bff5f8a991457ee8a0471efd835a",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1640,
+      "prompt_sha256": "fba00c537bde32f6e6aec307b73c2a187fd423d5b1a57f3709fb84c6f27ce3cf",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1641,
+      "prompt_sha256": "038aacb479109c2cb8f51ea26e9a0a7c81fbab2b931348f00ab436feca8f9063",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1642,
+      "prompt_sha256": "6d672e8ab410c2f44ee697476dc388f7b39805bd2b6e339c62b9c620934ff559",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1643,
+      "prompt_sha256": "2eb1f77f086aca47d09d3711c3a1fc60a77072f4b89eccc0dc721c81e1f360d9",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1644,
+      "prompt_sha256": "e9b89f8d33b9532d97256e30440f714f14c762e4eed1320c7b82b8261bc9dbdf",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1645,
+      "prompt_sha256": "dbfc7d537c3f93433278ef7cc397e5683b225b3b830568ce531f03cb61c7f44a",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1646,
+      "prompt_sha256": "3329f2de827a268ad0e8d6a46f5eec678e589fc0e38d1f9168860f14c81b85ae",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1647,
+      "prompt_sha256": "76081fc0336771dd43f9f76aa9c29c0d39be6f6204044449e39b1c7cdf7c49e2",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1648,
+      "prompt_sha256": "a86dd1acb91220d96419c85d04abec50e3357ec820509be3535c60fb24a3282f",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1649,
+      "prompt_sha256": "aa5d64abfa4033bfd285fc8a60d1e1a2ecfd5211964aa0c86327e57bb58f494b",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1650,
+      "prompt_sha256": "b2364efd01e7b27558ba5fba2ee210eae3b45f857693bb9d41233d5feaed2cc5",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1651,
+      "prompt_sha256": "37f19302f3166fc245a837889f17e18ebd53f992cc712a8441d395286165c7cc",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1652,
+      "prompt_sha256": "d4f42b1826f28ec333e4b42e3ea10eb200274b0678f51d59f477f74d79c186ef",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1653,
+      "prompt_sha256": "575e48438df722054299c88e86e2260bec54eb8734b72fbc9f36c3f159b139c0",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1654,
+      "prompt_sha256": "a179ea118545c50bd542a84c0cd995cdb194e008a53721d739aa0221f4a196b7",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1655,
+      "prompt_sha256": "d7ac9d9db4d97337a9346fd27718b0c2f1ffae33f2aee98c70d7fd9637bc14a4",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1656,
+      "prompt_sha256": "259e48b69e9129c0a011bbc4b371b231627eae15a16766e0ce7ea38054a35678",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1657,
+      "prompt_sha256": "cd7bdf293e8bc50de592e8ca4f7e0ec89a466209b6c8fa53a3eb4d564bc2f717",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1658,
+      "prompt_sha256": "f182e8ccc49fc1342d136758c2aa462127746b6690b395b283bd7e8c42d7517b",
+      "data_source": "livecodebench"
+    },
+    {
+      "evaluation_question_index": 1659,
+      "prompt_sha256": "7c8c067584a754ce0cae8dfc53be68294436be1bce71e17be6d5619bf9819607",
+      "data_source": "livecodebench"
+    }
+  ],
+  "sampling_note": "New process restarts sampling RNG; original scores are unchanged"
+}

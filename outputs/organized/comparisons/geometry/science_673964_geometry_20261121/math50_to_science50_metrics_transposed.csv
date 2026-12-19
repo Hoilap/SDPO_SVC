@@ -1,0 +1,9 @@
+metric,math50_to_science50
+bottom50_frobenius_norm,0.8461904088232018
+E_bottom50,0.050301953226760926
+top1_frobenius_norm,2.1395918564236496
+E_top1,0.32159591571398816
+pooled_nss,3.5845874239267716e-05
+mean_matrix_nss,4.373326836185245e-05
+mean_max_principal_angle_deg,1.1573544260917463
+global_max_principal_angle_deg,11.888004260090899

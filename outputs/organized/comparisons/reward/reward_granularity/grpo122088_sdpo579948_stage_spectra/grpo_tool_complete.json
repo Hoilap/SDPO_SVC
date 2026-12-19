@@ -1,0 +1,18 @@
+{
+  "task": {
+    "key": "grpo_tool",
+    "method": "grpo",
+    "stage": "tool",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/02-science-raw",
+    "trained": "/share/home/dengkn/SDPO_SVC/outputs/grpo_cl_try/122088/hf_models/03-tool-raw",
+    "training_job_id": "122088"
+  },
+  "job_id": "667334",
+  "array_job_id": "667331",
+  "spectrum": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/grpo122088_sdpo579948_stage_spectra/spectra/grpo_tool.json",
+  "aggregate": {
+    "delta_norm": 4.437894632433328,
+    "tail_norm": 1.2416671443472336,
+    "tail_energy_fraction": 0.07828100731347182
+  }
+}

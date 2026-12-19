@@ -1,0 +1,33 @@
+{
+  "train": [
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/train.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/train.parquet"
+  ],
+  "tests": [
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime24.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/aime25.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet"
+  ],
+  "eval_files": [
+    "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/evaluation_inputs/aime24.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/math_science_cross_20261129/evaluation_inputs/aime25.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/sdpo_cl_try/124450/eval_data/math500.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/biology/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/chemistry/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/material/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/datasets/sciknoweval/physics/test.parquet",
+    "/share/home/dengkn/SDPO_SVC/outputs/causal_tail_seed1/118343/data/normalized/gpqa_diamond.parquet"
+  ],
+  "train_rows": 3901,
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "indices_sha256": "098c71f723f6fcdb0df0b99acd6921352dc8a28eecc7cd17762bd2791556304b",
+  "selected_prompt_sha256": "83564967f649b5ec18f0520a4c00c2ae9df6d49625e06ce8cd6572c72903ba5b",
+  "retained": 3000
+}

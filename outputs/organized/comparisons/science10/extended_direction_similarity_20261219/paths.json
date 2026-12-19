@@ -1,0 +1,61 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "methods": {
+    "sequence_js": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-684019/checkpoints/science/global_step_10/actor",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-678254/sdpo/checkpoints/science/global_step_50/actor",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-678254/sdpo/hf_models/01-math-raw",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-678254/sdpo/hf_models/01-math-raw",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-seq-js-678254+682002-lr1e-6-m50-s50-t50-c20/run-678254/sdpo/checkpoints/math/global_step_50/actor"
+    },
+    "negative_hint": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run_resume_757106/checkpoints/Negative-Hint-SDPO-CL-02-science/global_step_10",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run_resume_757106/hf_models/02-science-raw",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run/hf_models/01-math-raw",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run/hf_models/01-math-raw",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/negative_hint_sdpo/negative_hint_sdpo/launch-b6c83363/run/hf_models/01-math-raw"
+    },
+    "abs_advantage": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/02-science-step10-raw",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/02-science-raw",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/01-math-raw",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/01-math-raw",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/non_four_stage/sdpo_abs_advantage/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/01-math-raw"
+    },
+    "tail_adamw_g1p1": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/02-science",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/02-science",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math"
+    },
+    "grpo_lr1e6": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/science10/grpo/grpo_lr1e6/checkpoints/science/global_step_10/actor",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/grpo/lr1e-6__w0__m50-50-50-20/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20/run-668543/grpo/checkpoints/science/global_step_50/actor",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/grpo/lr1e-6__w0__m50-50-50-20/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20/run-668499/grpo/hf_models/01-math-raw",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/grpo/lr1e-6__w0__m50-50-50-20/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20/run-668499/grpo/hf_models/01-math-raw",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/grpo/lr1e-6__w0__m50-50-50-20/grpo-668499+668543-lr1e-6-w0-m50-s50-t50-c20/run-668499/grpo/checkpoints/math/global_step_50/actor"
+    },
+    "sdpo_lr1e6": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__science10/sdpo-science10-alignment-681998/run-681998/checkpoints/science/global_step_10/actor",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-full-669355-lr1e-6-m50-s50-t50-c20/run/sdpo/checkpoints/science/global_step_50/actor",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-full-669355-lr1e-6-m50-s50-t50-c20/run/sdpo/hf_models/01-math-raw",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-full-669355-lr1e-6-m50-s50-t50-c20/run/sdpo/hf_models/01-math-raw",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo/lr1e-6__m50-50-50-20/sdpo-full-669355-lr1e-6-m50-s50-t50-c20/run/sdpo/checkpoints/math/global_step_50/actor"
+    },
+    "sst_lr1e5": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/science10/sst/sst_lr1e5/checkpoints/science/global_step_10/actor",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo_sst/m50-50-50-20/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20/run/study-20261119-m50-s50/sdpo/checkpoints/science/global_step_50/actor",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo_sst/m50-50-50-20/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20/run/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo_sst/m50-50-50-20/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20/run/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/experiments/sdpo_sst/m50-50-50-20/sdpo-sst-674031+674309-refresh10-p0.99-m50-s50-t50-c20/run/study-20261119-m50-s50/sdpo/checkpoints/math/global_step_50/actor"
+    },
+    "sdpo_lr1e5": {
+      "science10": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/science10/sdpo/sdpo_lr1e5/checkpoints/science/global_step_10/actor",
+      "science50": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/02-science",
+      "science10_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+      "science50_base": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+      "math50": "/share/home/dengkn/SDPO_SVC/outputs/organized/comparisons/rescaling/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math"
+    }
+  }
+}

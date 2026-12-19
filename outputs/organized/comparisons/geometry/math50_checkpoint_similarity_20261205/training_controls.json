@@ -1,0 +1,132 @@
+{
+  "668980": {
+    "config": "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/audit/math_config.yaml",
+    "optimizer": {
+      "_target_": "verl.workers.config.FSDPOptimizerConfig",
+      "optimizer": "AdamW",
+      "optimizer_impl": "torch.optim",
+      "lr": 1e-05,
+      "lr_warmup_steps_ratio": 0.0,
+      "total_training_steps": -1,
+      "weight_decay": 0.01,
+      "lr_warmup_steps": 0,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "clip_grad": 1.0,
+      "min_lr_ratio": 0.0,
+      "num_cycles": 0.5,
+      "lr_scheduler_type": "constant",
+      "warmup_style": null,
+      "override_optimizer_config": null
+    },
+    "math_steps": 50,
+    "train_batch_size": 32,
+    "train_max_samples": 3000,
+    "shuffle": false,
+    "data_seed": 42,
+    "train_files": [
+      "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+    ],
+    "rollout_n": 4,
+    "rollout_temperature": 1.0,
+    "data_max_response_length": 2048,
+    "distillation": {
+      "_target_": "verl.workers.config.SelfDistillationConfig",
+      "full_logit_distillation": true,
+      "distillation_topk": 100,
+      "distillation_add_tail": true,
+      "alpha": 0.5,
+      "success_reward_threshold": 0.5,
+      "teacher_regularization": "ema",
+      "teacher_update_rate": 0.05,
+      "teacher_path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+      "teacher_init_alpha": 1.0,
+      "mask_ratio": 0.0,
+      "max_reprompt_len": 10240,
+      "reprompt_truncation": "right",
+      "dont_reprompt_on_self_success": true,
+      "remove_thinking_from_demonstration": true,
+      "include_environment_feedback": true,
+      "environment_feedback_only_without_solution": true,
+      "is_clip": 2.0,
+      "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+      "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+      "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+    },
+    "train_log": "outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/logs/668980.out",
+    "train_mean_score_every_10_updates": [
+      0.009375,
+      0.0140625,
+      0.0296875,
+      0.0625,
+      0.13125
+    ]
+  },
+  "669355": {
+    "config": "outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/audit/math_config.yaml",
+    "optimizer": {
+      "_target_": "verl.workers.config.FSDPOptimizerConfig",
+      "optimizer": "AdamW",
+      "optimizer_impl": "torch.optim",
+      "lr": 1e-06,
+      "lr_warmup_steps_ratio": 0.0,
+      "total_training_steps": -1,
+      "weight_decay": 0.01,
+      "lr_warmup_steps": 0,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "clip_grad": 1.0,
+      "min_lr_ratio": 0.0,
+      "num_cycles": 0.5,
+      "lr_scheduler_type": "constant",
+      "warmup_style": null,
+      "override_optimizer_config": null
+    },
+    "math_steps": 50,
+    "train_batch_size": 32,
+    "train_max_samples": 3000,
+    "shuffle": false,
+    "data_seed": 42,
+    "train_files": [
+      "/share/home/dengkn/SDPO_SVC/datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet"
+    ],
+    "rollout_n": 4,
+    "rollout_temperature": 1.0,
+    "data_max_response_length": 2048,
+    "distillation": {
+      "_target_": "verl.workers.config.SelfDistillationConfig",
+      "full_logit_distillation": true,
+      "distillation_topk": 100,
+      "distillation_add_tail": true,
+      "alpha": 0.5,
+      "success_reward_threshold": 0.5,
+      "teacher_regularization": "ema",
+      "teacher_update_rate": 0.05,
+      "teacher_path": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+      "teacher_init_alpha": 1.0,
+      "mask_ratio": 0.0,
+      "max_reprompt_len": 10240,
+      "reprompt_truncation": "right",
+      "dont_reprompt_on_self_success": true,
+      "remove_thinking_from_demonstration": true,
+      "include_environment_feedback": true,
+      "environment_feedback_only_without_solution": true,
+      "is_clip": 2.0,
+      "reprompt_template": "{prompt}{solution}{feedback}\n\nCorrectly solve the original question.",
+      "solution_template": "\nCorrect solution:\n\n{successful_previous_attempt}",
+      "feedback_template": "\nThe following is feedback from your unsuccessful earlier attempt:\n\n{feedback_raw}"
+    },
+    "train_log": "outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/logs/669355.out",
+    "train_mean_score_every_10_updates": [
+      0.0078125,
+      0.00859375,
+      0.009375,
+      0.0078125,
+      0.01796875
+    ]
+  }
+}

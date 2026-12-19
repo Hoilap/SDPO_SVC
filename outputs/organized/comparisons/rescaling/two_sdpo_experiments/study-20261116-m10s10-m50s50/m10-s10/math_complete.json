@@ -1,0 +1,4 @@
+{
+  "steps": 10,
+  "final_model": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m10-s10/hf_models/01-math"
+}

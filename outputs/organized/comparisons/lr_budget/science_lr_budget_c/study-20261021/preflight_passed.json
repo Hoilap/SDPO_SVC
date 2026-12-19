@@ -1,0 +1,1 @@
+{"configuration": true, "actual_torch_scheduler": true, "lr_integral_equal": true, "reference_recorded_sources_identical": true, "science_selection_identical": true, "dataset_validation": true, "offline_logging": true}

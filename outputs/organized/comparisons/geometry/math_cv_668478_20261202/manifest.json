@@ -1,0 +1,15 @@
+{
+  "base": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "models": [
+    {
+      "job_id": 668478,
+      "method": "SDPO abs-advantage weight normalization",
+      "step": 50,
+      "lr": 1e-05,
+      "kind": "actor",
+      "path": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_668478/checkpoints/math/global_step_50/actor",
+      "hf_export": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_668478/hf_models/step_50",
+      "audit": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_668478/provenance.json"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "job_id": "575705",
+  "relaunch_of": "391346",
+  "from_base": true,
+  "base_model": "/share/home/dengkn/model/Qwen3-4B-Instruct-2507",
+  "study_root": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024",
+  "run_root": "/share/home/dengkn/SDPO_SVC/outputs/math_science_lr_budget_c/study-20261024/runs/575705",
+  "stages": {
+    "math": {
+      "lr": 9.408602150537635e-06,
+      "warmup": 0,
+      "steps": 93
+    },
+    "science": {
+      "lr": 9.408602150537635e-06,
+      "warmup": 0,
+      "steps": 93
+    }
+  },
+  "source_and_data_hashes_verified": true,
+  "stdout": "/share/home/dengkn/SDPO_SVC/logs/math-science-const-c-575705.out",
+  "stderr": "/share/home/dengkn/SDPO_SVC/logs/math-science-const-c-575705.err",
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "start_time": "2026-11-02 08:16:57 Asia/Shanghai",
+  "end_time": "2026-11-03 07:39:27 Asia/Shanghai",
+  "elapsed": "23:22:30",
+  "completed_math_steps": 93,
+  "completed_science_steps": 93,
+  "exported_models": 5,
+  "logged_lr_sums": {
+    "math": 0.000875,
+    "science": 0.000875
+  },
+  "reference_logged_lr_sums": {
+    "math": 0.000875,
+    "science": 0.000875
+  },
+  "evaluation_status": "after_math and all four retained Science checkpoints complete",
+  "analysis": "analysis-575705/endpoint_comparison.json",
+  "completed_training_steps": 186
+}

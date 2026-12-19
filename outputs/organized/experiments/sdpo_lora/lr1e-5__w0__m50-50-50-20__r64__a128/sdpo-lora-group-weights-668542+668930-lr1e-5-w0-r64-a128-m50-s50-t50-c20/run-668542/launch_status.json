@@ -1,0 +1,37 @@
+{
+  "protocol": {
+    "stages": [
+      "math",
+      "science"
+    ],
+    "steps_per_stage": 50,
+    "lora_rank": 64,
+    "lora_alpha": 128,
+    "learning_rate": 1e-05,
+    "warmup_steps": 0,
+    "rollouts_per_prompt": 4,
+    "gradient_mode": "direct",
+    "group_reward_gate": false,
+    "group_reward_weighting": "abs_advantage",
+    "constant_reward_group_weight": 1,
+    "stage_transition": "Merge Math adapter; initialize Science with merged Math model and a fresh adapter"
+  },
+  "validation": {
+    "local_tests_passed": 45,
+    "remote_configuration_tests_passed": 2,
+    "remote_dataset_preflight": "started; completion not yet confirmed"
+  },
+  "remote_root": "/share/home/dengkn/SDPO_SVC/outputs/lora_group_weights/study-20261115",
+  "submission_record": "submission.json",
+  "lifecycle_log": "lifecycle.log",
+  "preflight_log": "preflight.log",
+  "job_id": "668542",
+  "state": "RUNNING: Math and Science training complete (50 steps each); Math evaluation complete; Science cumulative evaluation running",
+  "remote_preflight_pid": 17219,
+  "remote_background_runner_pid": 215725,
+  "training_complete": true,
+  "stage_steps": {
+    "math": 50,
+    "science": 50
+  }
+}

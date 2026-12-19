@@ -1,0 +1,28 @@
+{
+  "matrix_precision_records": 756,
+  "FP32_to_BF16_exact_pairs": 252,
+  "validation": {
+    "shapes": 3,
+    "scale_invariance": true,
+    "max_ratio_error": 1.5543122344752192e-15
+  },
+  "sha256": {
+    "results.json": "317a596a6a92732992c8f54eaf945c639524b5465d7d895cb74cab603435f1a3",
+    "summary.csv": "cd898dd187eb39fd5376cdd3a5737a13c3b5455f013b941d9bd1dbfb02706726",
+    "per_matrix.csv": "eb7d9c94c5efe47b2c2214ac3bb77901fcfb24466efa1cbe2bcd48fe8afc027d",
+    "by_projection.csv": "4f4d0e77e345afa7a18f955f4561bd616707828006f3e4f4913c90e1054c1227",
+    "manifest.json": "cbf8b7523b1ea786697629b3678e72c8ec771681367c6f454e7988f4c1e043d7",
+    "validation.json": "8355be98793af378de1f34eed05291285b49b4b33c4a3aae4125214e048da2ab",
+    "hf.py": "f2ba6e331c8ba324e264fa5a1a75d5f62ff5938ed2d1fc02159dc2935b98f8f4",
+    "fp32.py": "57d5a6e959f24cb39b078b72cb9fa0bf9f8210909adc988db12019e7cc6f89e5",
+    "collect.py": "9f461a995fd032e898cf7ace5533b2d2fd3594a701d83c02d123e47c4b76a32b",
+    "free_metrics.py": "b00fac470ebbb5beb5f4e63ac72e0dfb3bb1e12ac7397618177a328c231286a9",
+    "validate.py": "abf5853fe42a1fe47e9204aa9782589a76ed033a828d1e37453223ec814daab9",
+    "measure_base_tail_energy.py": "85ca4572939d5b3afe8753bab3fe66824e59b5eccdc41f7387bd539c3341a7d0",
+    "measure_equal_step_geometry.py": "5549a7e76f7ffd6f5e8cca093ef20e3a3906ebedd03290202c549f2f7f160927",
+    "hf.sbatch": "877c6ef2e64249fbac99ec074eecc98fa6e7b3ddb77fd2fb6675f2ac17d147b9",
+    "fp32.sbatch": "101c904e8c591a5b0beaa35b5d063ce29b949b4e28b5693cfa1271ad1b136474",
+    "postprocess.sbatch": "0ec0e06d9291f58b89f777756c2504a614ffc755e172b36b351367915db3e624",
+    "fp32_provenance.json": "6055e62bab9c3f58f4d5abe195b54bc092c4854a0fdee8257e472ec355b9ddd3"
+  }
+}

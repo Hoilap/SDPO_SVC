@@ -1,0 +1,20 @@
+{
+  "job_id": 678254,
+  "reference_job_id": 675297,
+  "learning_rate": 1e-06,
+  "stage_steps": {
+    "math": 50,
+    "science": 50
+  },
+  "remote_root": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126",
+  "remote_repository_head": "bee0b6a",
+  "training_source": "Copied frozen source and SHA-256 manifest from reference study; only launch learning rate changed",
+  "evaluation": {
+    "math_questions": 560,
+    "science_questions": 1192,
+    "responses_per_question": 8,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "max_response_length": 8192
+  }
+}

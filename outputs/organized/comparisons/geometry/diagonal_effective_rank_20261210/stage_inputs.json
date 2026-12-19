@@ -1,0 +1,233 @@
+[
+  {
+    "key": "science_668499",
+    "stage": "science",
+    "lineage": "668499",
+    "job": 668543,
+    "step": 50,
+    "method": "GRPO",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_math50_ref589465_592879/study-20261115-lr1e6-relaunch668488/grpo/hf_models/01-math-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/checkpoints/science/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "science_668980",
+    "stage": "science",
+    "lineage": "668980",
+    "job": 668980,
+    "step": 50,
+    "method": "SDPO",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/01-math",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/02-science",
+    "kind": "hf"
+  },
+  {
+    "key": "science_669355",
+    "stage": "science",
+    "lineage": "669355",
+    "job": 669355,
+    "step": 50,
+    "method": "SDPO",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/01-math-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/science/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "science_674031",
+    "stage": "science",
+    "lineage": "674031",
+    "job": 674031,
+    "step": 50,
+    "method": "SDPO+SST",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/01-math-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/checkpoints/science/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "science_673997",
+    "stage": "science",
+    "lineage": "673997",
+    "job": 674752,
+    "step": 50,
+    "method": "Gradient rescaling",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/01-math",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m50-s50-20261119/hf_models/02-science",
+    "kind": "hf"
+  },
+  {
+    "key": "science_674056",
+    "stage": "science",
+    "lineage": "674056",
+    "job": 674056,
+    "step": 10,
+    "method": "Gradient rescaling",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/01-math",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/02-science",
+    "kind": "hf"
+  },
+  {
+    "key": "science_676907",
+    "stage": "science",
+    "lineage": "676907",
+    "job": 676907,
+    "step": 50,
+    "method": "Gradient rescaling",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_tail_energy50/m50-s50-g1.1-20261124/hf_models/01-math",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_tail_energy50/m50-s50-g1.1-20261124/checkpoints/science/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "science_668478",
+    "stage": "science",
+    "lineage": "668478",
+    "job": 675296,
+    "step": 50,
+    "method": "Abs advantage",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/run_668478/hf_models/step_50",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/reward_granularity/math_abs_advantage_w0_20261114/math_science_668478_20261122/checkpoints/science/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "science_705318",
+    "stage": "science",
+    "lineage": "705318",
+    "job": 705318,
+    "step": 50,
+    "method": "Abs advantage",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/01-math-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_abs_advantage_lr1e6_20261203/sdpo/hf_models/02-science-raw",
+    "kind": "hf"
+  },
+  {
+    "key": "science_675297",
+    "stage": "science",
+    "lineage": "675297",
+    "job": 675297,
+    "step": 50,
+    "method": "Sequence reward",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_20261122/sdpo/hf_models/01-math-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_20261122/sdpo/checkpoints/science/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "science_678254",
+    "stage": "science",
+    "lineage": "678254",
+    "job": 678254,
+    "step": 50,
+    "method": "Sequence reward",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/hf_models/01-math-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/checkpoints/science/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "science_737688",
+    "stage": "science",
+    "lineage": "737688",
+    "job": 737688,
+    "step": 50,
+    "method": "RLCSD",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/hf_models/01-math-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/hf_models/02-science-raw",
+    "kind": "hf"
+  },
+  {
+    "key": "tool_668499",
+    "stage": "tool",
+    "lineage": "668499",
+    "job": 668543,
+    "step": 50,
+    "method": "GRPO",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/hf_models/02-science-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/grpo_tail668499/study-20261115-s50-t50-c20/grpo/checkpoints/tool/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "tool_668980",
+    "stage": "tool",
+    "lineage": "668980",
+    "job": 673964,
+    "step": 50,
+    "method": "SDPO (seed 42)",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/02-science",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/hf_models/03-tool",
+    "kind": "hf"
+  },
+  {
+    "key": "tool_668980_seed43",
+    "stage": "tool",
+    "lineage": "668980_seed43",
+    "job": 674650,
+    "step": 50,
+    "method": "SDPO (seed 43)",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/m50-s50/hf_models/02-science",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/tail-668980-t50-c20/tooluse-rescore-20261121/tool-seed43/hf_models/03-tool",
+    "kind": "hf"
+  },
+  {
+    "key": "tool_669355",
+    "stage": "tool",
+    "lineage": "669355",
+    "job": 669355,
+    "step": 50,
+    "method": "SDPO",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/hf_models/02-science-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_full/study-20261117-lr1e6-m50-s50-t50-c20/sdpo/checkpoints/tool/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "tool_674031",
+    "stage": "tool",
+    "lineage": "674031",
+    "job": 674309,
+    "step": 50,
+    "method": "SDPO+SST",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/sdpo/hf_models/02-science-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_sst_refresh10/study-20261119-m50-s50/tail-674031-t50-c20/checkpoints/tool/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "tool_674056",
+    "stage": "tool",
+    "lineage": "674056",
+    "job": 675167,
+    "step": 10,
+    "method": "Gradient rescaling",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/hf_models/02-science",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/two_sdpo_experiments/study-20261116-m10s10-m50s50/rescaling-g1p1-m10-s10-20261119/tail-674056-t10-c10/hf_models/03-tool",
+    "kind": "hf"
+  },
+  {
+    "key": "tool_676907",
+    "stage": "tool",
+    "lineage": "676907",
+    "job": 682257,
+    "step": 50,
+    "method": "Gradient rescaling",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_tail_energy50/m50-s50-g1.1-20261124/hf_models/02-science",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/sdpo_tail_energy50/676907-t50-c20-20261201/checkpoints/tool/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "tool_678254",
+    "stage": "tool",
+    "lineage": "678254",
+    "job": 681989,
+    "step": 50,
+    "method": "Sequence reward",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_m50_s50_lr1e6_20261126/sdpo/hf_models/02-science-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/seq_js_sdpo_678254_tail_20261130/sdpo/checkpoints/tool/global_step_50/actor",
+    "kind": "actor"
+  },
+  {
+    "key": "tool_737688",
+    "stage": "tool",
+    "lineage": "737688",
+    "job": 737688,
+    "step": 50,
+    "method": "RLCSD",
+    "base": "/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/hf_models/02-science-raw",
+    "target": "/share/home/dengkn/SDPO_SVC/outputs/rlcsd_cl_lr1e6/launch-8837c5b.VR4OILh8/run/hf_models/03-tool-raw",
+    "kind": "hf"
+  }
+]

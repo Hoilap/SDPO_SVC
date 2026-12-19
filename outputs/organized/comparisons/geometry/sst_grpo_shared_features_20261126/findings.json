@@ -1,0 +1,244 @@
+{
+  "scope": "Science50 lineages only; each method uses its own Math50 reference; 252 matrices; 5 common relative lengths",
+  "positive_pair": [
+    "674031",
+    "668499"
+  ],
+  "controls": [
+    "668980",
+    "669355",
+    "675297",
+    "673997",
+    "668478"
+  ],
+  "criterion": "Both pair members have strictly lower D64 and A64 than every control, per matrix; robust requires all 5 relative lengths plus actual updates",
+  "actual_joint_count": 215,
+  "equal_r001_joint_count": 116,
+  "robust_all_r_and_actual_count": 91,
+  "robust_10pct_margin_count": 24,
+  "strong_candidates": [
+    {
+      "matrix": "model.layers.0.mlp.up_proj.weight",
+      "layer": 0,
+      "projection": "up_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8504473493186222,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.1.self_attn.k_proj.weight",
+      "layer": 1,
+      "projection": "k_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8807485024656966,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.14.self_attn.q_proj.weight",
+      "layer": 14,
+      "projection": "q_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8678413100563919,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.15.self_attn.k_proj.weight",
+      "layer": 15,
+      "projection": "k_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8645183250478626,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.16.mlp.down_proj.weight",
+      "layer": 16,
+      "projection": "down_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8822051389888894,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.17.mlp.gate_proj.weight",
+      "layer": 17,
+      "projection": "gate_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8390190271972592,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.17.mlp.up_proj.weight",
+      "layer": 17,
+      "projection": "up_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8458558372496489,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.18.mlp.down_proj.weight",
+      "layer": 18,
+      "projection": "down_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8863613316891104,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.18.mlp.up_proj.weight",
+      "layer": 18,
+      "projection": "up_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8818125679077617,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.18.self_attn.v_proj.weight",
+      "layer": 18,
+      "projection": "v_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8845131645743796,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.19.mlp.gate_proj.weight",
+      "layer": 19,
+      "projection": "gate_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8733831440442288,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.22.mlp.up_proj.weight",
+      "layer": 22,
+      "projection": "up_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8917074226520771,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.22.self_attn.k_proj.weight",
+      "layer": 22,
+      "projection": "k_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8802120772715655,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.23.mlp.gate_proj.weight",
+      "layer": 23,
+      "projection": "gate_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8099109675601734,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.26.self_attn.q_proj.weight",
+      "layer": 26,
+      "projection": "q_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8771449290743174,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.3.self_attn.k_proj.weight",
+      "layer": 3,
+      "projection": "k_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8559350873320877,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.3.self_attn.v_proj.weight",
+      "layer": 3,
+      "projection": "v_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8527690498756356,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.33.self_attn.q_proj.weight",
+      "layer": 33,
+      "projection": "q_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.891575298279131,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.34.self_attn.k_proj.weight",
+      "layer": 34,
+      "projection": "k_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8630303374891641,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.34.self_attn.q_proj.weight",
+      "layer": 34,
+      "projection": "q_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8443873763035494,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.35.self_attn.q_proj.weight",
+      "layer": 35,
+      "projection": "q_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.871616031623999,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.6.mlp.down_proj.weight",
+      "layer": 6,
+      "projection": "down_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8946833945265336,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.8.mlp.up_proj.weight",
+      "layer": 8,
+      "projection": "up_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8999472896284744,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    },
+    {
+      "matrix": "model.layers.9.mlp.up_proj.weight",
+      "layer": 9,
+      "projection": "up_proj",
+      "actual_joint": true,
+      "worst_ratio_across_5r_and_DA": 0.8789000791667452,
+      "robust_all_5r": true,
+      "robust_10pct_margin": true
+    }
+  ],
+  "limitations": [
+    "Descriptive screening, not an independent validation of forgetting prediction.",
+    "Different Math references; principal subspace overlap between methods has not been measured.",
+    "Matrix locations are candidates; task importance has not been established by ablation.",
+    "Saved BF16/FP32 precision differs across methods."
+  ],
+  "source_sha256": "45573af503fb836196d208d59de558303ae0d457fb7d391166f4ad716c4c772c"
+}

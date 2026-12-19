@@ -1,0 +1,28 @@
+{
+  "checked_date": "2026-11-16",
+  "runs": {
+    "589465/592879": {
+      "science_training_job": 589464,
+      "science_initial_model": "/share/home/dengkn/SDPO_SVC/outputs/a_group_four_stage_w0/study-20261103/shared_math/hf_models/01-math-raw",
+      "starts_from_math_svc": false,
+      "flow": [
+        "Math raw (579948)",
+        "Science training (589464), 50 steps",
+        "Science SVC (589465)",
+        "Tool training and SVC",
+        "Code training and SVC",
+        "Remaining Code evaluation (592879)"
+      ]
+    },
+    "617492": {
+      "science_initial_model": "/share/home/dengkn/SDPO_SVC/outputs/lora_science50/study-20261111-math-reuse/sdpo_svc/hf_models/01-math-svc",
+      "starts_from_math_svc": true,
+      "science_steps": 50,
+      "science_lora_rank": 64,
+      "math_svc_gamma_min": 1.0,
+      "math_svc_gamma_max": 1.0,
+      "math_svc_all_reported_relative_correction_norms_zero": true,
+      "source": "outputs/job_617492_summary/evidence.json"
+    }
+  }
+}
