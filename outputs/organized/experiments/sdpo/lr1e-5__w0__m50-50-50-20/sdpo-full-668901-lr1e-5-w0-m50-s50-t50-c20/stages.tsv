@@ -1,0 +1,5 @@
+stage	slurm_job_id	entry	source_under_outputs
+01-math	668901	01-math/hf_models/01-math-raw	organized/experiments/sdpo/lr1e-5__w0__m50-50-50-20/sdpo-full-668901-lr1e-5-w0-m50-s50-t50-c20/run-668901/sdpo/hf_models/01-math-raw
+01-math	668901	01-math/checkpoints/math	organized/experiments/sdpo/lr1e-5__w0__m50-50-50-20/sdpo-full-668901-lr1e-5-w0-m50-s50-t50-c20/run-668901/sdpo/checkpoints/math
+01-math	668901	01-math/math_export_complete.json	organized/experiments/sdpo/lr1e-5__w0__m50-50-50-20/sdpo-full-668901-lr1e-5-w0-m50-s50-t50-c20/run-668901/sdpo/math_export_complete.json
+01-math	668901	01-math/math_train_command.json	organized/experiments/sdpo/lr1e-5__w0__m50-50-50-20/sdpo-full-668901-lr1e-5-w0-m50-s50-t50-c20/run-668901/sdpo/math_train_command.json
