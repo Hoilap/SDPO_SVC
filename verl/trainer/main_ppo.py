@@ -143,6 +143,9 @@ class TaskRunner:
             if rlcsd.max_negative_hints < 1 or rlcsd.tau <= 0 or min(rlcsd.scale, rlcsd.threshold, rlcsd.weight) < 0:
                 raise ValueError("Invalid RLCSD contrast settings.")
         self_distillation_needs_ref = self_distillation_cfg is not None and loss_mode == "sdpo"
+        if self_distillation_needs_ref and self_distillation_cfg.get("negative_hint", False):
+            if config.actor_rollout_ref.rollout.n < 3:
+                raise ValueError("Negative-hint SDPO requires at least three rollouts to pair distinct hints.")
         if self_distillation_needs_ref and need_reference_policy(config):
             raise ValueError("SDPO cannot share the reference policy with KL regularization.")
         if self_distillation_needs_ref and use_legacy_worker_impl == "disable":

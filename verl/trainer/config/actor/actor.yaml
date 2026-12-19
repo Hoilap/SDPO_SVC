@@ -86,6 +86,22 @@ self_distillation:
   # Whether to use full-logit KL distillation
   full_logit_distillation: True
 
+  # direct: original distillation; token_pg/sequence_pg: detached reward * log pi
+  gradient_mode: direct
+  negative_hint: false
+
+  # Aggregation of valid token rewards for sequence_pg (before IS weighting)
+  sequence_reward_reduction: mean
+
+  # Compute from raw environment rewards across all rollouts sharing a uid.
+  # Gate out constant-reward groups while retaining the original SDPO gradient.
+  group_reward_gate: False
+
+  # none: gate only; abs_advantage: nonnegative |z| weights, group mean = 1.
+  # Signed advantages must not multiply a KL/JS divergence loss.
+  group_reward_weighting: none
+  group_reward_epsilon: 1.0e-6
+
   # Top-k for logit distillation; null uses full logits
   distillation_topk: 100
 

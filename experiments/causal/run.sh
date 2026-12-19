@@ -17,6 +17,10 @@
 
 set -euo pipefail
 
+# Ray processes must inherit enough threads when jobs share a node.
+ulimit -S -u 16384
+echo "Max processes soft limit: $(ulimit -Su)"
+
 STAGE="${1:-}"
 DRY_RUN=false
 if [[ "${2:-}" == "--dry-run" ]]; then DRY_RUN=true; fi
@@ -164,14 +168,14 @@ train_model() {
     if [[ "$task" == "math" ]]; then
         shuffle=false
         val_before=False
-        test_freq=1000000000
+        test_freq="${VALID_FREQ:-23}"
     else
         shuffle=true
         val_before=False
-        test_freq="$SCIENCE_EVAL_FREQ"
+        test_freq="${VALID_FREQ:-23}"
     fi
     checkpoint_dir="$CHECKPOINT_ROOT/$run_name"
-    validation_dir="$EVAL_ROOT/during_$task/$run_name"
+    validation_dir="$EVAL_ROOT/valid/during_$task/$run_name"
     export EXPERIMENT="$run_name"
     export TASK="$task"
     train_override="$(hydra_list "${train_files[@]}")"
@@ -184,6 +188,7 @@ train_model() {
         python3 -m verl.trainer.main_ppo --config-name "$config_name"
         "ray_kwargs.ray_init.num_cpus=${SLURM_CPUS_PER_TASK:-24}"
         "data.train_files=$train_override" "data.val_files=$val_override"
+        "data.training_val_fraction=0.1" "data.training_val_seed=42" "data.val_max_samples=-1"
         "data.train_max_samples=$TRAIN_SAMPLE_LIMIT" "data.train_batch_size=$TRAIN_BATCH_SIZE"
         "data.shuffle=$shuffle" "data.seed=$SEED" "data.val_batch_size=$VAL_BATCH_SIZE"
         "actor_rollout_ref.model.path=$input_model"
@@ -195,6 +200,7 @@ train_model() {
         "actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu=$PPO_MICRO_BATCH_SIZE_PER_GPU"
         "actor_rollout_ref.rollout.n=$ROLLOUT_BATCH_SIZE"
         "actor_rollout_ref.rollout.tensor_model_parallel_size=$ROLLOUT_TENSOR_PARALLEL_SIZE"
+        "actor_rollout_ref.rollout.agent.num_workers=${AGENT_LOOP_WORKERS:-8}"
         "actor_rollout_ref.rollout.val_kwargs.n=8"
         "algorithm.rollout_correction.rollout_is=token"
         "trainer.project_name=$WANDB_PROJECT" "trainer.group_name=tail-causal-seed1"
@@ -202,11 +208,11 @@ train_model() {
         "trainer.default_local_dir=$checkpoint_dir" "trainer.resume_mode=disable"
         "trainer.total_epochs=$TOTAL_EPOCHS" "trainer.val_before_train=$val_before"
         "trainer.test_freq=$test_freq" "trainer.validation_data_dir=$validation_dir"
-        "+trainer.test_skip_last_interval=True"
         "trainer.validation_dump_generations=False"
-        "trainer.save_freq=1000000000"
+        "trainer.save_freq=-1"
+        "+trainer.final_hf_model_dir=$output_hf"
         "trainer.max_actor_ckpt_to_keep=1" "trainer.n_gpus_per_node=4" "trainer.nnodes=1"
-        "actor_rollout_ref.actor.checkpoint.save_contents=['model','extra']"
+        "actor_rollout_ref.actor.checkpoint.save_contents=['hf_model']"
         "actor_rollout_ref.actor.checkpoint.async_save=False"
         "actor_rollout_ref.actor.checkpoint.load_contents=['model','extra']"
         "custom_reward_function.path=$PROJECT_ROOT/verl/utils/reward_score/feedback/__init__.py"
@@ -215,13 +221,9 @@ train_model() {
         cmd+=("actor_rollout_ref.actor.self_distillation.teacher_path=$input_model" "actor_rollout_ref.actor.self_distillation.teacher_init_alpha=1.0")
     fi
     run_command "${cmd[@]}"
-    if [[ "$DRY_RUN" == true ]]; then
-        actor_checkpoint="$checkpoint_dir/<latest-global-step>/actor"
-    else
-        actor_checkpoint="$(find_latest_actor_checkpoint "$checkpoint_dir")"
-        [[ -n "$actor_checkpoint" ]] || { echo "No actor checkpoint below $checkpoint_dir" >&2; exit 1; }
-    fi
-    run_command python3 -m verl.model_merger merge --backend fsdp --local_dir "$actor_checkpoint" --target_dir "$output_hf"
+    run_command python3 "$PROJECT_ROOT/experiments/continual/evaluate_stage.py" \
+        --model "$output_hf" --name "$run_name" --output-root "$EVAL_ROOT/test/after_$task" \
+        --val-files "${EVAL_FILES[@]}"
 }
 
 run_math() {
@@ -274,7 +276,7 @@ evaluate_model() {
     local model="$1" arm="$2" phase="$3" slug val_override train_override
     # Opt in only when resuming the same evaluation configuration/output root.
     # A metrics file is written after the entire validation pass completes.
-    local metrics_file="$EVAL_ROOT/$phase/$arm/0.metrics.json"
+    local metrics_file="$EVAL_ROOT/test/$phase/$arm/0.metrics.json"
     if [[ "${SKIP_COMPLETED_EVAL:-0}" == 1 && "$DRY_RUN" != true && -f "$metrics_file" ]]; then
         python3 - "$metrics_file" <<'PY'
 import json
@@ -299,19 +301,9 @@ PY
     export TASK="evaluation"
     val_override="$(hydra_list "${EVAL_FILES[@]}")"
     train_override="$(hydra_list "${MATH_TRAIN_FILES[@]}")"
-    run_command python3 -m verl.trainer.main_ppo --config-name baseline_grpo \
-        "ray_kwargs.ray_init.num_cpus=${SLURM_CPUS_PER_TASK:-24}" \
-        "data.train_files=$train_override" "data.val_files=$val_override" \
-        "data.train_max_samples=$TRAIN_SAMPLE_LIMIT" "data.val_batch_size=$VAL_BATCH_SIZE" \
-        "actor_rollout_ref.model.path=$model" \
-        "actor_rollout_ref.rollout.tensor_model_parallel_size=$ROLLOUT_TENSOR_PARALLEL_SIZE" \
-        "actor_rollout_ref.rollout.val_kwargs.n=$VAL_ROLLOUT_BATCH_SIZE" \
-        "trainer.project_name=$WANDB_PROJECT" "trainer.experiment_name=eval-$phase-$slug" \
-        "trainer.logger=['console']" "trainer.val_before_train=True" "trainer.val_only=True" \
-        "trainer.validation_data_dir=$EVAL_ROOT/$phase/$arm" \
-        "trainer.validation_dump_generations=False" \
-        "trainer.n_gpus_per_node=4" "trainer.nnodes=1" \
-        "custom_reward_function.path=$PROJECT_ROOT/verl/utils/reward_score/feedback/__init__.py"
+    run_command python3 "$PROJECT_ROOT/experiments/continual/evaluate_stage.py" \
+        --model "$model" --name "$arm" --output-root "$EVAL_ROOT/test/$phase" \
+        --val-files "${EVAL_FILES[@]}"
 }
 
 run_eval_math() {
@@ -343,8 +335,15 @@ run_eval_science() {
     done
 }
 
+run_science_sdpo_no_tail() {
+    load_data
+    train_model sdpo science "$(arm_path SDPO-no-tail)" \
+        "tail-seed1-SDPO-no-tail-Science" "$SCIENCE_HF_ROOT/SDPO-no-tail" "${SCIENCE_TRAIN_FILES[@]}"
+    run_summary
+}
+
 run_summary() {
-    run_command python3 experiments/causal/summarize_results.py --evaluation-root "$EVAL_ROOT" --output-dir "$SUMMARY_ROOT"
+    run_command python3 experiments/causal/summarize_results.py --evaluation-root "$EVAL_ROOT/test" --output-dir "$SUMMARY_ROOT"
 }
 
 if [[ "$DRY_RUN" != true && -z "${SLURM_JOB_ID:-}" && "$STAGE" != prepare && "$STAGE" != summary ]]; then
@@ -359,6 +358,7 @@ case "$STAGE" in
     surgery) run_surgery ;;
     eval-math) run_eval_math ;;
     science) run_science ;;
+    science-sdpo-no-tail) run_science_sdpo_no_tail ;;
     eval-science) run_eval_science ;;
     summary) run_summary ;;
     all)

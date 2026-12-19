@@ -47,11 +47,10 @@ Native OMP, MKL, OpenBLAS, and NumExpr pools use two threads during training;
 the limit is scoped so the CPU SVC step retains its normal parallelism.
 Outputs default to `outputs/sdpo_svc_cl_smoke/<Slurm job ID>`.
 Tasks other than code also write validation generations and per-sample scores to
-`evaluation/<experiment-name>/<step>.jsonl`, plus aggregate metrics and the
-evaluated sample count to the adjacent `<step>.metrics.json`.  The JSONL records
+`evaluation/<experiment-name>/<step>.parquet` with Zstd compression. These records
 include the validation data source and sample UID for mixed-domain analysis.
-The code stage saves only `<step>.metrics.json` with aggregate metrics and the
-evaluated sample count; it does not write the full per-sample JSONL.
+The adjacent `<step>.metrics.json` stores aggregate metrics and the evaluated
+sample count. The code stage saves only this aggregate metrics file.
 The SVC report records its wall-clock runtime in `elapsed_seconds`.
 
 The loader caps each task at 128 candidate training rows before prompt-length

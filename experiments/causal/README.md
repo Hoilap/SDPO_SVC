@@ -119,3 +119,13 @@ time limits and dependencies until explicitly updated in Slurm.
 - `evaluation/`: raw validation samples and metric JSON files;
 - `summary/scores.csv`: selected per-dataset scores;
 - `summary/contrasts.json`: tail effects, method gaps and interactions.
+
+## Validation and stage tests
+
+Training uses a fixed source-stratified 10% validation subset (seed 42), with
+eight responses per question and a default interval of 23 updates. Each trained
+Math/Science boundary and each surgery arm uses the shared
+`experiments/continual/evaluate_stage.py` full test: every evaluation row is kept,
+including long prompts, with eight responses per question. Output paths separate
+`evaluation/valid/` from `evaluation/test/`; summaries consume the test directory.
+Historical files outside these directories retain their original sampling policy.

@@ -66,6 +66,41 @@ actor_rollout_ref:
       clip_cov_ub: 5.0
       kl_cov_ratio: 0.0002
       ppo_kl_coef: 0.1
+    self_distillation:
+      _target_: verl.workers.config.SelfDistillationConfig
+      full_logit_distillation: true
+      distillation_topk: 100
+      distillation_add_tail: true
+      alpha: 0.5
+      success_reward_threshold: 0.5
+      teacher_regularization: ema
+      teacher_update_rate: 0.05
+      teacher_path: null
+      teacher_init_alpha: 1.0
+      mask_ratio: 0.0
+      max_reprompt_len: 10240
+      reprompt_truncation: right
+      dont_reprompt_on_self_success: true
+      remove_thinking_from_demonstration: true
+      include_environment_feedback: true
+      environment_feedback_only_without_solution: true
+      is_clip: 2
+      reprompt_template: '{prompt}{solution}{feedback}
+
+
+        Correctly solve the original question.'
+      solution_template: '
+
+        Correct solution:
+
+
+        {successful_previous_attempt}'
+      feedback_template: '
+
+        The following is feedback from your unsuccessful earlier attempt:
+
+
+        {feedback_raw}'
     clip_ratio_c: 3.0
     loss_agg_mode: token-mean
     loss_scale_factor: null
@@ -504,6 +539,7 @@ reward_model:
   reward_loop_module_path: null
   reward_loop_class_name: null
   launch_reward_fn_async: false
+  async_reward_num_workers: 1
   sandbox_fusion:
     url: null
     max_concurrent: 64
@@ -581,6 +617,7 @@ trainer:
   - console
   - wandb
   log_val_generations: 0
+  val_reward_num_examine: 0
   rollout_data_dir: null
   validation_data_dir: null
   validation_dump_generations: false

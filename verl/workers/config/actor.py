@@ -12,6 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+import math
 from dataclasses import dataclass, field
 from typing import Any, Optional
 
@@ -41,6 +42,10 @@ class SelfDistillationConfig(BaseConfig):
 
     Args:
         Distillation is enabled when policy_loss.loss_mode == "sdpo".
+        negative_hint (bool): Minimize correct-hint JSD minus incorrect-hint JSD at each response token.
+        group_reward_gate (bool): Drop distillation from constant-environment-reward groups.
+        group_reward_weighting (str): none or abs_advantage (nonnegative, group mean one).
+        group_reward_epsilon (float): Minimum population reward std for an informative group.
         full_logit_distillation (bool): Whether to use full-logit KL distillation.
         alpha (float): KL interpolation coefficient. 0.0=forward KL, 1.0=reverse KL, in-between=JSD.
         success_reward_threshold (float): Minimum sequence reward to be considered successful.
@@ -67,6 +72,14 @@ class SelfDistillationConfig(BaseConfig):
     """
 
     full_logit_distillation: bool = True
+    # direct preserves the original loss; PG modes detach the reward completely.
+    gradient_mode: str = "direct"
+    negative_hint: bool = False
+    sequence_reward_reduction: str = "mean"
+    # Opt-in ablations: environment-reward gate and nonnegative group weighting.
+    group_reward_gate: bool = False
+    group_reward_weighting: str = "none"
+    group_reward_epsilon: float = 1e-6
     alpha: float = 0.0
     success_reward_threshold: float = 1.0
     teacher_regularization: str = "ema"
@@ -99,6 +112,20 @@ class SelfDistillationConfig(BaseConfig):
     environment_feedback_only_without_solution: bool = False
 
     def __post_init__(self):
+        if self.group_reward_weighting not in {"none", "abs_advantage"}:
+            raise ValueError("self_distillation.group_reward_weighting must be none or abs_advantage")
+        if not math.isfinite(self.group_reward_epsilon) or self.group_reward_epsilon <= 0:
+            raise ValueError("self_distillation.group_reward_epsilon must be finite and positive")
+        if self.gradient_mode not in {"direct", "token_pg", "sequence_pg"}:
+            raise ValueError("self_distillation.gradient_mode must be direct, token_pg or sequence_pg")
+        if self.negative_hint and (
+            not self.full_logit_distillation or self.alpha != 0.5 or self.gradient_mode != "direct"
+        ):
+            raise ValueError("negative_hint requires logit distillation with alpha=0.5 and gradient_mode=direct")
+        if self.negative_hint and self.mask_ratio != 0.0:
+            raise ValueError("negative_hint does not use random token masking")
+        if self.sequence_reward_reduction not in {"mean", "sum"}:
+            raise ValueError("self_distillation.sequence_reward_reduction must be mean or sum")
         if not 0.0 <= self.alpha <= 1.0:
             raise ValueError(f"self_distillation.alpha must be in [0,1], got {self.alpha}")
         valid_teacher_regularization = ["ema", "trust-region"]

@@ -114,6 +114,14 @@ class ValidationRewardTest(unittest.TestCase):
         assert metrics["test/accuracy"] == 0.4
         assert metrics["val-timing/cpu_eval_active_wall_s"] > 0
 
+    def test_existing_training_async_rewards_still_match_serial(self):
+        from verl.trainer.ppo.reward import launch_reward_tasks, collect_reward_tasks
+
+        data, reward = batch_and_reward()
+        expected = reward(data, return_dict=True)
+        scores, extras = collect_reward_tasks(launch_reward_tasks(data, reward, 2))
+        torch.testing.assert_close(scores, expected["reward_tensor"])
+        assert extras == dict(expected["reward_extra_info"])
 
 
 if __name__ == "__main__":

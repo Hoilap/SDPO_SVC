@@ -46,6 +46,7 @@ from verl.single_controller.ray.base import create_colocated_worker_cls
 from verl.trainer.config import AlgoConfig
 from verl.trainer.ppo import core_algos, rlcsd
 from verl.trainer.ppo.core_algos import AdvantageEstimator, agg_loss
+from verl.trainer.ppo.sdpo_group import compute_sdpo_group_weights
 from verl.trainer.ppo.metric_utils import (
     compute_data_metrics,
     compute_throughout_metrics,
@@ -67,6 +68,7 @@ from verl.utils.model import compute_position_id_with_mask
 from verl.utils.metric import reduce_metrics
 from verl.utils.py_functional import rename_dict
 from verl.utils.rollout_skip import RolloutSkip
+from verl.utils.rollout_storage import write_rollout_parquet
 from verl.utils.seqlen_balancing import calculate_workload, get_seqlen_balanced_partitions, log_seqlen_unbalance
 from verl.utils.torch_functional import masked_mean
 from verl.utils.torch_functional import postprocess_data
@@ -465,12 +467,15 @@ class RayPPOTrainer:
         total_training_steps = len(self.train_dataloader) * self.config.trainer.total_epochs
 
         if self.config.trainer.total_training_steps is not None:
+            actor = self.config.actor_rollout_ref.actor
+            loss_mode = actor.policy_loss.get("loss_mode")
+            negative_hint = loss_mode == "sdpo" and (actor.get("self_distillation") or {}).get("negative_hint", False)
             if (
-                self.config.actor_rollout_ref.actor.policy_loss.get("loss_mode") == "rlcsd"
+                (loss_mode == "rlcsd" or negative_hint)
                 and self.config.trainer.total_training_steps > total_training_steps
             ):
                 raise ValueError(
-                    f"RLCSD requested {self.config.trainer.total_training_steps} updates, but the filtered dataset "
+                    f"Requested {self.config.trainer.total_training_steps} updates, but the filtered dataset "
                     f"provides only {total_training_steps} full batches across the configured epochs."
                 )
             total_training_steps = self.config.trainer.total_training_steps
@@ -489,31 +494,10 @@ class RayPPOTrainer:
             print(f"Warning: Could not set total_training_steps in config. Structure missing? Error: {e}")
 
     def _dump_generations(self, inputs, outputs, gts, scores, reward_extra_infos_dict, dump_path):
-        """Dump rollout/validation samples as JSONL."""
-        os.makedirs(dump_path, exist_ok=True)
-        filename = os.path.join(dump_path, f"{self.global_steps}.jsonl")
-
-        n = len(inputs)
-        base_data = {
-            "input": inputs,
-            "output": outputs,
-            "gts": gts,
-            "score": scores,
-            "step": [self.global_steps] * n,
-        }
-
-        for k, v in reward_extra_infos_dict.items():
-            if len(v) == n:
-                base_data[k] = v
-
-        lines = []
-        for i in range(n):
-            entry = {k: v[i] for k, v in base_data.items()}
-            lines.append(json.dumps(entry, ensure_ascii=False))
-
-        with open(filename, "w") as f:
-            f.write("\n".join(lines) + "\n")
-
+        """Dump rollout/validation samples as Zstd-compressed Parquet."""
+        filename = write_rollout_parquet(
+            dump_path, self.global_steps, inputs, outputs, gts, scores, reward_extra_infos_dict
+        )
         print(f"Dumped generations to {filename}")
 
     def _dump_validation_metrics(self, metrics, num_samples, dump_path, evaluation_metadata=None):
@@ -803,6 +787,36 @@ class RayPPOTrainer:
             "rlcsd/verifier_success_rate": successes.float().mean().item(),
         }
 
+    def _build_negative_hint_sdpo_batch(self, batch, reward_tensor, success_reward_threshold, teacher_inputs):
+        response_mask = batch.batch["response_mask"]
+        has_response = response_mask.bool().any(-1)
+        raw_prompts = batch.non_tensor_batch["raw_prompt"]
+        pairs = rlcsd.select_hints(
+            batch.non_tensor_batch["uid"],
+            (reward_tensor.sum(-1) >= success_reward_threshold).tolist(),
+            has_response.tolist(),
+            max_negative_hints=1,
+            rng=np.random.default_rng([self.config.data.get("seed", 42), self.global_steps]),
+        )
+        positive_prompts = list(raw_prompts)
+        negative_prompts = list(raw_prompts)
+        paired = torch.zeros_like(has_response)
+        responses = batch.batch["responses"]
+        hint_text = {}
+        for target, positive, (negative,) in pairs:
+            for sibling in (positive, negative):
+                if sibling not in hint_text:
+                    tokens = responses[sibling][response_mask[sibling].bool()].tolist()
+                    hint_text[sibling] = self.tokenizer.decode(tokens, skip_special_tokens=True)
+            positive_prompts[target] = rlcsd.teacher_messages(raw_prompts[target], hint_text[positive])
+            negative_prompts[target] = rlcsd.teacher_messages(raw_prompts[target], hint_text[negative])
+            paired[target] = True
+        return DataProto.from_dict(tensors={
+            **teacher_inputs(positive_prompts),
+            **teacher_inputs(negative_prompts, prefix="negative_teacher"),
+            "self_distillation_mask": paired.float(),
+        }), {"self_distillation/paired_rollout_fraction": len(pairs) / len(batch)}
+
     def _maybe_build_self_distillation_batch(
         self,
         batch: DataProto,
@@ -815,8 +829,35 @@ class RayPPOTrainer:
             return None
 
         device = batch.batch["input_ids"].device
-        response_mask = batch.batch["response_mask"]
         responses = batch.batch["responses"]
+        response_mask = batch.batch["response_mask"]
+
+        def teacher_inputs(messages, prefix="teacher"):
+            template_kwargs = self.config.data.apply_chat_template_kwargs or {}
+            teacher_prompt = self.tokenizer.apply_chat_template(
+                messages,
+                tokenize=True,
+                return_tensors="pt",
+                return_dict=True,
+                continue_final_message=False,
+                add_generation_prompt=True,
+                enable_thinking=template_kwargs.get("enable_thinking", True),
+                max_length=self_distillation_cfg.max_reprompt_len,
+                padding=True,
+                truncation=True,
+            )
+            attention_mask = torch.cat((teacher_prompt["attention_mask"].to(device), response_mask), dim=1)
+            return {
+                f"{prefix}_input_ids": torch.cat((teacher_prompt["input_ids"].to(device), responses), dim=1),
+                f"{prefix}_attention_mask": attention_mask,
+                f"{prefix}_position_ids": compute_position_id_with_mask(attention_mask),
+            }
+
+        if self_distillation_cfg.get("negative_hint", False):
+            return self._build_negative_hint_sdpo_batch(
+                batch, reward_tensor, self_distillation_cfg.success_reward_threshold, teacher_inputs
+            )
+
         response_texts = [self.tokenizer.decode(ids, skip_special_tokens=True) for ids in responses]
         prompt_texts = [msgs[-1]["content"] for msgs in batch.non_tensor_batch["raw_prompt"]]
         batch_size = batch.batch.batch_size[0]
@@ -880,22 +921,7 @@ class RayPPOTrainer:
 
 
         messages = [_build_teacher_message(i) for i in range(batch_size)]
-        enable_thinking = self.config.data.apply_chat_template_kwargs.get("enable_thinking", True) if self.config.data.apply_chat_template_kwargs else True
-        teacher_prompt = self.tokenizer.apply_chat_template(
-            messages,
-            tokenize=True,
-            return_tensors="pt",
-            return_dict=True,
-            continue_final_message=False,
-            add_generation_prompt=True,
-            enable_thinking=enable_thinking,
-            max_length=self_distillation_cfg.max_reprompt_len,
-            padding=True,
-            truncation=True,
-        )
-        teacher_input_ids = torch.cat([teacher_prompt["input_ids"].to(device), responses], dim=1)
-        teacher_attention_mask = torch.cat([teacher_prompt["attention_mask"].to(device), response_mask], dim=1)
-        teacher_position_ids = compute_position_id_with_mask(teacher_attention_mask)
+        teacher_tensors = teacher_inputs(messages)
 
         # Compute which samples actually use feedback (accounting for environment_feedback_only_without_solution)
         feedback_only_without_solution = self_distillation_cfg.get("environment_feedback_only_without_solution", False)
@@ -911,6 +937,22 @@ class RayPPOTrainer:
             device=device
         )
 
+        group_tensors = {}
+        group_metrics = {}
+        group_gate = self_distillation_cfg.get("group_reward_gate", False)
+        group_weighting = self_distillation_cfg.get("group_reward_weighting", "none")
+        if group_gate or group_weighting != "none":
+            # uid survives balancing/reordering; never group by local row position.
+            weights, _, group_metrics = compute_sdpo_group_weights(
+                reward_tensor,
+                batch.non_tensor_batch["uid"],
+                (self_distillation_mask > 0) & response_mask.bool().any(-1),
+                gate=group_gate,
+                weighting=group_weighting,
+                epsilon=self_distillation_cfg.get("group_reward_epsilon", 1e-6),
+            )
+            group_tensors["self_distillation_sample_weights"] = weights
+
         uids = set(batch.non_tensor_batch["uid"])
         num_with_feedback_available = sum(1 for f in feedback_list if f is not None)
         num_with_feedback_used = sum(1 for f in feedback_used if f)
@@ -921,12 +963,12 @@ class RayPPOTrainer:
             "self_distillation/feedback_available_fraction": num_with_feedback_available / batch_size,
             "self_distillation/feedback_used_fraction": num_with_feedback_used / batch_size,
             "self_distillation/reprompt_sample_fraction": self_distillation_mask.float().mean().item(),
+            **group_metrics,
         }
         return DataProto.from_dict(tensors={
-            "teacher_input_ids": teacher_input_ids,
-            "teacher_attention_mask": teacher_attention_mask,
-            "teacher_position_ids": teacher_position_ids,
+            **teacher_tensors,
             "self_distillation_mask": self_distillation_mask,
+            **group_tensors,
         }), metrics
 
     def _get_gen_batch(self, batch: DataProto) -> DataProto:

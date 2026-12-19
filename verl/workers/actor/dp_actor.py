@@ -30,6 +30,7 @@ from torch.distributed.tensor import DTensor
 import verl.utils.torch_functional as verl_F
 from verl import DataProto
 from verl.trainer.ppo.core_algos import agg_loss, compute_self_distillation_loss, get_policy_loss_fn, kl_penalty
+from verl.trainer.ppo.sdpo_group import sdpo_has_weighted_targets
 from verl.utils.attention_utils import index_first_axis, pad_input, rearrange, unpad_input
 from verl.utils.device import get_device_id, get_device_name
 from verl.utils.fsdp_utils import FSDPModule, fsdp2_clip_grad_norm_
@@ -684,6 +685,7 @@ class DataParallelPPOActor(BasePPOActor):
         self_distillation_enabled = loss_mode == "sdpo"
         rlcsd_enabled = loss_mode == "rlcsd"
         self_distillation_cfg = getattr(self.config, "self_distillation", None)
+        negative_hint_enabled = self_distillation_enabled and self_distillation_cfg.get("negative_hint", False)
         if self_distillation_enabled:
             self_distillation_required_keys = {
                 "teacher_input_ids",
@@ -691,6 +693,10 @@ class DataParallelPPOActor(BasePPOActor):
                 "teacher_position_ids",
                 "self_distillation_mask",
             }
+            if negative_hint_enabled:
+                self_distillation_required_keys.update(
+                    ("negative_teacher_input_ids", "negative_teacher_attention_mask", "negative_teacher_position_ids")
+                )
             assert self_distillation_required_keys.issubset(set(data.batch.keys())), f"Missing required keys: {self_distillation_required_keys - set(data.batch.keys())}"
 
         select_keys = [
@@ -708,6 +714,8 @@ class DataParallelPPOActor(BasePPOActor):
             select_keys.append("ref_log_prob")
         if self_distillation_enabled:
             select_keys.extend(list(self_distillation_required_keys))
+            if "self_distillation_sample_weights" in data.batch:
+                select_keys.append("self_distillation_sample_weights")
         if rlcsd_enabled:
             select_keys.append("rlcsd_path_weights")
         # Include pre-computed IS weights if present in batch
@@ -742,6 +750,33 @@ class DataParallelPPOActor(BasePPOActor):
         did_update = False
         for _ in range(self.config.ppo_epochs):
             for batch_idx, mini_batch in enumerate(mini_batches):
+                distillation_batch_tokens = None
+                distillation_dp_size = 1
+                if negative_hint_enabled:
+                    paired = mini_batch.batch["self_distillation_mask"].bool()
+                    valid_tokens = mini_batch.batch["response_mask"].bool() & paired.unsqueeze(1)
+                    distillation_batch_tokens = valid_tokens.sum().to(get_device_id())
+                    if torch.distributed.is_initialized():
+                        torch.distributed.all_reduce(distillation_batch_tokens)
+                        # Sequence-parallel ranks receive the same responses.
+                        distillation_batch_tokens //= self.ulysses_sequence_parallel_size
+                        distillation_dp_size = torch.distributed.get_world_size() // self.ulysses_sequence_parallel_size
+                if self_distillation_enabled and "self_distillation_sample_weights" in mini_batch.batch:
+                    # All ranks must make the same decision before any FSDP
+                    # forward/backward collectives. A local empty shard alone
+                    # must not skip the global optimizer update.
+                    active = sdpo_has_weighted_targets(
+                        mini_batch.batch["response_mask"],
+                        mini_batch.batch["self_distillation_mask"],
+                        mini_batch.batch["self_distillation_sample_weights"],
+                    ).to(device=get_device_id(), dtype=torch.int32)
+                    if torch.distributed.is_initialized():
+                        torch.distributed.all_reduce(active, op=torch.distributed.ReduceOp.MAX)
+                    if not active.item() and self.config.entropy_coeff == 0 and not self.config.use_kl_loss:
+                        # Avoid Adam momentum/weight-decay and teacher-EMA drift
+                        # on a globally gated-out, pure-distillation minibatch.
+                        append_to_dict(metrics, {"self_distillation/skipped_group_minibatch": 1.0})
+                        continue
                 if self.config.use_dynamic_bsz:
                     max_token_len = self.config.ppo_max_token_len_per_gpu * self.ulysses_sequence_parallel_size
                     micro_batches, _ = prepare_dynamic_batch(mini_batch, max_token_len=max_token_len)
@@ -847,6 +882,22 @@ class DataParallelPPOActor(BasePPOActor):
                                 topk_indices=student_topk_indices,
                                 module=teacher_model,
                             )
+                            negative_teacher_outputs = {}
+                            if negative_hint_enabled:
+                                negative_teacher_outputs = self._forward_micro_batch(
+                                    {
+                                        "responses": model_inputs["responses"],
+                                        "input_ids": model_inputs["negative_teacher_input_ids"],
+                                        "attention_mask": model_inputs["negative_teacher_attention_mask"],
+                                        "position_ids": model_inputs["negative_teacher_position_ids"],
+                                    },
+                                    temperature=temperature,
+                                    calculate_entropy=False,
+                                    return_all_logps=return_all_logps,
+                                    distill_topk=distill_topk,
+                                    topk_indices=student_topk_indices,
+                                    module=teacher_model,
+                                )
                         teacher_log_prob = teacher_outputs["log_probs"]
                         teacher_all_logps = teacher_outputs.get("all_logps") if return_all_logps else None
                         teacher_topk_logps = teacher_outputs.get("topk_logps") if distill_topk else None
@@ -863,9 +914,21 @@ class DataParallelPPOActor(BasePPOActor):
                             self_distillation_mask=distillation_token_mask,
                             loss_agg_mode=loss_agg_mode,
                             rollout_is_weights=rollout_is_weights,
+                            self_distillation_sample_weights=model_inputs.get("self_distillation_sample_weights"),
+                            negative_teacher_all_log_probs=negative_teacher_outputs.get("all_logps"),
+                            negative_teacher_topk_log_probs=negative_teacher_outputs.get("topk_logps"),
+                            batch_num_tokens=distillation_batch_tokens,
+                            dp_size=distillation_dp_size,
                         )
+                        if negative_hint_enabled:
+                            # The sum of microbatch losses already has the minibatch token denominator.
+                            pg_loss = pg_loss / loss_scale_factor
 
                         effective_target_tokens = response_mask if distillation_token_mask is None else response_mask * distillation_token_mask
+                        if "self_distillation_sample_weights" in model_inputs:
+                            effective_target_tokens = effective_target_tokens * (
+                                model_inputs["self_distillation_sample_weights"] > 0
+                            ).unsqueeze(-1)
                         pg_metrics["self_distillation/empty_target_batch"] = effective_target_tokens.sum().item() == 0
                         pg_metrics["self_distillation/distilled_token_fraction"] = (
                             effective_target_tokens.sum().item() / response_mask.sum().clamp(min=1).item()

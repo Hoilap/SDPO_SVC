@@ -36,3 +36,15 @@ def test_runner_rejects_sample_limit_above_3000(tmp_path):
     result = run_dry(tmp_path / "output", limit=3001)
     assert result.returncode == 2
     assert "[1, 3000]" in result.stderr
+
+
+def test_valid_and_full_test_share_continual_policy(tmp_path):
+    result = run_dry(tmp_path / "output")
+    assert result.returncode == 0, result.stderr
+    training = [line for line in result.stdout.splitlines() if "verl.trainer.main_ppo" in line]
+    assert all("data.training_val_fraction=0.1" in line for line in training)
+    assert all("data.training_val_seed=42" in line for line in training)
+    assert all("trainer.test_freq=23" in line for line in training)
+    tests = [line for line in result.stdout.splitlines() if "evaluate_stage.py" in line]
+    assert len(tests) == 18  # Six trained boundaries plus eight/four surgery arms.
+    assert all("/test/" in line for line in tests)

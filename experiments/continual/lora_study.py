@@ -1,4 +1,4 @@
-"""Isolated LoRA variants of the frozen A4 Science50 and sequence-Math studies."""
+"""LoRA A4 study with a shared Math model and separate SDPO/SVC continuations."""
 import argparse
 import json
 import os
@@ -14,8 +14,7 @@ LORA = {
     'actor_rollout_ref.model.lora_alpha': '128',
     'actor_rollout_ref.model.target_modules': 'all-linear',
     'actor_rollout_ref.model.enable_gradient_checkpointing': 'False',
-    '+ray_kwargs.ray_init.runtime_env.worker_process_setup_hook':
-        'experiments.continual.lora_sdpo_train.worker_setup',
+    'actor_rollout_ref.model.external_lib': 'experiments.continual.lora_worker_patch',
 }
 
 
@@ -44,11 +43,19 @@ def a4_command(source, root, stage, model, manifest):
     from experiments.continual.a_group_four_stage_w0 import command
     original = command(source, root, stage, model, manifest['train'][stage], manifest['validation'][stage])
     original = replace(original, {
+        'ray_kwargs.ray_init.num_cpus': str(int(os.environ.get('SLURM_CPUS_PER_TASK', '24'))),
         'trainer.group_name': 'a4-science50-lora',
         'trainer.total_training_steps': str(STEPS[stage]),
+        'trainer.val_before_train': 'False',
+        'trainer.test_freq': '-1',
+        'trainer.save_freq': str(STEPS[stage]),
         '+trainer.warmup_checkpoint_steps': json.dumps([STEPS[stage]]),
         'trainer.max_actor_ckpt_to_keep': '1',
     })
+    if root.name == 'sdpo':
+        original = replace(original, {
+            'actor_rollout_ref.actor.ppo_micro_batch_size_per_gpu': '8',
+        })
     return lora_command(original)
 
 
@@ -86,6 +93,7 @@ def boundary(source, root, stage, current, manifest):
 
 def a4(source, study, mode):
     from experiments.continual.a_group_four_stage_w0 import calibrate
+    from experiments.continual.a_group_four_stage_restart import validate_weights
     manifest = json.loads((study / 'parent.json').read_text())
     root = study / mode
     root.mkdir(exist_ok=False)
@@ -93,22 +101,30 @@ def a4(source, study, mode):
     os.environ.update(WANDB_MODE='offline', WANDB_DIR=str(root / 'wandb'))
     base = Path(manifest['base_model'])
     if mode == 'shared':
-        current = base
-        for stage in ['math', 'science']:
-            current = train(source, root, stage, current, manifest)
-            boundary(source, root, stage, current, manifest)
+        current = train(source, root, 'math', base, manifest)
+        boundary(source, root, 'math', current, manifest)
     else:
-        shared = study / 'shared'
-        assert (shared / 'complete.json').is_file()
-        current = shared / 'hf_models/02-science-raw'
+        shared_math = Path(manifest.get('shared_math_model',
+                                        study / 'shared/hf_models/01-math-raw'))
+        if 'shared_math_model' not in manifest:
+            assert (study / 'shared/complete.json').is_file()
+        validate_weights(shared_math)
+        current = shared_math
         if mode == 'sdpo_svc':
-            target = root / 'hf_models/02-science-svc'
-            calibrate(base, shared / 'hf_models/01-math-raw', current, target, root, 'science')
+            target = root / 'hf_models/01-math-svc'
+            calibrate(base, base, current, target, root, 'math')
             current = target
-            boundary(source, root, 'science', current, manifest)
+        # The calibrated Math model must be tested before Science training.
+        # An unchanged raw Math model can reuse its completed test results.
+        math_marker = Path(manifest.get('reused_from_study', study)) / 'shared/math_complete.json'
+        if mode == 'sdpo' and math_marker.is_file():
+            marker = json.loads(math_marker.read_text())
+            assert Path(marker['model']).resolve() == shared_math.resolve()
+            assert Path(marker['metrics']).is_file()
+            write(root / 'math_complete.json', dict(marker, reused_from=str(math_marker)))
         else:
-            write(root / 'science_complete.json', json.loads((shared / 'science_complete.json').read_text()))
-        for stage in ['tool', 'code']:
+            boundary(source, root, 'math', current, manifest)
+        for stage in ['science', 'tool', 'code']:
             previous = current
             current = train(source, root, stage, current, manifest)
             if mode == 'sdpo_svc':
@@ -127,10 +143,10 @@ def sequence_commands(source, root):
         '--train-files', str(project / 'datasets/cl/math/DAPO-Math-17k/data/dapo-math-17k.parquet'),
         '--val-files', *[str(project / 'outputs/sdpo_cl_try/124450/eval_data' / (n + '.parquet'))
                          for n in ['aime24', 'aime25', 'math500']],
-        '--output-root', str(root), '--seed', '42', '--warmup', '10', '--steps', '93', '--dry-run']
+        '--output-root', str(root), '--seed', '42', '--warmup', '0', '--steps', '93', '--dry-run']
     payload = json.loads(subprocess.check_output(original, cwd=source, text=True))
     commands = payload['commands']
-    commands[0] = lora_command(commands[0])
+    commands[0] = replace(lora_command(commands[0]), {'trainer.save_freq': '93'})
     commands[1] = [sys.executable, '-m', 'experiments.continual.lora_export', '--base', str(model),
         '--checkpoint', str(root / 'checkpoints/math/global_step_93/actor'),
         '--target', str(root / 'hf_models/step_93')]
@@ -152,7 +168,7 @@ def preflight(source, study, mode):
     else:
         m = json.loads((study / 'parent.json').read_text())
         validate_model(Path(m['base_model']))
-        configs = {s: a4_command(source, study / 'audit', s, Path(m['base_model']), m) for s in STEPS}
+        configs = {s: a4_command(source, study / mode, s, Path(m['base_model']), m) for s in STEPS}
     audited = {}
     for stage, command in configs.items():
         os.environ.update(TASK=stage, EXPERIMENT='lora-preflight')
@@ -161,8 +177,19 @@ def preflight(source, study, mode):
         assert model['lora_rank'] == 64 and model['lora_alpha'] == 128
         assert model['enable_gradient_checkpointing'] is False
         assert c['actor_rollout_ref']['actor']['self_distillation']['teacher_update_rate'] == 0.05
-        assert c['actor_rollout_ref']['actor']['ppo_micro_batch_size_per_gpu'] == 1
+        assert c['actor_rollout_ref']['actor']['ppo_micro_batch_size_per_gpu'] == (8 if mode == 'sdpo' else 1)
         assert c['trainer']['total_training_steps'] == (93 if mode == 'sequence' else STEPS[stage])
+        if mode == 'sequence':
+            assert c['actor_rollout_ref']['actor']['optim']['lr_warmup_steps'] == 0
+            assert c['trainer']['val_before_train'] is False
+            assert c['trainer']['test_freq'] == -1
+            assert c['trainer']['save_freq'] == 93
+            assert c['trainer']['warmup_checkpoint_steps'] == [93]
+        if mode != 'sequence':
+            assert c['trainer']['val_before_train'] is False
+            assert c['trainer']['test_freq'] == -1
+            assert c['trainer']['save_freq'] == STEPS[stage]
+            assert c['trainer']['warmup_checkpoint_steps'] == [STEPS[stage]]
         for kind in ['train', 'val']:
             validate_group(stage + ' ' + kind, [Path(p) for p in c['data'][kind + '_files']])
         audited[stage] = dict(command=command, config=c)

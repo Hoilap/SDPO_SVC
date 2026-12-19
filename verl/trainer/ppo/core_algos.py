@@ -1099,9 +1099,22 @@ def compute_self_distillation_loss(
     self_distillation_mask: Optional[torch.Tensor] = None,
     loss_agg_mode: str = "token-mean",
     rollout_is_weights: Optional[torch.Tensor] = None,
+    self_distillation_sample_weights: Optional[torch.Tensor] = None,
+    negative_teacher_all_log_probs: Optional[torch.Tensor] = None,
+    negative_teacher_topk_log_probs: Optional[torch.Tensor] = None,
+    batch_num_tokens: Optional[torch.Tensor] = None,
+    dp_size: int = 1,
 ) -> tuple[torch.Tensor, dict[str, Any]]:
 
     metrics = {}
+
+    gradient_mode = getattr(self_distillation_config, "gradient_mode", "direct")
+    negative_hint = getattr(self_distillation_config, "negative_hint", False)
+    reward_reduction = getattr(self_distillation_config, "sequence_reward_reduction", "mean")
+    if gradient_mode not in {"direct", "token_pg", "sequence_pg"}:
+        raise ValueError(f"Invalid self-distillation gradient_mode: {gradient_mode}")
+    if reward_reduction not in {"mean", "sum"}:
+        raise ValueError(f"Invalid sequence_reward_reduction: {reward_reduction}")
 
     loss_mask = response_mask
     if self_distillation_mask is not None:
@@ -1132,49 +1145,87 @@ def compute_self_distillation_loss(
                 logZ = torch.logsumexp(logp, dim=-1, keepdim=True)
                 return logp - logZ
 
+            prepare_log_probs = add_tail if self_distillation_config.distillation_add_tail else renorm_topk_log_probs
             student_distill_log_probs = student_topk_log_probs
             teacher_distill_log_probs = teacher_topk_log_probs
-            if self_distillation_config.distillation_add_tail:
-                student_distill_log_probs = add_tail(student_distill_log_probs)
-                teacher_distill_log_probs = add_tail(teacher_distill_log_probs)
-            else:
-                student_distill_log_probs = renorm_topk_log_probs(student_distill_log_probs)
-                teacher_distill_log_probs = renorm_topk_log_probs(teacher_distill_log_probs)
+            negative_distill_log_probs = negative_teacher_topk_log_probs
         else:
             if student_all_log_probs is None or teacher_all_log_probs is None:
                 raise ValueError("full_logit_distillation requires student_all_log_probs and teacher_all_log_probs.")
             student_distill_log_probs = student_all_log_probs
             teacher_distill_log_probs = teacher_all_log_probs
+            negative_distill_log_probs = negative_teacher_all_log_probs
 
-        if self_distillation_config.alpha == 0.0:
-            kl_loss = F.kl_div(
-                student_distill_log_probs, teacher_distill_log_probs, reduction="none", log_target=True
-            )
-        elif self_distillation_config.alpha == 1.0:
-            kl_loss = F.kl_div(
-                teacher_distill_log_probs, student_distill_log_probs, reduction="none", log_target=True
-            )
+        def divergence(student, teacher):
+            if use_topk:
+                student = prepare_log_probs(student)
+                teacher = prepare_log_probs(teacher)
+            alpha = self_distillation_config.alpha
+            if alpha == 0.0:
+                per_vocab_loss = F.kl_div(student, teacher, reduction="none", log_target=True)
+            elif alpha == 1.0:
+                per_vocab_loss = F.kl_div(teacher, student, reduction="none", log_target=True)
+            else:
+                alpha = torch.as_tensor(alpha, dtype=student.dtype, device=student.device)
+                mixture = torch.logsumexp(
+                    torch.stack([student + torch.log(1 - alpha), teacher + torch.log(alpha)]), dim=0
+                )
+                kl_teacher = F.kl_div(mixture, teacher, reduction="none", log_target=True)
+                kl_student = F.kl_div(mixture, student, reduction="none", log_target=True)
+                per_vocab_loss = torch.lerp(kl_student, kl_teacher, alpha)
+            return per_vocab_loss.sum(-1)
+
+        if negative_hint:
+            if negative_distill_log_probs is None:
+                raise ValueError("Negative-hint SDPO requires negative teacher log probabilities.")
+            student = student_distill_log_probs.float()
+            positive_jsd = divergence(student, teacher_distill_log_probs.detach().float())
+            negative_jsd = divergence(student, negative_distill_log_probs.detach().float())
+            per_token_loss = positive_jsd - negative_jsd
+            valid_count = loss_mask.sum().clamp_min(1)
+            metrics["self_distillation/positive_hint_jsd"] = (
+                (positive_jsd.detach() * loss_mask).sum() / valid_count
+            ).item()
+            metrics["self_distillation/negative_hint_jsd"] = (
+                (negative_jsd.detach() * loss_mask).sum() / valid_count
+            ).item()
         else:
-            # Compute the log of the mixture distribution
-            # log(a + b) = log(exp(log(a)) + exp(log(b))) -> for mixture
-            alpha = torch.tensor(
-                self_distillation_config.alpha,
-                dtype=student_distill_log_probs.dtype,
-                device=student_distill_log_probs.device,
-            )
-            mixture_log_probs = torch.logsumexp(
-                torch.stack([student_distill_log_probs + torch.log(1 - alpha), teacher_distill_log_probs + torch.log(alpha)]),
-                dim=0,
-            )
-            kl_teacher = F.kl_div(mixture_log_probs, teacher_distill_log_probs, reduction="none", log_target=True)
-            kl_student = F.kl_div(mixture_log_probs, student_distill_log_probs, reduction="none", log_target=True)
-            kl_loss = torch.lerp(kl_student, kl_teacher, alpha)  # Compute the Generalized Jensen-Shannon Divergence
-
-        per_token_loss = kl_loss.sum(-1)
+            per_token_loss = divergence(student_distill_log_probs, teacher_distill_log_probs)
+            token_reward = -per_token_loss.detach()
     else:
         assert self_distillation_config.alpha == 1.0, "Only reverse KL is supported for non-full-logit distillation"
         log_ratio = student_log_probs - teacher_log_probs
         per_token_loss = log_ratio.detach() * student_log_probs
+        token_reward = -log_ratio.detach()
+
+    if gradient_mode != "direct":
+        # Pool before applying importance weights. Padded/masked tokens must
+        # contribute neither rewards nor score-function gradients.
+        if gradient_mode == "sequence_pg":
+            counts = loss_mask.sum(-1, keepdim=True)
+            sequence_reward = verl_F.masked_sum(token_reward, loss_mask, axis=-1).unsqueeze(-1)
+            if reward_reduction == "mean":
+                sequence_reward = sequence_reward / counts.clamp(min=1)
+            token_reward = sequence_reward.expand_as(student_log_probs)
+        token_reward = token_reward.detach()
+        per_token_loss = -token_reward * student_log_probs
+        valid_count = loss_mask.sum().clamp(min=1)
+        metrics["self_distillation/pg_reward_mean"] = (
+            (token_reward * loss_mask).sum() / valid_count
+        ).detach().item()
+        metrics["self_distillation/pg_reward_rms"] = (
+            (token_reward.square() * loss_mask).sum() / valid_count
+        ).sqrt().detach().item()
+
+    if self_distillation_sample_weights is not None:
+        weights = self_distillation_sample_weights.detach().to(per_token_loss)
+        if weights.shape != (per_token_loss.shape[0],):
+            raise ValueError("self_distillation_sample_weights must have shape (batch,)")
+        if not torch.isfinite(weights).all() or (weights < 0).any():
+            raise ValueError("SDPO sample weights must be finite and nonnegative")
+        # Weights belong in the numerator, not the loss mask: including them in
+        # the denominator would cancel the gate at microbatch_size=1.
+        per_token_loss = per_token_loss * weights.unsqueeze(-1)
 
     is_clip = self_distillation_config.is_clip
     if is_clip is not None:
@@ -1188,13 +1239,17 @@ def compute_self_distillation_loss(
 
     # Apply rollout correction weights if provided
     if rollout_is_weights is not None:
-        per_token_loss = per_token_loss * rollout_is_weights
+        per_token_loss = per_token_loss * rollout_is_weights.detach()
 
+    if batch_num_tokens is None:
+        batch_num_tokens = loss_mask.sum()
     loss = agg_loss(
         loss_mat=per_token_loss,
         loss_mask=loss_mask,
-        loss_agg_mode=loss_agg_mode,
-        batch_num_tokens=loss_mask.sum().clamp(min=1.0),
+        loss_agg_mode="token-mean" if negative_hint else loss_agg_mode,
+        dp_size=dp_size,
+        batch_num_tokens=batch_num_tokens.clamp_min(1),
+        global_batch_size=(loss_mask.sum(-1) > 0).sum().clamp(min=1),
     )
     return loss, metrics
 

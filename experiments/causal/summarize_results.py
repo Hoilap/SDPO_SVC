@@ -17,6 +17,8 @@ def load_scores(root: Path) -> list[dict]:
     rows = []
     for path in sorted(root.glob("*/*.metrics.json")):
         arm = path.parent.name
+        if root.name == "after_science" and arm.startswith("tail-seed1-") and arm.endswith("-Science"):
+            arm = arm.removeprefix("tail-seed1-").removesuffix("-Science")
         payload = json.loads(path.read_text())
         for key, value in payload.get("metrics", {}).items():
             match = PRIMARY_SCORE.match(key)

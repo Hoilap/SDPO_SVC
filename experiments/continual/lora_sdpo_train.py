@@ -68,14 +68,10 @@ def install():
 
     fsdp_workers.ActorRolloutRefWorker._build_model_optimizer = build
     DataParallelPPOActor._update_teacher = update
-    # Ray workers import their class in a fresh interpreter; patch installation
-    # is also supplied through the Ray runtime_env worker_process_setup_hook.
-
-
-def worker_setup():
-    install()
+    # Each worker installs these patches through model.external_lib in init_model,
+    # after Ray has assigned CUDA_VISIBLE_DEVICES. A process setup hook runs too
+    # early: importing fsdp_workers there can initialize CUDA before assignment.
 
 
 if __name__ == '__main__':
-    install()
     runpy.run_module('experiments.continual.warmup_ab_train', run_name='__main__')

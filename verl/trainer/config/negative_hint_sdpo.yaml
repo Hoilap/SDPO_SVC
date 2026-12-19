@@ -1,0 +1,24 @@
+defaults:
+  - sdpo
+  - _self_
+
+data:
+  seed: 42
+  max_response_length: 2048
+
+actor_rollout_ref:
+  actor:
+    fsdp_config:
+      model_dtype: fp32
+    self_distillation:
+      negative_hint: true
+      gradient_mode: direct
+      success_reward_threshold: 1.0
+      include_environment_feedback: false
+      remove_thinking_from_demonstration: false
+  model:
+    lora_rank: 0
+  rollout:
+    n: 4
+    temperature: 1.0
+    top_p: 1.0

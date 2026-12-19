@@ -97,15 +97,19 @@ fi
 # compatible alias for callers that predate full.sh.
 CONTINUAL_METHOD="${CONTINUAL_METHOD:-sdpo_svc}"
 case "$CONTINUAL_METHOD" in
-    grpo|sdpo_svc|rlcsd) ;;
-    *) echo "Unknown CONTINUAL_METHOD=$CONTINUAL_METHOD (expected grpo, sdpo_svc or rlcsd)" >&2; exit 2 ;;
+    grpo|sdpo|sdpo_svc|rlcsd|negative_hint_sdpo) ;;
+    *) echo "Unknown CONTINUAL_METHOD=$CONTINUAL_METHOD (expected grpo, sdpo, sdpo_svc, rlcsd or negative_hint_sdpo)" >&2; exit 2 ;;
 esac
 if [[ "$CONTINUAL_METHOD" == rlcsd ]]; then
     CONFIG_NAME="${CONFIG_NAME:-rlcsd}"
     OUTPUT_ROOT="${OUTPUT_ROOT:-$PROJECT_ROOT/outputs/rlcsd_cl_lr1e6/${SLURM_JOB_ID:-preflight}}"
     LEARNING_RATE="${LEARNING_RATE:-1e-6}"
     LR_WARMUP_STEPS="${LR_WARMUP_STEPS:-0}"
-    VAL_ROLLOUT_BATCH_SIZE="${VAL_ROLLOUT_BATCH_SIZE:-8}"
+elif [[ "$CONTINUAL_METHOD" == negative_hint_sdpo ]]; then
+    CONFIG_NAME="${CONFIG_NAME:-negative_hint_sdpo}"
+    OUTPUT_ROOT="${OUTPUT_ROOT:-$PROJECT_ROOT/outputs/negative_hint_sdpo/${SLURM_JOB_ID:-preflight}}"
+    LEARNING_RATE="${LEARNING_RATE:-1e-6}"
+    LR_WARMUP_STEPS="${LR_WARMUP_STEPS:-0}"
 fi
 
 RUN_PROFILE="${RUN_PROFILE:-full}"
@@ -119,7 +123,11 @@ case "$RUN_PROFILE" in
             OUTPUT_ROOT="${OUTPUT_ROOT:-$PROJECT_ROOT/outputs/grpo_cl_try/${SLURM_JOB_ID:-manual}}"
         else
             CONFIG_NAME="${CONFIG_NAME:-sdpo}"
-            OUTPUT_ROOT="${OUTPUT_ROOT:-$PROJECT_ROOT/outputs/sdpo_svc_cl_try/${SLURM_JOB_ID:-manual}}"
+            if [[ "$CONTINUAL_METHOD" == sdpo ]]; then
+                OUTPUT_ROOT="${OUTPUT_ROOT:-$PROJECT_ROOT/outputs/sdpo_cl_try/${SLURM_JOB_ID:-manual}}"
+            else
+                OUTPUT_ROOT="${OUTPUT_ROOT:-$PROJECT_ROOT/outputs/sdpo_svc_cl_try/${SLURM_JOB_ID:-manual}}"
+            fi
         fi
         TRAIN_SAMPLE_LIMIT="${TRAIN_SAMPLE_LIMIT:-3000}"
         PPO_MICRO_BATCH_SIZE_PER_GPU="${PPO_MICRO_BATCH_SIZE_PER_GPU:-1}"
@@ -161,13 +169,7 @@ ROLLOUT_TENSOR_PARALLEL_SIZE="${ROLLOUT_TENSOR_PARALLEL_SIZE:-2}"
 PPO_MINI_BATCH_SIZE="${PPO_MINI_BATCH_SIZE:-32}"
 PPO_MICRO_BATCH_SIZE_PER_GPU="${PPO_MICRO_BATCH_SIZE_PER_GPU:-1}"
 VAL_BATCH_SIZE="${VAL_BATCH_SIZE:-8}"
-VAL_ROLLOUT_BATCH_SIZE="${VAL_ROLLOUT_BATCH_SIZE:-16}"
-# Bound code scoring fan-out for both training and validation.
-if [[ "$CONTINUAL_METHOD" == rlcsd ]]; then
-    export CODE_REWARD_MAX_CONCURRENCY="${CODE_REWARD_MAX_CONCURRENCY:-2}"
-else
-    export CODE_REWARD_MAX_CONCURRENCY=8
-fi
+VAL_ROLLOUT_BATCH_SIZE="${VAL_ROLLOUT_BATCH_SIZE:-8}"
 # Reward-manager response dumps are extremely verbose because this limit is
 # applied independently to every validation batch. Keep them disabled; use
 # W&B generation logging or validation_data_dir for intentional sample dumps.
@@ -204,32 +206,64 @@ fi
 # reserves one more. Advertising fewer CPUs leaves the STRICT_PACK placement
 # group permanently infeasible even when every GPU is idle.
 MIN_RAY_NUM_CPUS=$((3 * N_GPUS_PER_NODE + 1))
-if [[ "$CONTINUAL_METHOD" == rlcsd ]]; then
-    ASYNC_REWARD="${ASYNC_REWARD:-true}"
-    ASYNC_REWARD_WORKERS="${ASYNC_REWARD_WORKERS:-2}"
-    if [[ "$ASYNC_REWARD" == true ]]; then
-        MIN_RAY_NUM_CPUS=$((MIN_RAY_NUM_CPUS + ASYNC_REWARD_WORKERS))
-    fi
-    RAY_NUM_CPUS="${RAY_NUM_CPUS:-${SLURM_CPUS_PER_TASK:-24}}"
+# The batch-script allocation is 24 CPUs when no Slurm environment is present.
+# GPU placement reservations do not cover standalone asynchronous reward tasks.
+ALLOCATED_CPUS="${SLURM_CPUS_PER_TASK:-24}"
+ASYNC_REWARD="${ASYNC_REWARD:-true}"
+ASYNC_REWARD_WORKERS="${ASYNC_REWARD_WORKERS:-2}"
+if [[ ! "$ALLOCATED_CPUS" =~ ^[1-9][0-9]*$ || ! "$ASYNC_REWARD_WORKERS" =~ ^[1-9][0-9]*$ ]]; then
+    echo "SLURM_CPUS_PER_TASK and ASYNC_REWARD_WORKERS must be positive integers" >&2
+    exit 2
 fi
-RAY_NUM_CPUS="${RAY_NUM_CPUS:-$MIN_RAY_NUM_CPUS}"
+if [[ "$ASYNC_REWARD" != true && "$ASYNC_REWARD" != false ]]; then
+    echo "ASYNC_REWARD must be true or false" >&2
+    exit 2
+fi
+REQUIRED_RAY_CPUS=$MIN_RAY_NUM_CPUS
+if [[ "$ASYNC_REWARD" == true ]]; then
+    REQUIRED_RAY_CPUS=$((MIN_RAY_NUM_CPUS + ASYNC_REWARD_WORKERS))
+fi
+RAY_NUM_CPUS="${RAY_NUM_CPUS:-$ALLOCATED_CPUS}"
 if [[ ! "$RAY_NUM_CPUS" =~ ^[1-9][0-9]*$ ]]; then
     echo "RAY_NUM_CPUS must be a positive integer" >&2
     exit 2
 fi
-if (( RAY_NUM_CPUS < MIN_RAY_NUM_CPUS )); then
-    echo "RAY_NUM_CPUS=$RAY_NUM_CPUS is insufficient for $N_GPUS_PER_NODE GPU(s); need at least $MIN_RAY_NUM_CPUS (including any async reward workers)" >&2
+if (( RAY_NUM_CPUS < REQUIRED_RAY_CPUS )); then
+    echo "RAY_NUM_CPUS=$RAY_NUM_CPUS is insufficient; need at least $REQUIRED_RAY_CPUS ($MIN_RAY_NUM_CPUS for training plus asynchronous reward controllers)" >&2
+    exit 2
+fi
+if (( RAY_NUM_CPUS > ALLOCATED_CPUS )); then
+    echo "RAY_NUM_CPUS=$RAY_NUM_CPUS exceeds the $ALLOCATED_CPUS allocated CPUs" >&2
+    exit 2
+fi
+# Keep CPU test children plus GPU native threads within the actual allocation.
+# Leave two CPUs for Ray, tokenization and controller overhead. A controller's
+# Ray reservation does not limit subprocesses, so this is a separate budget.
+# Asynchronous scorers limit native thread pools to one thread per child.
+reward_workers=1
+if [[ "$ASYNC_REWARD" == true ]]; then
+    reward_workers=$ASYNC_REWARD_WORKERS
+fi
+reward_cpu_budget=$ALLOCATED_CPUS
+if [[ "$ASYNC_REWARD" == true ]]; then
+    reward_cpu_budget=$((ALLOCATED_CPUS - N_GPUS_PER_NODE * TRAIN_NATIVE_THREADS - 2))
+fi
+default_test_concurrency=$((reward_cpu_budget / reward_workers))
+if (( default_test_concurrency > 6 )); then
+    default_test_concurrency=6
+fi
+CODE_REWARD_MAX_CONCURRENCY="${CODE_REWARD_MAX_CONCURRENCY:-$default_test_concurrency}"
+if [[ ! "$CODE_REWARD_MAX_CONCURRENCY" =~ ^[1-9][0-9]*$ ]]; then
+    echo "CODE_REWARD_MAX_CONCURRENCY must be positive; increase allocated CPUs or reduce reward workers/native threads" >&2
+    exit 2
+fi
+if (( reward_workers * CODE_REWARD_MAX_CONCURRENCY > reward_cpu_budget )); then
+    echo "Code reward subprocess budget exceeds available CPUs: $reward_workers workers x $CODE_REWARD_MAX_CONCURRENCY tests, budget=$reward_cpu_budget" >&2
     exit 2
 fi
 NNODES=1
-TEST_FREQ="${TEST_FREQ:-100}"
-if [[ "$CONTINUAL_METHOD" == grpo && "$RUN_PROFILE" == try ]]; then
-    # A try stage has fewer than 100 optimizer steps today, but keep this
-    # explicit so validation cannot move ahead of the final checkpoint if the
-    # data cap or batch size changes later. The trainer always validates on the
-    # last step after synchronously saving it.
-    TEST_FREQ=1000000000
-fi
+TEST_FREQ="${TEST_FREQ:-23}"
+
 DISTILLATION_TOPK="${DISTILLATION_TOPK:-100}"
 DISTILLATION_ALPHA="${DISTILLATION_ALPHA:-0.5}"
 TEACHER_UPDATE_RATE="${TEACHER_UPDATE_RATE:-0.05}"
@@ -593,6 +627,7 @@ echo "Output root:       $OUTPUT_ROOT"
 echo "Actor batch:       global=$TRAIN_BATCH_SIZE mini=$PPO_MINI_BATCH_SIZE micro-per-gpu=$PPO_MICRO_BATCH_SIZE_PER_GPU"
 echo "Rollout:           n=$ROLLOUT_BATCH_SIZE tp=$ROLLOUT_TENSOR_PARALLEL_SIZE"
 echo "Ray CPU/threading:  cpus=$RAY_NUM_CPUS native-threads=$TRAIN_NATIVE_THREADS"
+echo "CPU reward:         async=$ASYNC_REWARD workers=$reward_workers tests-per-worker=$CODE_REWARD_MAX_CONCURRENCY allocated-cpus=$ALLOCATED_CPUS"
 if [[ "$CONTINUAL_METHOD" == sdpo_svc ]]; then
     echo "SVC:               rank=$SVC_RANK alpha=$SVC_ALPHA strength=$SVC_STRENGTH devices=${SVC_DEVICES:-$SVC_DEVICE}"
 fi
@@ -611,44 +646,27 @@ for ((task_index = START_TASK; task_index <= END_TASK; task_index++)); do
     fi
     task_number="$(printf '%02d' "$((task_index + 1))")"
     task_steps="$TOTAL_TRAINING_STEPS"
+    if [[ "$task_steps" == null && ( "$CONTINUAL_METHOD" == rlcsd || "$CONTINUAL_METHOD" == negative_hint_sdpo ) ]]; then
+        stage_steps=(50 50 50 20)
+        task_steps="${stage_steps[$task_index]}"
+    fi
     if [[ "$CONTINUAL_METHOD" == grpo ]]; then
         experiment_name="GRPO-CL-${task_number}-${dataset_name}"
+    elif [[ "$CONTINUAL_METHOD" == sdpo ]]; then
+        experiment_name="SDPO-CL-${task_number}-${dataset_name}"
     elif [[ "$CONTINUAL_METHOD" == rlcsd ]]; then
         experiment_name="RLCSD-CL-${task_number}-${dataset_name}"
-        if [[ "$task_steps" == null ]]; then
-            rlcsd_stage_steps=(50 50 50 20)
-            task_steps="${rlcsd_stage_steps[$task_index]}"
-        fi
+    elif [[ "$CONTINUAL_METHOD" == negative_hint_sdpo ]]; then
+        experiment_name="Negative-Hint-SDPO-CL-${task_number}-${dataset_name}"
     else
         experiment_name="SDPO-SVC-CL-${task_number}-${dataset_name}"
     fi
     task_checkpoint_dir="$CHECKPOINT_ROOT/$experiment_name"
-    task_eval_dir="$EVAL_RESULT_ROOT/$experiment_name"
+    task_eval_dir="$EVAL_RESULT_ROOT/valid/$experiment_name"
     # Keep aggregate validation metrics without writing full sample dumps.
     validation_dump_generations=False
     raw_hf_dir="$HF_ROOT/${task_number}-${dataset_name}-raw"
     calibrated_hf_dir="$HF_ROOT/${task_number}-${dataset_name}-svc"
-    if [[ "$CONTINUAL_METHOD" == rlcsd ]]; then
-        task_eval_dir="$EVAL_RESULT_ROOT/valid/$experiment_name"
-        method_overrides=(
-            "trainer.group_name=RLCSD-CL"
-            "trainer.save_freq=-1"
-            "+trainer.final_hf_model_dir=$raw_hf_dir"
-            "actor_rollout_ref.actor.checkpoint.save_contents=['hf_model']"
-            "reward_model.launch_reward_fn_async=$ASYNC_REWARD"
-            "reward_model.async_reward_num_workers=$ASYNC_REWARD_WORKERS"
-        )
-        if [[ "$dataset_name" == science ]] && (( task_steps >= 10 )); then
-            method_overrides+=("+trainer.hf_checkpoint_steps=[10]")
-        fi
-    else
-        method_overrides=(
-            "trainer.group_name=SDPO-SVC-CL"
-            "trainer.save_freq=1000000000"
-            "actor_rollout_ref.actor.checkpoint.save_contents=['model','extra']"
-            "algorithm.rollout_correction.rollout_is=token"
-        )
-    fi
 
     # Same-distribution held-out tests and external benchmarks are cumulative,
     # providing a task-by-task forgetting matrix in W&B.
@@ -712,7 +730,7 @@ for ((task_index = START_TASK; task_index <= END_TASK; task_index++)); do
         python3 "$PROJECT_ROOT/data/preflight_rl_dataset.py" \
             --name "$experiment_name validation" "${VAL_FILES[@]}"
     fi
-    if [[ "$PREFLIGHT_ONLY" == true && "$CONTINUAL_METHOD" != rlcsd ]]; then
+    if [[ "$PREFLIGHT_ONLY" == true && "$CONTINUAL_METHOD" != rlcsd && "$CONTINUAL_METHOD" != negative_hint_sdpo ]]; then
         continue
     fi
 
@@ -720,8 +738,13 @@ for ((task_index = START_TASK; task_index <= END_TASK; task_index++)); do
         python3 -m verl.trainer.main_ppo
         --config-name "$CONFIG_NAME"
         "ray_kwargs.ray_init.num_cpus=$RAY_NUM_CPUS"
+        "reward_model.launch_reward_fn_async=$ASYNC_REWARD"
+        "reward_model.async_reward_num_workers=$ASYNC_REWARD_WORKERS"
         "data.train_files=$train_files_override"
         "data.val_files=$val_files_override"
+        "data.training_val_fraction=0.1"
+        "data.training_val_seed=42"
+        "data.val_max_samples=-1"
         "data.train_batch_size=$TRAIN_BATCH_SIZE"
         "data.train_max_samples=$train_max_samples"
         "data.shuffle=$train_shuffle"
@@ -737,6 +760,7 @@ for ((task_index = START_TASK; task_index <= END_TASK; task_index++)); do
         "actor_rollout_ref.rollout.val_kwargs.n=$VAL_ROLLOUT_BATCH_SIZE"
         "actor_rollout_ref.rollout.agent.num_workers=$AGENT_LOOP_WORKERS"
         "trainer.project_name=$WANDB_PROJECT"
+        "trainer.group_name=${experiment_name%-${task_number}-${dataset_name}}"
         "trainer.experiment_name=$experiment_name"
         "trainer.logger=['console','wandb']"
         "trainer.default_local_dir=$task_checkpoint_dir"
@@ -747,16 +771,25 @@ for ((task_index = START_TASK; task_index <= END_TASK; task_index++)); do
         "trainer.val_reward_num_examine=$VAL_REWARD_NUM_EXAMINE"
         "trainer.validation_data_dir=$task_eval_dir"
         "trainer.validation_dump_generations=$validation_dump_generations"
+        "trainer.save_freq=-1"
+        "+trainer.final_hf_model_dir=$raw_hf_dir"
         "trainer.max_actor_ckpt_to_keep=1"
         "trainer.test_freq=$TEST_FREQ"
         "trainer.n_gpus_per_node=$N_GPUS_PER_NODE"
         "trainer.nnodes=$NNODES"
+        "actor_rollout_ref.actor.checkpoint.save_contents=['hf_model']"
         "actor_rollout_ref.actor.checkpoint.async_save=False"
         "actor_rollout_ref.actor.checkpoint.load_contents=['model','extra']"
         "custom_reward_function.path=$PROJECT_ROOT/verl/utils/reward_score/feedback/__init__.py"
-        "${method_overrides[@]}"
     )
-    if [[ "$CONTINUAL_METHOD" == sdpo_svc ]]; then
+    if [[ "$CONTINUAL_METHOD" != rlcsd ]]; then
+        train_cmd+=("algorithm.rollout_correction.rollout_is=token")
+    fi
+    if [[ "$dataset_name" == science && ( "$CONTINUAL_METHOD" == rlcsd || "$CONTINUAL_METHOD" == negative_hint_sdpo ) ]] &&
+        (( task_steps >= 10 )); then
+        train_cmd+=("+trainer.hf_checkpoint_steps=[10]")
+    fi
+    if [[ "$CONTINUAL_METHOD" == sdpo_svc || "$CONTINUAL_METHOD" == sdpo || "$CONTINUAL_METHOD" == negative_hint_sdpo ]]; then
         train_cmd+=(
             "actor_rollout_ref.actor.self_distillation.teacher_path=$CURRENT_MODEL"
             "actor_rollout_ref.actor.self_distillation.teacher_init_alpha=1.0"
@@ -766,7 +799,7 @@ for ((task_index = START_TASK; task_index <= END_TASK; task_index++)); do
             "actor_rollout_ref.actor.self_distillation.dont_reprompt_on_self_success=True"
         )
     fi
-    if [[ "$CONTINUAL_METHOD" == rlcsd && "$DRY_RUN" != true ]]; then
+    if [[ ( "$CONTINUAL_METHOD" == rlcsd || "$CONTINUAL_METHOD" == negative_hint_sdpo ) && "$DRY_RUN" != true ]]; then
         audit_dir="$OUTPUT_ROOT/audit/$experiment_name"
         mkdir -p "$audit_dir"
         printf '%q ' "${train_cmd[@]}" > "$audit_dir/train_command.sh"
@@ -784,28 +817,11 @@ for ((task_index = START_TASK; task_index <= END_TASK; task_index++)); do
         export MKL_NUM_THREADS="$TRAIN_NATIVE_THREADS"
         export OPENBLAS_NUM_THREADS="$TRAIN_NATIVE_THREADS"
         export NUMEXPR_NUM_THREADS="$TRAIN_NATIVE_THREADS"
+        export CODE_REWARD_MAX_CONCURRENCY
         run_command "${train_cmd[@]}"
     )
 
-    if [[ "$CONTINUAL_METHOD" == rlcsd ]]; then
-        echo "[$task_number/${#CL_TRAIN_DATASETS[@]}] Final Hugging Face model exported to $raw_hf_dir"
-    else
-        if [[ "$DRY_RUN" == true ]]; then
-            actor_checkpoint="$task_checkpoint_dir/<latest-global-step>/actor"
-        else
-            actor_checkpoint="$(find_latest_actor_checkpoint "$task_checkpoint_dir")"
-            if [[ -z "$actor_checkpoint" ]]; then
-                echo "No actor checkpoint found under $task_checkpoint_dir" >&2
-                exit 1
-            fi
-        fi
-
-        echo "[$task_number/${#CL_TRAIN_DATASETS[@]}] Exporting FSDP checkpoint to Hugging Face format"
-        run_command python3 -m verl.model_merger merge \
-            --backend fsdp \
-            --local_dir "$actor_checkpoint" \
-            --target_dir "$raw_hf_dir"
-    fi
+    echo "[$task_number/${#CL_TRAIN_DATASETS[@]}] Final Hugging Face model exported to $raw_hf_dir"
 
     if [[ "$CONTINUAL_METHOD" == sdpo_svc ]]; then
         echo "[$task_number/${#CL_TRAIN_DATASETS[@]}] Applying task-boundary SVC"
@@ -826,15 +842,16 @@ for ((task_index = START_TASK; task_index <= END_TASK; task_index++)); do
     else
         CURRENT_MODEL="$raw_hf_dir"
     fi
-    if [[ "$CONTINUAL_METHOD" == rlcsd ]]; then
-        eval_args=(--response-length 8192)
+    eval_args=()
+    if [[ "$CONTINUAL_METHOD" == rlcsd || "$CONTINUAL_METHOD" == negative_hint_sdpo ]]; then
+        eval_args+=(--response-length 8192)
         if [[ "$dataset_name" == code ]]; then
             eval_args+=(--validation-reward-workers 8)
         fi
-        run_command python3 "$PROJECT_ROOT/experiments/continual/evaluate_stage.py" \
-            --model "$CURRENT_MODEL" --name "$experiment_name" \
-            --output-root "$EVAL_RESULT_ROOT/test" --val-files "${VAL_FILES[@]}" "${eval_args[@]}"
     fi
+    run_command python3 "$PROJECT_ROOT/experiments/continual/evaluate_stage.py" \
+        --model "$CURRENT_MODEL" --name "$experiment_name" \
+        --output-root "$EVAL_RESULT_ROOT/test" --val-files "${VAL_FILES[@]}" "${eval_args[@]}"
     echo "[$task_number/${#CL_TRAIN_DATASETS[@]}] Boundary complete: $CURRENT_MODEL"
 done
 

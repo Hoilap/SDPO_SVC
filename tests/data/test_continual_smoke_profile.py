@@ -42,6 +42,32 @@ class SmokeProfileTest(unittest.TestCase):
                 if line.startswith(f"DRY-RUN: python3 -m {module} ")
             ]
 
+    def test_plain_sdpo_try_has_same_cap_and_no_svc(self):
+        runner = ROOT / "experiments/continual/sdpo_try.sh"
+        commands = self.commands(runner=runner)
+        self.assertEqual(len(commands), 4)
+        for command in commands:
+            for value in ("sdpo", "data.train_max_samples=3000", "data.shuffle=false",
+                          "trainer.total_epochs=1", "data.train_batch_size=32",
+                          "actor_rollout_ref.rollout.n=4",
+                          "reward_model.launch_reward_fn_async=true",
+                          "actor_rollout_ref.actor.self_distillation.alpha=0.5"):
+                self.assertIn(value, command)
+            self.assertTrue(any("trainer.experiment_name=SDPO-CL-" in x for x in command))
+        self.assertEqual(self.commands(module="verl.model_merger.svc", runner=runner), [])
+
+    def test_stage_test_is_separate_and_uses_boundary_model(self):
+        runner = ROOT / "experiments/continual/sdpo_try.sh"
+        # Inspect script separately: test uses the cumulative VAL_FILES and
+        # exported boundary model, while training keeps the fixed 10% subset.
+        source = RUNNER.read_text()
+        self.assertIn('--model "$CURRENT_MODEL"', source)
+        self.assertIn('--output-root "$EVAL_RESULT_ROOT/test"', source)
+        for command in self.commands(runner=runner):
+            self.assertIn("data.training_val_fraction=0.1", command)
+            self.assertIn("data.training_val_seed=42", command)
+            self.assertIn("actor_rollout_ref.rollout.val_kwargs.n=8", command)
+
     def test_four_gpu_svc_overrides_single_device(self):
         devices = "cuda:0,cuda:1,cuda:2,cuda:3"
         commands = self.commands(module="verl.model_merger.svc", RUN_PROFILE="smoke", SVC_DEVICES=devices)
@@ -58,7 +84,9 @@ class SmokeProfileTest(unittest.TestCase):
         self.assertEqual(len(commands), 4)
         self.assertIn("#SBATCH --cpus-per-task=24", RUNNER.read_text())
         for command in commands:
-            self.assertIn("ray_kwargs.ray_init.num_cpus=13", command)
+            self.assertIn("ray_kwargs.ray_init.num_cpus=24", command)
+            self.assertIn("reward_model.launch_reward_fn_async=true", command)
+            self.assertIn("reward_model.async_reward_num_workers=2", command)
             for value in (
                 "sdpo_smoke",
                 "data.train_batch_size=8",
@@ -79,12 +107,33 @@ class SmokeProfileTest(unittest.TestCase):
     def test_ray_cpu_count_rejects_infeasible_placement_group(self):
         with self.assertRaises(subprocess.CalledProcessError) as raised:
             self.commands(RUN_PROFILE="smoke", RAY_NUM_CPUS="12")
-        self.assertIn("need at least 13", raised.exception.stderr)
+        self.assertIn("need at least 15", raised.exception.stderr)
+
+    def test_async_reward_rejects_no_free_ray_cpu(self):
+        with self.assertRaises(subprocess.CalledProcessError) as raised:
+            self.commands(RAY_NUM_CPUS="13")
+        self.assertIn("need at least 15", raised.exception.stderr)
+
+    def test_synchronous_reward_allows_training_only_ray_cpu_budget(self):
+        for command in self.commands(ASYNC_REWARD="false", RAY_NUM_CPUS="13"):
+            self.assertIn("reward_model.launch_reward_fn_async=false", command)
+
+    def test_ray_cpu_count_follows_cpu_allocation(self):
+        for command in self.commands(SLURM_CPUS_PER_TASK="32"):
+            self.assertIn("ray_kwargs.ray_init.num_cpus=32", command)
+        with self.assertRaises(subprocess.CalledProcessError) as raised:
+            self.commands(SLURM_CPUS_PER_TASK="16", RAY_NUM_CPUS="24")
+        self.assertIn("exceeds the 16 allocated CPUs", raised.exception.stderr)
+
+    def test_code_reward_rejects_cpu_oversubscription(self):
+        with self.assertRaises(subprocess.CalledProcessError) as raised:
+            self.commands(CODE_REWARD_MAX_CONCURRENCY="8")
+        self.assertIn("subprocess budget exceeds available CPUs", raised.exception.stderr)
 
     def test_gpu_count_follows_allocation(self):
         for command in self.commands(RUN_PROFILE="smoke", SLURM_GPUS_ON_NODE="2"):
             self.assertIn("trainer.n_gpus_per_node=2", command)
-            self.assertIn("ray_kwargs.ray_init.num_cpus=7", command)
+            self.assertIn("ray_kwargs.ray_init.num_cpus=24", command)
 
     def test_explicit_gpu_count_overrides_default(self):
         for command in self.commands(RUN_PROFILE="smoke", N_GPUS_PER_NODE="2"):
@@ -122,13 +171,15 @@ class SmokeProfileTest(unittest.TestCase):
             self.assertIn("data.train_max_samples=3000", command)
             self.assertIn("data.shuffle=false", command)
             self.assertIn("trainer.val_before_train=False", command)
-            self.assertIn("trainer.test_freq=1000000000", command)
-            self.assertIn("trainer.save_freq=1000000000", command)
+            self.assertIn("trainer.test_freq=23", command)
+            self.assertIn("trainer.save_freq=-1", command)
+            self.assertIn("actor_rollout_ref.actor.checkpoint.save_contents=['hf_model']", command)
+            self.assertTrue(any(arg.startswith("+trainer.final_hf_model_dir=") for arg in command))
             self.assertIn("actor_rollout_ref.actor.checkpoint.async_save=False", command)
             self.assertFalse(any("self_distillation" in arg for arg in command))
 
         runner_text = (ROOT / "verl/trainer/ppo/ray_trainer.py").read_text()
-        save = runner_text.index("self._save_checkpoint()", runner_text.index("if self.config.trainer.save_freq > 0"))
+        save = runner_text.index("self._save_final_hf_model()", runner_text.index("if is_last_step and"))
         validate = runner_text.index("val_metrics: dict = self._validate()", save)
         self.assertLess(save, validate)
 
@@ -159,7 +210,7 @@ class SmokeProfileTest(unittest.TestCase):
         commands = self.commands(RUN_PROFILE="smoke")
         for task_number, command in enumerate(commands, start=1):
             setting = next(arg for arg in command if arg.startswith("trainer.validation_data_dir="))
-            self.assertIn("/evaluation/SDPO-SVC-CL-", setting)
+            self.assertIn("/evaluation/valid/SDPO-SVC-CL-", setting)
             self.assertIn(f"-{task_number:02d}-", setting)
 
     def test_sample_limit_does_not_enlarge_math_unique_pool(self):

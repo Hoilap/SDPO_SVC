@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+import getpass
 import json
 from pathlib import Path
 import os
@@ -12,6 +13,24 @@ import pyarrow.parquet as pq
 from transformers import AutoTokenizer
 
 
+def resolve_gpu_layout(visible_gpus, allocated_gpus, requested_gpus, tensor_parallel_size):
+    available_gpus = min(visible_gpus, allocated_gpus) if allocated_gpus is not None else visible_gpus
+    if available_gpus < 1:
+        raise ValueError("Evaluation requires a CUDA GPU, but none are visible within the allocation")
+    num_gpus = available_gpus if requested_gpus is None else requested_gpus
+    if num_gpus > available_gpus:
+        raise ValueError(
+            f"Requested {num_gpus} GPUs but only {available_gpus} are available "
+            f"(CUDA visible: {visible_gpus}, Slurm allocated: {allocated_gpus})"
+        )
+    if num_gpus % tensor_parallel_size:
+        raise ValueError(
+            f"Evaluation uses {num_gpus} GPUs, which must be divisible by "
+            f"--tensor-parallel-size={tensor_parallel_size}"
+        )
+    return num_gpus
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", required=True)
@@ -20,12 +39,31 @@ def main():
     parser.add_argument("--output-root", required=True)
     parser.add_argument("--preflight-only", action="store_true")
     parser.add_argument("--scorer", default="verl/utils/reward_score/feedback/__init__.py")
-    parser.add_argument("--dump-generations", action="store_true")
+    parser.add_argument(
+        "--dump-generations", action="store_true",
+        default=os.environ.get("EVAL_DUMP_GENERATIONS", "false").lower() in {"1", "true", "yes"},
+    )
     parser.add_argument("--agent-loop-workers", type=int, default=int(os.environ.get("EVAL_AGENT_LOOP_WORKERS", "8")))
-    parser.add_argument("--response-length", type=int, default=8192)
+    parser.add_argument("--response-length", type=int, default=2048)
     parser.add_argument("--validation-reward-workers", type=int, default=0,
                         help="Enable overlapping generation and rule scoring with this many Ray workers.")
+    parser.add_argument("--gpus-per-node", type=int, help="Defaults to the GPUs visible within the Slurm allocation.")
+    parser.add_argument("--tensor-parallel-size", type=int, default=2)
     args = parser.parse_args()
+    if args.tensor_parallel_size < 1 or (args.gpus_per_node is not None and args.gpus_per_node < 1):
+        parser.error("GPU and tensor parallel sizes must be positive")
+    if not args.preflight_only:
+        import torch
+
+        slurm_gpus = os.environ.get("SLURM_GPUS_ON_NODE", "")
+        allocated_gpus = int(slurm_gpus) if slurm_gpus.isdecimal() else None
+        try:
+            num_gpus = resolve_gpu_layout(
+                torch.cuda.device_count(), allocated_gpus, args.gpus_per_node, args.tensor_parallel_size
+            )
+        except ValueError as error:
+            parser.error(str(error))
+        print(f"Evaluation resources: {num_gpus} GPU(s), tensor parallel size {args.tensor_parallel_size}", flush=True)
     if args.agent_loop_workers < 1:
         parser.error("--agent-loop-workers must be positive")
     if args.response_length < 1 or args.validation_reward_workers < 0:
@@ -75,7 +113,8 @@ def main():
         out = root / plan["name"]
         if (out / "0.metrics.json").exists():
             raise FileExistsError(f"Refusing to overwrite completed evaluation: {out}")
-        env = dict(os.environ, TASK="evaluation", EXPERIMENT="full-test-" + plan["name"],
+        env = dict(os.environ, USER=os.environ.get("USER") or getpass.getuser(),
+                   TASK="evaluation", EXPERIMENT="full-test-" + plan["name"],
                    VLLM_USE_V1="1", TOKENIZERS_PARALLELISM="false", RAYON_NUM_THREADS="2")
         train_file = max(plan["val_files"], key=lambda file: pq.read_metadata(file).num_rows)
         command = [sys.executable, "-m", "verl.trainer.main_ppo", "--config-name", "baseline_grpo",
@@ -90,7 +129,7 @@ def main():
             "data.dataloader_num_workers=2",
             "max_model_len=" + str(plan["max_prompt_length"] + plan["max_response_length"]),
             "actor_rollout_ref.model.path=" + plan["model"],
-            "actor_rollout_ref.rollout.tensor_model_parallel_size=2",
+            f"actor_rollout_ref.rollout.tensor_model_parallel_size={args.tensor_parallel_size}",
             "actor_rollout_ref.rollout.agent.num_workers=" + str(args.agent_loop_workers),
             "actor_rollout_ref.rollout.val_kwargs.n=8",
             "actor_rollout_ref.rollout.val_kwargs.temperature=0.6",
@@ -99,7 +138,7 @@ def main():
             "actor_rollout_ref.rollout.val_kwargs.do_sample=True",
             "trainer.val_only=True", "trainer.val_before_train=True",
             "trainer.resume_mode=disable", "trainer.logger=['console']",
-            "trainer.n_gpus_per_node=4", "trainer.nnodes=1",
+            f"trainer.n_gpus_per_node={num_gpus}", "trainer.nnodes=1",
             "trainer.validation_dump_generations=" + str(args.dump_generations),
             "trainer.validation_data_dir=" + str(out),
             "trainer.default_local_dir=" + str(root / "runtime" / plan["name"]),
